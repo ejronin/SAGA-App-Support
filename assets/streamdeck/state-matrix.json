@@ -1,5 +1,5 @@
 {
-  "revision": "Werkform R2 state applicability 1.1",
+  "revision": "Werkform R2 state applicability 1.2 review",
   "status": "Two registered actions reconciled against engineering contract; remaining 28 are provisional; not a feature list.",
   "categories": [
     "Ready",
@@ -536,7 +536,7 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Toggle native authoring palette visibility in already-running Fusion; clean-only close; never launch Fusion. No project close, discard, add-in unload or enablement toggle.",
+      "notes": "Toggle native authoring palette visibility in already-running Fusion; clean-only close; never launch Fusion. No project close, discard, add-in unload or enablement toggle. Generic discovery ambiguity uses static amber CHECK CONNECTION, distinct from verified multiple Fusion processes.",
       "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending"
     },
     {
@@ -554,7 +554,7 @@
         "Disabled": "—",
         "Offline": "R"
       },
-      "notes": "Read-only optional connection and native palette visibility indicator; no keyDown execution; busy does not disable observation.",
+      "notes": "Read-only optional connection and native palette visibility indicator; no keyDown execution; busy does not disable observation. Generic discovery ambiguity uses static amber CHECK CONNECTION, distinct from verified multiple Fusion processes.",
       "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending"
     }
   ]
