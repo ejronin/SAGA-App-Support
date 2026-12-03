@@ -1,0 +1,514 @@
+{
+  "revision": "Werkform R2 state applicability 1.0",
+  "status": "candidate action reconciliation required; category definitions approved; final action artwork not approved",
+  "categories": [
+    "Ready",
+    "Active",
+    "Processing",
+    "Confirmed",
+    "Attention",
+    "Failed",
+    "Disabled",
+    "Offline"
+  ],
+  "legend": {
+    "R": "Required design coverage if this action is implemented with the stated semantics",
+    "C": "Conditional; only when SDK/host exposes a meaningful authoritative condition",
+    "—": "Not applicable to ordinary lifecycle; no asset or transition required"
+  },
+  "rows": [
+    {
+      "id": "project",
+      "label": "PROJECT",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Open project/workspace; no persistent Active unless workspace visibility is exposed."
+    },
+    {
+      "id": "save",
+      "label": "SAVE",
+      "uuid": null,
+      "category": "job",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Host reports durable save; unsaved changes may be Attention if actionable."
+    },
+    {
+      "id": "parts",
+      "label": "PARTS",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+    },
+    {
+      "id": "bom",
+      "label": "BOM",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+    },
+    {
+      "id": "steps",
+      "label": "STEPS",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+    },
+    {
+      "id": "add-step",
+      "label": "ADD STEP",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "C",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+    },
+    {
+      "id": "previous",
+      "label": "PREVIOUS",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "At first step, Disabled if host reports boundary; no success flash for navigation."
+    },
+    {
+      "id": "next",
+      "label": "NEXT",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "At last step, Disabled if host reports boundary; no success flash for navigation."
+    },
+    {
+      "id": "capture",
+      "label": "CAPTURE",
+      "uuid": null,
+      "category": "job",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Capture completion and optional review are separate facts; show Confirmed only after actual completion."
+    },
+    {
+      "id": "retake",
+      "label": "RETAKE",
+      "uuid": null,
+      "category": "job",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Same lifecycle as capture; replace prior result only after host confirms."
+    },
+    {
+      "id": "normal",
+      "label": "NORMAL",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only when host confirms this visualization mode."
+    },
+    {
+      "id": "isolate",
+      "label": "ISOLATE",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only when host confirms isolation."
+    },
+    {
+      "id": "ghost",
+      "label": "GHOST",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only when host confirms ghosting."
+    },
+    {
+      "id": "highlight",
+      "label": "HIGHLIGHT",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only when host confirms highlighting."
+    },
+    {
+      "id": "show-all",
+      "label": "SHOW ALL",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only if Show All is a maintained host mode; otherwise a momentary command."
+    },
+    {
+      "id": "markup",
+      "label": "MARKUP",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+    },
+    {
+      "id": "arrow",
+      "label": "ARROW",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only while host confirms the tool is selected."
+    },
+    {
+      "id": "callout",
+      "label": "CALLOUT",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active only while host confirms the tool is selected."
+    },
+    {
+      "id": "undo",
+      "label": "UNDO",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Disabled when undo unavailable; no persistent Active."
+    },
+    {
+      "id": "redo",
+      "label": "REDO",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Disabled when redo unavailable; no persistent Active."
+    },
+    {
+      "id": "validate",
+      "label": "VALIDATE",
+      "uuid": null,
+      "category": "job",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Confirmed = passed; Attention = actionable findings; Failed = validation execution failure, not ordinary findings."
+    },
+    {
+      "id": "publish",
+      "label": "PUBLISH",
+      "uuid": null,
+      "category": "job",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use real progress if exposed; Confirmed only after host reports completed output."
+    },
+    {
+      "id": "zoom-in",
+      "label": "ZOOM +",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement."
+    },
+    {
+      "id": "zoom-out",
+      "label": "ZOOM -",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement."
+    },
+    {
+      "id": "fit",
+      "label": "FIT VIEW",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Momentary view command; no persistent Active or success flash."
+    },
+    {
+      "id": "rotate",
+      "label": "ROTATE",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Use live angle where exposed; Active only for a real maintained mode, not rotation event."
+    },
+    {
+      "id": "opacity",
+      "label": "OPACITY",
+      "uuid": null,
+      "category": "value",
+      "applicability": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Continuous value feedback; Active only if a maintained adjustment mode is exposed."
+    },
+    {
+      "id": "settings",
+      "label": "SETTINGS",
+      "uuid": null,
+      "category": "command",
+      "applicability": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "C",
+        "Offline": "C"
+      },
+      "notes": "Local plugin settings may remain available when host is offline; host-specific settings need separate mapping."
+    },
+    {
+      "id": "toggle-saga",
+      "label": "TOGGLE SAGA",
+      "uuid": null,
+      "category": "mode",
+      "applicability": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "C",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "notes": "Active means the exact SDK-defined SAGA toggle condition is confirmed; engineer must clarify workspace visibility vs enablement. Ready means inactive but available, not disconnected."
+    }
+  ]
+}

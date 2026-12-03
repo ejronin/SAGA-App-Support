@@ -1,0 +1,1261 @@
+{
+  "revision": "Werkform SD 1.0 review",
+  "status": "reference artwork only; state-matrix.json governs applicability; UUID mapping pending",
+  "actions": [
+    {
+      "id": "project",
+      "label": "PROJECT",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/project.svg",
+      "keyPaths": {
+        "ready": "keys/project-ready.svg",
+        "pressed": "keys/project-pressed.svg",
+        "disabled": "keys/project-disabled.svg",
+        "disconnected": "keys/project-disconnected.svg",
+        "attention": "keys/project-attention.svg",
+        "failed": "keys/project-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Open project/workspace; no persistent Active unless workspace visibility is exposed.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "save",
+      "label": "SAVE",
+      "kind": "job",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "processing",
+        "review",
+        "confirmed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/save.svg",
+      "keyPaths": {
+        "ready": "keys/save-ready.svg",
+        "pressed": "keys/save-pressed.svg",
+        "disabled": "keys/save-disabled.svg",
+        "disconnected": "keys/save-disconnected.svg",
+        "attention": "keys/save-attention.svg",
+        "failed": "keys/save-failed.svg",
+        "processing": "keys/save-processing.svg",
+        "review": "keys/save-review.svg",
+        "confirmed": "keys/save-confirmed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Host reports durable save; unsaved changes may be Attention if actionable.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "parts",
+      "label": "PARTS",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/parts.svg",
+      "keyPaths": {
+        "ready": "keys/parts-ready.svg",
+        "pressed": "keys/parts-pressed.svg",
+        "disabled": "keys/parts-disabled.svg",
+        "disconnected": "keys/parts-disconnected.svg",
+        "attention": "keys/parts-attention.svg",
+        "failed": "keys/parts-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "bom",
+      "label": "BOM",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/bom.svg",
+      "keyPaths": {
+        "ready": "keys/bom-ready.svg",
+        "pressed": "keys/bom-pressed.svg",
+        "disabled": "keys/bom-disabled.svg",
+        "disconnected": "keys/bom-disconnected.svg",
+        "attention": "keys/bom-attention.svg",
+        "failed": "keys/bom-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "steps",
+      "label": "STEPS",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/steps.svg",
+      "keyPaths": {
+        "ready": "keys/steps-ready.svg",
+        "pressed": "keys/steps-pressed.svg",
+        "disabled": "keys/steps-disabled.svg",
+        "disconnected": "keys/steps-disconnected.svg",
+        "attention": "keys/steps-attention.svg",
+        "failed": "keys/steps-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "add-step",
+      "label": "ADD STEP",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/add-step.svg",
+      "keyPaths": {
+        "ready": "keys/add-step-ready.svg",
+        "pressed": "keys/add-step-pressed.svg",
+        "disabled": "keys/add-step-disabled.svg",
+        "disconnected": "keys/add-step-disconnected.svg",
+        "attention": "keys/add-step-attention.svg",
+        "failed": "keys/add-step-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "C",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "previous",
+      "label": "PREVIOUS",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/previous.svg",
+      "keyPaths": {
+        "ready": "keys/previous-ready.svg",
+        "pressed": "keys/previous-pressed.svg",
+        "disabled": "keys/previous-disabled.svg",
+        "disconnected": "keys/previous-disconnected.svg",
+        "attention": "keys/previous-attention.svg",
+        "failed": "keys/previous-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "At first step, Disabled if host reports boundary; no success flash for navigation.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "next",
+      "label": "NEXT",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/next.svg",
+      "keyPaths": {
+        "ready": "keys/next-ready.svg",
+        "pressed": "keys/next-pressed.svg",
+        "disabled": "keys/next-disabled.svg",
+        "disconnected": "keys/next-disconnected.svg",
+        "attention": "keys/next-attention.svg",
+        "failed": "keys/next-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "At last step, Disabled if host reports boundary; no success flash for navigation.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "capture",
+      "label": "CAPTURE",
+      "kind": "job",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "processing",
+        "review",
+        "confirmed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/capture.svg",
+      "keyPaths": {
+        "ready": "keys/capture-ready.svg",
+        "pressed": "keys/capture-pressed.svg",
+        "disabled": "keys/capture-disabled.svg",
+        "disconnected": "keys/capture-disconnected.svg",
+        "attention": "keys/capture-attention.svg",
+        "failed": "keys/capture-failed.svg",
+        "processing": "keys/capture-processing.svg",
+        "review": "keys/capture-review.svg",
+        "confirmed": "keys/capture-confirmed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Capture completion and optional review are separate facts; show Confirmed only after actual completion.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "retake",
+      "label": "RETAKE",
+      "kind": "job",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "processing",
+        "review",
+        "confirmed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/retake.svg",
+      "keyPaths": {
+        "ready": "keys/retake-ready.svg",
+        "pressed": "keys/retake-pressed.svg",
+        "disabled": "keys/retake-disabled.svg",
+        "disconnected": "keys/retake-disconnected.svg",
+        "attention": "keys/retake-attention.svg",
+        "failed": "keys/retake-failed.svg",
+        "processing": "keys/retake-processing.svg",
+        "review": "keys/retake-review.svg",
+        "confirmed": "keys/retake-confirmed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Same lifecycle as capture; replace prior result only after host confirms.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "normal",
+      "label": "NORMAL",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/normal.svg",
+      "keyPaths": {
+        "ready": "keys/normal-ready.svg",
+        "pressed": "keys/normal-pressed.svg",
+        "disabled": "keys/normal-disabled.svg",
+        "disconnected": "keys/normal-disconnected.svg",
+        "attention": "keys/normal-attention.svg",
+        "failed": "keys/normal-failed.svg",
+        "off": "keys/normal-off.svg",
+        "active": "keys/normal-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only when host confirms this visualization mode.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "isolate",
+      "label": "ISOLATE",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/isolate.svg",
+      "keyPaths": {
+        "ready": "keys/isolate-ready.svg",
+        "pressed": "keys/isolate-pressed.svg",
+        "disabled": "keys/isolate-disabled.svg",
+        "disconnected": "keys/isolate-disconnected.svg",
+        "attention": "keys/isolate-attention.svg",
+        "failed": "keys/isolate-failed.svg",
+        "off": "keys/isolate-off.svg",
+        "active": "keys/isolate-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only when host confirms isolation.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "ghost",
+      "label": "GHOST",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/ghost.svg",
+      "keyPaths": {
+        "ready": "keys/ghost-ready.svg",
+        "pressed": "keys/ghost-pressed.svg",
+        "disabled": "keys/ghost-disabled.svg",
+        "disconnected": "keys/ghost-disconnected.svg",
+        "attention": "keys/ghost-attention.svg",
+        "failed": "keys/ghost-failed.svg",
+        "off": "keys/ghost-off.svg",
+        "active": "keys/ghost-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only when host confirms ghosting.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "highlight",
+      "label": "HIGHLIGHT",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/highlight.svg",
+      "keyPaths": {
+        "ready": "keys/highlight-ready.svg",
+        "pressed": "keys/highlight-pressed.svg",
+        "disabled": "keys/highlight-disabled.svg",
+        "disconnected": "keys/highlight-disconnected.svg",
+        "attention": "keys/highlight-attention.svg",
+        "failed": "keys/highlight-failed.svg",
+        "off": "keys/highlight-off.svg",
+        "active": "keys/highlight-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only when host confirms highlighting.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "show-all",
+      "label": "SHOW ALL",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/show-all.svg",
+      "keyPaths": {
+        "ready": "keys/show-all-ready.svg",
+        "pressed": "keys/show-all-pressed.svg",
+        "disabled": "keys/show-all-disabled.svg",
+        "disconnected": "keys/show-all-disconnected.svg",
+        "attention": "keys/show-all-attention.svg",
+        "failed": "keys/show-all-failed.svg",
+        "off": "keys/show-all-off.svg",
+        "active": "keys/show-all-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only if Show All is a maintained host mode; otherwise a momentary command.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "markup",
+      "label": "MARKUP",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/markup.svg",
+      "keyPaths": {
+        "ready": "keys/markup-ready.svg",
+        "pressed": "keys/markup-pressed.svg",
+        "disabled": "keys/markup-disabled.svg",
+        "disconnected": "keys/markup-disconnected.svg",
+        "attention": "keys/markup-attention.svg",
+        "failed": "keys/markup-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "arrow",
+      "label": "ARROW",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/arrow.svg",
+      "keyPaths": {
+        "ready": "keys/arrow-ready.svg",
+        "pressed": "keys/arrow-pressed.svg",
+        "disabled": "keys/arrow-disabled.svg",
+        "disconnected": "keys/arrow-disconnected.svg",
+        "attention": "keys/arrow-attention.svg",
+        "failed": "keys/arrow-failed.svg",
+        "off": "keys/arrow-off.svg",
+        "active": "keys/arrow-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only while host confirms the tool is selected.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "callout",
+      "label": "CALLOUT",
+      "kind": "mode",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "off",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/callout.svg",
+      "keyPaths": {
+        "ready": "keys/callout-ready.svg",
+        "pressed": "keys/callout-pressed.svg",
+        "disabled": "keys/callout-disabled.svg",
+        "disconnected": "keys/callout-disconnected.svg",
+        "attention": "keys/callout-attention.svg",
+        "failed": "keys/callout-failed.svg",
+        "off": "keys/callout-off.svg",
+        "active": "keys/callout-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active only while host confirms the tool is selected.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "undo",
+      "label": "UNDO",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/undo.svg",
+      "keyPaths": {
+        "ready": "keys/undo-ready.svg",
+        "pressed": "keys/undo-pressed.svg",
+        "disabled": "keys/undo-disabled.svg",
+        "disconnected": "keys/undo-disconnected.svg",
+        "attention": "keys/undo-attention.svg",
+        "failed": "keys/undo-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Disabled when undo unavailable; no persistent Active.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "redo",
+      "label": "REDO",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/redo.svg",
+      "keyPaths": {
+        "ready": "keys/redo-ready.svg",
+        "pressed": "keys/redo-pressed.svg",
+        "disabled": "keys/redo-disabled.svg",
+        "disconnected": "keys/redo-disconnected.svg",
+        "attention": "keys/redo-attention.svg",
+        "failed": "keys/redo-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Disabled when redo unavailable; no persistent Active.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "validate",
+      "label": "VALIDATE",
+      "kind": "job",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "processing",
+        "review",
+        "confirmed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/validate.svg",
+      "keyPaths": {
+        "ready": "keys/validate-ready.svg",
+        "pressed": "keys/validate-pressed.svg",
+        "disabled": "keys/validate-disabled.svg",
+        "disconnected": "keys/validate-disconnected.svg",
+        "attention": "keys/validate-attention.svg",
+        "failed": "keys/validate-failed.svg",
+        "processing": "keys/validate-processing.svg",
+        "review": "keys/validate-review.svg",
+        "confirmed": "keys/validate-confirmed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Confirmed = passed; Attention = actionable findings; Failed = validation execution failure, not ordinary findings.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "publish",
+      "label": "PUBLISH",
+      "kind": "job",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "processing",
+        "review",
+        "confirmed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/publish.svg",
+      "keyPaths": {
+        "ready": "keys/publish-ready.svg",
+        "pressed": "keys/publish-pressed.svg",
+        "disabled": "keys/publish-disabled.svg",
+        "disconnected": "keys/publish-disconnected.svg",
+        "attention": "keys/publish-attention.svg",
+        "failed": "keys/publish-failed.svg",
+        "processing": "keys/publish-processing.svg",
+        "review": "keys/publish-review.svg",
+        "confirmed": "keys/publish-confirmed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "C",
+        "Confirmed": "R",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use real progress if exposed; Confirmed only after host reports completed output.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "zoom-in",
+      "label": "ZOOM +",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/zoom-in.svg",
+      "keyPaths": {
+        "ready": "keys/zoom-in-ready.svg",
+        "pressed": "keys/zoom-in-pressed.svg",
+        "disabled": "keys/zoom-in-disabled.svg",
+        "disconnected": "keys/zoom-in-disconnected.svg",
+        "attention": "keys/zoom-in-attention.svg",
+        "failed": "keys/zoom-in-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "zoom-out",
+      "label": "ZOOM -",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/zoom-out.svg",
+      "keyPaths": {
+        "ready": "keys/zoom-out-ready.svg",
+        "pressed": "keys/zoom-out-pressed.svg",
+        "disabled": "keys/zoom-out-disabled.svg",
+        "disconnected": "keys/zoom-out-disconnected.svg",
+        "attention": "keys/zoom-out-attention.svg",
+        "failed": "keys/zoom-out-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "fit",
+      "label": "FIT VIEW",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/fit.svg",
+      "keyPaths": {
+        "ready": "keys/fit-ready.svg",
+        "pressed": "keys/fit-pressed.svg",
+        "disabled": "keys/fit-disabled.svg",
+        "disconnected": "keys/fit-disconnected.svg",
+        "attention": "keys/fit-attention.svg",
+        "failed": "keys/fit-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Momentary view command; no persistent Active or success flash.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "rotate",
+      "label": "ROTATE",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/rotate.svg",
+      "keyPaths": {
+        "ready": "keys/rotate-ready.svg",
+        "pressed": "keys/rotate-pressed.svg",
+        "disabled": "keys/rotate-disabled.svg",
+        "disconnected": "keys/rotate-disconnected.svg",
+        "attention": "keys/rotate-attention.svg",
+        "failed": "keys/rotate-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Use live angle where exposed; Active only for a real maintained mode, not rotation event.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "opacity",
+      "label": "OPACITY",
+      "kind": "value",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed",
+        "active"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/opacity.svg",
+      "keyPaths": {
+        "ready": "keys/opacity-ready.svg",
+        "pressed": "keys/opacity-pressed.svg",
+        "disabled": "keys/opacity-disabled.svg",
+        "disconnected": "keys/opacity-disconnected.svg",
+        "attention": "keys/opacity-attention.svg",
+        "failed": "keys/opacity-failed.svg",
+        "active": "keys/opacity-active.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "—",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Continuous value feedback; Active only if a maintained adjustment mode is exposed.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "settings",
+      "label": "SETTINGS",
+      "kind": "command",
+      "states": [
+        "ready",
+        "pressed",
+        "disabled",
+        "disconnected",
+        "attention",
+        "failed"
+      ],
+      "uuid": null,
+      "qualification": "candidate; reconcile with actual SDK action",
+      "glyph": "glyphs/settings.svg",
+      "keyPaths": {
+        "ready": "keys/settings-ready.svg",
+        "pressed": "keys/settings-pressed.svg",
+        "disabled": "keys/settings-disabled.svg",
+        "disconnected": "keys/settings-disconnected.svg",
+        "attention": "keys/settings-attention.svg",
+        "failed": "keys/settings-failed.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "—",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "C",
+        "Offline": "C"
+      },
+      "lifecycleNotes": "Local plugin settings may remain available when host is offline; host-specific settings need separate mapping.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    },
+    {
+      "id": "toggle-saga",
+      "label": "TOGGLE SAGA",
+      "kind": "mode",
+      "uuid": null,
+      "qualification": "candidate; exact SDK action semantics required",
+      "glyph": null,
+      "keyPaths": {},
+      "states": [],
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "C",
+        "Processing": "C",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Active means the exact SDK-defined SAGA toggle condition is confirmed; engineer must clarify workspace visibility vs enablement. Ready means inactive but available, not disconnected.",
+      "artworkStatus": "reference only; semantic matrix governs applicability"
+    }
+  ],
+  "devices": [
+    {
+      "id": "xl",
+      "keys": 32,
+      "nativeKey": 96,
+      "dials": 0
+    },
+    {
+      "id": "plus",
+      "keys": 8,
+      "nativeKey": 120,
+      "dials": 4,
+      "dialTile": [
+        200,
+        100
+      ]
+    },
+    {
+      "id": "plus-xl",
+      "keys": 36,
+      "nativeKey": 112,
+      "dials": 6,
+      "dialTile": [
+        200,
+        100
+      ]
+    },
+    {
+      "id": "galleon-100-sd",
+      "sdkDeviceType": 12,
+      "keys": 12,
+      "dials": 2,
+      "dialLayers": 2,
+      "nativeKey": null,
+      "dialTile": null,
+      "qualification": "pending"
+    }
+  ],
+  "motion": {
+    "capture": {
+      "frames": [
+        "motion/capture/00.svg",
+        "motion/capture/01.svg",
+        "motion/capture/02.svg",
+        "motion/capture/03.svg",
+        "motion/capture/04.svg",
+        "motion/capture/05.svg",
+        "motion/capture/06.svg",
+        "motion/capture/07.svg"
+      ],
+      "frameDurationMs": 125,
+      "loop": "only while host-confirmed processing",
+      "stopOn": [
+        "confirmed",
+        "failed",
+        "attention",
+        "disconnected",
+        "disabled",
+        "hidden"
+      ],
+      "successFrame": "keys/capture-confirmed.svg",
+      "failureFrame": "keys/capture-failed.svg",
+      "progress": "indeterminate; use actual progress if exposed"
+    },
+    "retake": {
+      "frames": [
+        "motion/retake/00.svg",
+        "motion/retake/01.svg",
+        "motion/retake/02.svg",
+        "motion/retake/03.svg",
+        "motion/retake/04.svg",
+        "motion/retake/05.svg",
+        "motion/retake/06.svg",
+        "motion/retake/07.svg"
+      ],
+      "frameDurationMs": 125,
+      "loop": "only while host-confirmed processing",
+      "stopOn": [
+        "confirmed",
+        "failed",
+        "attention",
+        "disconnected",
+        "disabled",
+        "hidden"
+      ],
+      "successFrame": "keys/retake-confirmed.svg",
+      "failureFrame": "keys/retake-failed.svg",
+      "progress": "indeterminate; use actual progress if exposed"
+    },
+    "publish": {
+      "frames": [
+        "motion/publish/00.svg",
+        "motion/publish/01.svg",
+        "motion/publish/02.svg",
+        "motion/publish/03.svg",
+        "motion/publish/04.svg",
+        "motion/publish/05.svg",
+        "motion/publish/06.svg",
+        "motion/publish/07.svg"
+      ],
+      "frameDurationMs": 125,
+      "loop": "only while host-confirmed processing",
+      "stopOn": [
+        "confirmed",
+        "failed",
+        "attention",
+        "disconnected",
+        "disabled",
+        "hidden"
+      ],
+      "successFrame": "keys/publish-confirmed.svg",
+      "failureFrame": "keys/publish-failed.svg",
+      "progress": "indeterminate; use actual progress if exposed"
+    },
+    "validate": {
+      "frames": [
+        "motion/validate/00.svg",
+        "motion/validate/01.svg",
+        "motion/validate/02.svg",
+        "motion/validate/03.svg",
+        "motion/validate/04.svg",
+        "motion/validate/05.svg",
+        "motion/validate/06.svg",
+        "motion/validate/07.svg"
+      ],
+      "frameDurationMs": 125,
+      "loop": "only while host-confirmed processing",
+      "stopOn": [
+        "confirmed",
+        "failed",
+        "attention",
+        "disconnected",
+        "disabled",
+        "hidden"
+      ],
+      "successFrame": "keys/validate-confirmed.svg",
+      "failureFrame": "keys/validate-failed.svg",
+      "progress": "indeterminate; use actual progress if exposed"
+    },
+    "save": {
+      "frames": [
+        "motion/save/00.svg",
+        "motion/save/01.svg",
+        "motion/save/02.svg",
+        "motion/save/03.svg",
+        "motion/save/04.svg",
+        "motion/save/05.svg",
+        "motion/save/06.svg",
+        "motion/save/07.svg"
+      ],
+      "frameDurationMs": 125,
+      "loop": "only while host-confirmed processing",
+      "stopOn": [
+        "confirmed",
+        "failed",
+        "attention",
+        "disconnected",
+        "disabled",
+        "hidden"
+      ],
+      "successFrame": "keys/save-confirmed.svg",
+      "failureFrame": "keys/save-failed.svg",
+      "progress": "indeterminate; use actual progress if exposed"
+    }
+  }
+}

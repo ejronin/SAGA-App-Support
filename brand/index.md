@@ -90,6 +90,10 @@ Illustrations should show the relevant part, its context, direction of movement 
 
 ## V. Interaction and Stream Deck
 
+**[Detailed Stream Deck visual standards, action atlas, complete state matrix, motion frames and hardware proofs](streamdeck.md)**
+
+The linked chapter governs the eight state categories and action-specific applicability; review and press acknowledgement are contextual variants rather than additional state categories. Corsair Galleon 100 SD is an added qualification target.
+
 The visual grammar prioritizes recognition, meaning, consistency and then brand expression. Use familiar pictograms for camera, folder, save, arrows and other conventional actions; use literal object/context illustrations for specialized isolate, ghost and highlight functions. Include short labels where needed. Do not force all operational glyphs to resemble the brand symbol.
 
 | State | Display rule |
@@ -97,12 +101,11 @@ The visual grammar prioritizes recognition, meaning, consistency and then brand 
 | Ready | Neutral surface, recognizable action |
 | Active | Cyan emphasis and explicit active indication |
 | Processing | Real progress or restrained indeterminate motion |
-| Review | Relevant review cue |
 | Confirmed | Green plus confirmation symbol or label |
 | Attention | Amber plus warning or instruction |
 | Failed | Red plus failure indication |
 | Disabled | Reduced emphasis and unavailable cue |
-| Disconnected | Static offline indication |
+| Offline | Static offline indication |
 
 Native binary state, runtime-driven operational state and contextual values are separate layers. The host application must confirm success and state wherever the integration exposes it. Do not represent an unconfirmed button press as a successful operation. Motion must be event-driven, useful and interruptible. No idle animation. Candidate timing: press acknowledgement 80–120 ms; mode transition 150–220 ms; confirmation hold 600–1000 ms. These are design targets, not measured SDK performance.
 
@@ -114,7 +117,7 @@ Native binary state, runtime-driven operational state and contextual values are 
 
 Use vector glyph masters and test native-size raster proofs. Action-list icons and hardware key faces are different asset classes. Dial displays should communicate the active mode, current value, relevant scale and press action when supported. Use actual progress instead of fabricated progress. Retain user customization where supported.
 
-These control rules establish the design direction only. The final action inventory, UUID mapping, supported SDK state transitions, profiles, animations and physical hardware qualification remain pending the plugin engineering handoff. Do not interpret illustrative control examples as promises of functionality.
+These control rules establish the design direction only. The candidate action atlas, state applicability matrix, reference animation frames and dial proofs are available in the linked chapter. The actual UUID mapping, supported transitions, production artwork, profiles and hardware qualification remain pending the plugin engineering handoff. Do not interpret illustrative control examples as promises of functionality.
 
 ## VI. Production and governance
 
