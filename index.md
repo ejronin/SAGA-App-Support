@@ -39,7 +39,7 @@ title: SAGA
 
 .saga-platform-home .platform-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   margin: 1rem 0 2.25rem;
 }
@@ -158,6 +158,10 @@ title: SAGA
   line-height: 1.5;
 }
 
+@media screen and (max-width: 900px) {
+  .saga-platform-home .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media screen and (max-width: 760px) {
   .saga-platform-home .platform-grid {
     grid-template-columns: 1fr;
@@ -187,7 +191,7 @@ title: SAGA
   <img src="{{ '/assets/saga-logo.svg' | relative_url }}" alt="SAGA — Assembly Guide Authoring" width="510" height="150">
 </div>
 
-<p class="platform-intro">Every build tells a story. SAGA turns 3D maker projects into clear, structured assembly guides. Choose the host application that matches the project you're documenting.</p>
+<p class="platform-intro">Every build tells a story. SAGA turns 3D maker projects into clear, structured assembly guides. Choose your authoring environment or explore the Stream Deck companion.</p>
 
 <div class="platform-grid">
   <a class="platform-card fusion" href="{{ '/fusion/' | relative_url }}">
@@ -206,6 +210,14 @@ title: SAGA
     <strong>For Blender-based maker projects</strong>
     <span>Bring SAGA's guide-authoring discipline to model kits, props, figures, articulated projects and other physical builds using Blender-native arrangements, visualization, capture, annotations and publication.</span>
     <span class="platform-action">Preview SAGA for Blender →</span>
+  </a>
+
+  <a class="platform-card streamdeck" href="{{ '/streamdeck/' | relative_url }}">
+    <img src="{{ '/assets/saga-for-stream-deck.svg' | relative_url }}" alt="SAGA plugin for Elgato Stream Deck">
+    <span class="platform-status coming-soon">Coming Soon</span>
+    <strong>For Stream Deck control surfaces</strong>
+    <span>A companion plugin in development for controlling SAGA authoring workflows, with context-aware keys and dial feedback planned where supported.</span>
+    <span class="platform-action">Preview SAGA for Stream Deck →</span>
   </a>
 </div>
 
@@ -234,6 +246,6 @@ title: SAGA
   </div>
 </div>
 
-<p class="home-note">Autodesk Fusion and Blender are identified solely to describe compatible host applications. SAGA is independently developed and is not affiliated with or endorsed by Autodesk or the Blender Foundation.</p>
+<p class="home-note">Autodesk Fusion, Blender and Elgato Stream Deck are identified solely to describe the respective host applications or companion hardware. SAGA is independently developed and is not affiliated with or endorsed by Autodesk, the Blender Foundation or Elgato.</p>
 
 </div>

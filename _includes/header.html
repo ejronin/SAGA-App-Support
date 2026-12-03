@@ -95,6 +95,14 @@
 {%- if page.url contains '/blender/' -%}
   {%- assign is_blender = true -%}
 {%- endif -%}
+{%- assign is_streamdeck = false -%}
+{%- if page.url contains '/streamdeck/' -%}
+  {%- assign is_streamdeck = true -%}
+{%- endif -%}
+{%- assign is_brand = false -%}
+{%- if page.url contains '/brand/' -%}
+  {%- assign is_brand = true -%}
+{%- endif -%}
 {%- assign is_platform_root = false -%}
 {%- if page.url == '/' -%}
   {%- assign is_platform_root = true -%}
@@ -107,6 +115,10 @@
       <span class="site-title-product">SAGA</span>
       {%- if is_platform_root -%}
         <span class="site-title-section">Platforms</span>
+      {%- elsif is_streamdeck -%}
+        <span class="site-title-section">Stream Deck · Coming Soon</span>
+      {%- elsif is_brand -%}
+        <span class="site-title-section">Brand Standards</span>
       {%- elsif is_blender -%}
         <span class="site-title-section">Blender · Coming Soon</span>
       {%- else -%}
@@ -126,9 +138,10 @@
       </label>
 
       <div class="trigger" id="primary-navigation">
-        {%- if is_platform_root or is_blender -%}
-          <a class="page-link{% if page.url == '/fusion/' %} is-current{% endif %}" href="{{ '/fusion/' | relative_url }}">Fusion Docs</a>
-          <a class="page-link{% if is_blender %} is-current{% endif %}" href="{{ '/blender/' | relative_url }}"{% if is_blender %} aria-current="page"{% endif %}>Blender · Coming Soon</a>
+        {%- if is_platform_root or is_blender or is_streamdeck or is_brand -%}
+          <a class="page-link{% if page.url == '/fusion/' %} is-current{% endif %}" href="{{ '/fusion/' | relative_url }}">Fusion</a>
+          <a class="page-link{% if is_blender %} is-current{% endif %}" href="{{ '/blender/' | relative_url }}"{% if is_blender %} aria-current="page"{% endif %}>Blender</a>
+          <a class="page-link{% if is_streamdeck %} is-current{% endif %}" href="{{ '/streamdeck/' | relative_url }}"{% if is_streamdeck %} aria-current="page"{% endif %}>Stream Deck</a>
           <a class="page-link" href="{{ '/support.html' | relative_url }}">Support</a>
         {%- else -%}
           {%- assign default_paths = site.pages | map: "path" -%}

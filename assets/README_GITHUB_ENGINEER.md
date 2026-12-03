@@ -1,5 +1,7 @@
 # SAGA brand assets
 
+The [SAGA Werkform brand book](../brand/index.md) is the governing document for identity and design standards.
+
 Werkform R2 is the approved SAGA visual identity. Use the editable SVG masters in this directory; the former raster logo family is retired and remains available in Git history. Do not use old gradient marks or third-party logo graphics in new brand collateral.
 
 | Asset | Use |
