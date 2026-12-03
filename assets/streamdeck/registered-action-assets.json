@@ -1,5 +1,5 @@
 {
-  "revision": "Werkform R2 / SD registered artwork 1.0",
+  "revision": "Werkform R2 / SD registered artwork 1.1 — review candidate",
   "basis": "Engineering reconciliation 1.0; plugin 0.1.2.0 / Workstation Test B",
   "scope": "Two registered actions only; not a shipping feature claim. Test B unchanged; no plugin code modified.",
   "canonical": {
@@ -73,7 +73,7 @@
           "predicate": "Ambiguous discovery, explicit guard refusal needing user action, or terminal unknown after fresh-state reconciliation. Generic rejection alone cannot identify dirty data.",
           "asset": "keys/toggle-saga-attention.svg",
           "availability": "conditional; use only authoritative predicate",
-          "selectionRule": "Select MULTIPLE FUSION only on verified multiple sessions, CHECK FUSION only for known single authenticated session. For other ambiguity, do not guess; SDK must clarify whether a distinct generic ambiguity face is required."
+          "selectionRule": "MULTIPLE FUSION only for multiple authenticated sessions with distinct recorded process IDs. CHECK CONNECTION for generic ambiguity. CHECK FUSION remains for a known connected host with actionable guard refusal or unresolved unknown. Do not select a session or replay a command in ambiguous discovery."
         },
         "Failed": {
           "applicability": "C",
@@ -117,6 +117,14 @@
             "asset": "keys/toggle-saga-check-fusion.svg",
             "label": "CHECK FUSION",
             "when": "single authenticated host; actionable guard refusal or unreconciled unknown; no dirty/entitlement-specific assertion"
+          },
+          {
+            "asset": "keys/toggle-saga-check-connection.svg",
+            "label": "CHECK CONNECTION",
+            "when": "SDK classifies generic ambiguity (excessive pairing files or duplicate process identifiers); no verified distinct-session multiplicity",
+            "animation": "none",
+            "border": "#E6B45C",
+            "rasterArchive": "registered-check-connection-raster-delta.zip"
           }
         ],
         "Disabled": [
@@ -175,7 +183,8 @@
           40
         ],
         "paths": "<size>/<SVG relative path with .png extension>; list/<20 or 40>/<design-id>.png",
-        "microSvg": "micro/<key or motion SVG path> for 72 px"
+        "microSvg": "micro/<key or motion SVG path> for 72 px",
+        "deltaArchive": "registered-check-connection-raster-delta.zip"
       }
     },
     "com.ejronin.saga-poc.status": {
@@ -225,7 +234,7 @@
           "predicate": "Multiple authenticated Fusion sessions or discovery ambiguity; do not choose a session silently.",
           "asset": "keys/connection-attention.svg",
           "availability": "conditional; use only authoritative predicate",
-          "selectionRule": "MULTIPLE FUSION only on verified multiple sessions. Other discovery ambiguity has no separately specified face; SDK must confirm whether a distinct generic attention face is necessary."
+          "selectionRule": "MULTIPLE FUSION only for multiple authenticated sessions with distinct recorded process IDs. CHECK CONNECTION for generic ambiguity. Do not select a session or replay a command in ambiguous discovery."
         },
         "Failed": {
           "applicability": "—",
@@ -252,6 +261,14 @@
             "asset": "keys/connection-attention.svg",
             "label": "MULTIPLE FUSION",
             "when": "multiple authenticated Fusion sessions; no session silently chosen"
+          },
+          {
+            "asset": "keys/connection-check-connection.svg",
+            "label": "CHECK CONNECTION",
+            "when": "SDK classifies generic ambiguity (excessive pairing files or duplicate process identifiers); no verified distinct-session multiplicity",
+            "animation": "none",
+            "border": "#E6B45C",
+            "rasterArchive": "registered-check-connection-raster-delta.zip"
           }
         ]
       },
@@ -298,7 +315,8 @@
           40
         ],
         "paths": "<size>/<SVG relative path with .png extension>; list/<20 or 40>/<design-id>.png",
-        "microSvg": null
+        "microSvg": null,
+        "deltaArchive": "registered-check-connection-raster-delta.zip"
       }
     }
   },
@@ -407,5 +425,27 @@
       "browserSnapshotValidityMs": 2000
     },
     "testScope": "Test B unchanged; validate native visibility, clean-only close, repeated input, cancel, stale responses, disconnect/reconnect, multiple sessions, no Fusion launch, customization, legibility; no encoder artwork finalized."
+  },
+  "previousBaseline": "8d1b84d44eab77ce0e0489421644a92aa0210cd0",
+  "discoveryClassification": {
+    "offline": "No authenticated session",
+    "connected": "One authenticated session",
+    "multipleFusion": "Multiple authenticated sessions with distinct recorded process IDs",
+    "genericAmbiguity": "Excessive pairing-file counts or duplicate process identifiers; no verified distinct-session multiplicity",
+    "excluded": "Invalid authentication or session mismatch; excluded from verified sessions"
+  },
+  "rasterDelta": {
+    "archive": "registered-check-connection-raster-delta.zip",
+    "baseArchive": "registered-raster-exports.zip",
+    "baseCommit": "8d1b84d44eab77ce0e0489421644a92aa0210cd0",
+    "sizes": [
+      72,
+      96,
+      112,
+      120,
+      144
+    ],
+    "files": 10,
+    "approval": "Pending owner visual approval; integrate after Test B"
   }
 }

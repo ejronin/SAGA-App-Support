@@ -51,7 +51,7 @@ Workspace toggles native palette visibility in already-running Fusion; close is 
 
 [Transparent white Connection list icon](../assets/streamdeck/glyphs/connection.svg).
 
-For any other discovery ambiguity not establishing multiplicity, do not assert MULTIPLE FUSION. The current contract does not specify a separate exact label/predicate; reconcile that edge with the SDK engineer before wiring the face. Connection has no Press, Processing, Confirmed, Failed or Disabled art; busy does not disable observation.
+Generic discovery ambiguity uses CHECK CONNECTION, not MULTIPLE FUSION, as defined in the review supplement below. Connection has no Press, Processing, Confirmed, Failed or Disabled art; busy does not disable observation.
 
 ## Construction and color
 
@@ -89,3 +89,25 @@ One fresh authenticated protocol-1 session or offline/ambiguous; fresh state sup
 Timing is from the handoff: 500 ms discovery poll, 2 s HTTP call timeout, 250 ms command status polling, nominal 12 s polling budget (not a hard end-to-end deadline), 8 s native open wait, 2 s close guard and 2 s browser snapshot validity. Use the existing 200 ms connection animation interval. No fabricated completion percentages.
 
 Test B remains unchanged. Verify actual native visibility, clean-only close, cancellation, repeated input, stale responses, host/device disconnect and reconnect, multiple sessions, no Fusion launch, physical legibility and customization. Maintain UUIDs and assignments. Both manifest actions currently disable multi-actions and key logic; this artwork does not change those behaviors. Finalized visual masters do not establish release readiness or any new supported action or device.
+
+## Discovery ambiguity supplement — 1.1 review
+
+Accepted artwork baseline: [8d1b84d](https://github.com/ejronin/SAGA-App-Support/commit/8d1b84d44eab77ce0e0489421644a92aa0210cd0). Owner visual approval pending for the additive artwork only. Engineering reports six controlled-fixture tests passed for the separate discovery classification prototype; this does not qualify runtime integration or change Test B.
+
+| Discovery result | Face |
+| --- | --- |
+| No authenticated session | Offline |
+| One authenticated session | Connected / Closed / Open as appropriate |
+| Multiple authenticated sessions with distinct recorded process IDs | Multiple Fusion |
+| Excessive pairing files | Check Connection |
+| Duplicate process identifiers | Check Connection |
+| Invalid authentication or session mismatch | Exclude from verified sessions |
+
+| Action | Static face |
+| --- | --- |
+| Workspace | ![Check Connection](../assets/streamdeck/keys/toggle-saga-check-connection.svg) |
+| Connection | ![Check Connection](../assets/streamdeck/keys/connection-check-connection.svg) |
+
+The amber border remains static. This is an Attention variant, not a new operational category. Do not attempt a command, select an ambiguous session, display green connection health, or restart the connecting pulse on this result. The Workspace CHECK FUSION face remains separate for a known connected host. Preserve read-only Connection behavior, UUIDs, all original files and animation frames.
+
+[Native-size proof](../assets/streamdeck/proofs/registered-check-connection.png) (72, 96, 112, 120, 144 px left to right; Workspace top). [Raster delta](../assets/streamdeck/registered-check-connection-raster-delta.zip): ten PNGs in the existing size/key directory convention. Apply alongside—not instead of—the accepted archive. [UUID mapping](../assets/streamdeck/registered-action-assets.json). Test B remains the unchanged next functional gate.
