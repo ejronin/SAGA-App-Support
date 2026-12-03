@@ -1,8 +1,13 @@
 <p align="center">
-  <img src="assets/saga-for-fusion.png" alt="SAGA for Fusion" width="520">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/saga-logo.svg">
+    <img src="assets/saga-logo-light.svg" alt="SAGA — Assembly Guide Authoring" width="510">
+  </picture>
 </p>
 
 # SAGA App Support
+
+Every build tells a story.
 
 Official support and policy repository for **SAGA — Shawn’s Assembly Guide Authoring for Autodesk Fusion**.
 

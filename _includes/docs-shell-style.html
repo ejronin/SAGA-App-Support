@@ -16,7 +16,7 @@
   max-height: calc(100vh - 102px);
   padding: 0.15rem 1.3rem 1rem 0;
   overflow-y: auto;
-  border-right: 1px solid #42474d;
+  border-right: 1px solid var(--saga-border);
 }
 
 .docs-nav-group + .docs-nav-group {
@@ -25,7 +25,7 @@
 
 .docs-nav-heading {
   margin: 0 0 0.42rem;
-  color: #8f98a3;
+  color: var(--saga-muted);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -37,7 +37,7 @@
   display: block;
   margin: 0.06rem 0;
   padding: 0.38rem 0.5rem;
-  color: #cbd1d7;
+  color: var(--saga-paper);
   border-left: 2px solid transparent;
   font-size: 0.91rem;
   line-height: 1.35;
@@ -46,20 +46,20 @@
 
 .docs-nav-link:hover,
 .docs-nav-link:focus-visible {
-  color: #f5f7fa;
-  background: #2b3035;
+  color: var(--saga-paper);
+  background: var(--saga-surface);
   text-decoration: none;
 }
 
 .docs-nav-link.is-current {
-  color: #f5f7fa;
-  background: #292e33;
-  border-left-color: #48c7d8;
+  color: var(--saga-paper);
+  background: var(--saga-surface);
+  border-left-color: var(--saga-cyan);
   font-weight: 600;
 }
 
 .docs-nav-group--quiet .docs-nav-link {
-  color: #aeb5bd;
+  color: var(--saga-muted);
 }
 
 .docs-article {
@@ -70,7 +70,7 @@
   max-width: 78ch;
   margin-bottom: 1.6rem;
   padding: 0 0 1.1rem;
-  border-bottom: 1px solid #42474d;
+  border-bottom: 1px solid var(--saga-border);
 }
 
 .docs-page-header .post-title {
@@ -81,7 +81,7 @@
 
 .docs-page-section {
   margin: 0 0 0.35rem;
-  color: #7ddfed;
+  color: var(--saga-cyan);
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -90,7 +90,7 @@
 
 .docs-page-description {
   margin: 0;
-  color: #bfc5cc;
+  color: var(--saga-muted);
   font-size: 1.04rem;
   line-height: 1.55;
 }

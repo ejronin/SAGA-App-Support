@@ -4,9 +4,9 @@
   top: 0;
   z-index: 40;
   min-height: 0;
-  background: #202327;
-  border-top: 3px solid #0ea5b7;
-  border-bottom: 1px solid #4a4f55;
+  background: var(--saga-carbon);
+  border-top: 3px solid var(--saga-cyan);
+  border-bottom: 1px solid var(--saga-border);
 }
 
 .site-header .site-header-inner {
@@ -20,10 +20,10 @@
 .site-title,
 .site-title:visited {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.5rem;
   margin: 0;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1rem;
   line-height: 1.2;
   text-decoration: none;
@@ -37,7 +37,7 @@
 }
 
 .site-title-section {
-  color: #aeb5bd;
+  color: var(--saga-muted);
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -57,22 +57,22 @@
 .site-nav .page-link:visited {
   margin: 0;
   padding: 0.48rem 0.62rem;
-  color: #d9dde2;
+  color: var(--saga-paper);
   border-radius: 4px;
   text-decoration: none;
 }
 
 .site-nav .page-link:hover,
 .site-nav .page-link:focus-visible {
-  color: #f5f7fa;
-  background: #2d3238;
+  color: var(--saga-paper);
+  background: var(--saga-surface);
   text-decoration: none;
 }
 
 .site-nav .page-link.is-current {
-  color: #f5f7fa;
-  background: #30363d;
-  box-shadow: inset 0 -2px 0 #48c7d8;
+  color: var(--saga-paper);
+  background: var(--saga-surface);
+  box-shadow: inset 0 -2px 0 var(--saga-cyan);
 }
 
 @media screen and (max-width: 600px) {
@@ -103,6 +103,7 @@
 <header class="site-header" role="banner">
   <div class="wrapper site-header-inner">
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}" aria-label="SAGA home">
+      <img src="{{ '/assets/saga-micro.svg' | relative_url }}" width="24" height="24" alt="" aria-hidden="true">
       <span class="site-title-product">SAGA</span>
       {%- if is_platform_root -%}
         <span class="site-title-section">Platforms</span>

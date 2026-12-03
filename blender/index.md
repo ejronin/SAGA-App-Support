@@ -6,13 +6,13 @@ permalink: /blender/
 
 <style>
 .blender-coming-soon {
-  --docs-border: #42474d;
-  --docs-panel: #1d2024;
-  --docs-panel-strong: #23272c;
-  --docs-text: #dfe3e7;
-  --docs-muted: #bbc2ca;
-  --docs-accent: #7ddfed;
-  --blender-accent: #f28c28;
+  --docs-border: var(--saga-border);
+  --docs-panel: var(--saga-surface);
+  --docs-panel-strong: var(--saga-surface);
+  --docs-text: var(--saga-paper);
+  --docs-muted: var(--saga-muted);
+  --docs-accent: var(--saga-cyan);
+  --blender-accent: var(--saga-cyan);
 }
 
 .blender-coming-soon .platform-brand {
@@ -33,9 +33,9 @@ permalink: /blender/
   display: table;
   margin: 0 auto 1.15rem;
   padding: 0.34rem 0.72rem;
-  color: #fff3e6;
-  background: #4a2c12;
-  border: 1px solid #8c5320;
+  color: var(--saga-muted);
+  background: var(--saga-surface);
+  border: 1px solid var(--saga-border);
   border-radius: 999px;
   font-size: 0.78rem;
   font-weight: 800;
@@ -46,7 +46,7 @@ permalink: /blender/
 .blender-coming-soon .platform-intro {
   max-width: 74ch;
   margin: 0 auto 1.5rem;
-  color: #d6dbe0;
+  color: var(--saga-paper);
   font-size: 1.09rem;
   line-height: 1.6;
   text-align: center;
@@ -68,7 +68,7 @@ permalink: /blender/
 .blender-coming-soon .purchase-copy strong {
   display: block;
   margin-bottom: 0.25rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1.08rem;
 }
 
@@ -80,8 +80,8 @@ permalink: /blender/
 .blender-coming-soon .purchase-link:visited {
   flex: 0 0 auto;
   padding: 0.62rem 0.85rem;
-  color: #17100a;
-  background: #f3a14c;
+  color: var(--saga-carbon);
+  background: var(--saga-cyan);
   border-radius: 5px;
   font-weight: 800;
   text-decoration: none;
@@ -89,7 +89,7 @@ permalink: /blender/
 
 .blender-coming-soon .purchase-link:hover,
 .blender-coming-soon .purchase-link:focus-visible {
-  background: #ffb96e;
+  background: var(--saga-cyan);
   text-decoration: none;
 }
 
@@ -103,7 +103,7 @@ permalink: /blender/
 }
 
 .blender-coming-soon .overview-panel strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .blender-coming-soon h2 {
@@ -131,7 +131,7 @@ permalink: /blender/
 .blender-coming-soon .roadmap-card strong {
   display: block;
   margin-bottom: 0.38rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .blender-coming-soon .difference-card span,
@@ -150,7 +150,7 @@ permalink: /blender/
   position: absolute;
   top: 0.72rem;
   left: 1.05rem;
-  color: #f5a24d;
+  color: var(--saga-muted);
   font-size: 0.69rem;
   font-weight: 800;
   letter-spacing: 0.07em;
@@ -160,7 +160,7 @@ permalink: /blender/
 .blender-coming-soon .workflow-line {
   margin: 1rem 0 2rem;
   padding: 1rem 1.1rem;
-  color: #d4dae0;
+  color: var(--saga-paper);
   background: var(--docs-panel-strong);
   border: 1px solid var(--docs-border);
   border-radius: 6px;
@@ -168,12 +168,12 @@ permalink: /blender/
 }
 
 .blender-coming-soon .workflow-line strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .blender-coming-soon .platform-back {
   margin-top: 2rem;
-  color: #aeb5bd;
+  color: var(--saga-muted);
   font-size: 0.94rem;
 }
 
@@ -199,7 +199,7 @@ permalink: /blender/
 <div class="blender-coming-soon">
 
 <p class="platform-brand">
-  <img src="{{ '/assets/SAGA for Blender.png' | relative_url }}" alt="SAGA for Blender">
+  <img src="{{ '/assets/saga-for-blender.svg' | relative_url }}" alt="SAGA for Blender">
 </p>
 
 <span class="coming-soon-badge">Coming Soon</span>

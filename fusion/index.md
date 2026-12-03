@@ -6,12 +6,12 @@ permalink: /fusion/
 
 <style>
 .platform-doc-home {
-  --docs-border: #42474d;
-  --docs-panel: #1d2024;
-  --docs-panel-hover: #252a30;
-  --docs-text: #dfe3e7;
-  --docs-muted: #bbc2ca;
-  --docs-accent: #7ddfed;
+  --docs-border: var(--saga-border);
+  --docs-panel: var(--saga-surface);
+  --docs-panel-hover: var(--saga-surface);
+  --docs-text: var(--saga-paper);
+  --docs-muted: var(--saga-muted);
+  --docs-accent: var(--saga-cyan);
 }
 
 .platform-doc-home .platform-brand {
@@ -31,7 +31,7 @@ permalink: /fusion/
 .platform-doc-home .platform-intro {
   max-width: 70ch;
   margin: 0 auto 1.35rem;
-  color: #cfd4da;
+  color: var(--saga-paper);
   font-size: 1.08rem;
   line-height: 1.55;
   text-align: center;
@@ -45,18 +45,18 @@ permalink: /fusion/
   padding: 0.85rem 1rem;
   background: var(--docs-panel);
   border: 1px solid var(--docs-border);
-  border-left: 3px solid #0ea5b7;
+  border-left: 3px solid var(--saga-cyan);
   border-radius: 5px;
 }
 
 .platform-doc-home .docs-status strong,
 .platform-doc-home .docs-fact strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .platform-doc-home .docs-status span,
 .platform-doc-home .docs-fact span {
-  color: #cbd1d7;
+  color: var(--saga-paper);
 }
 
 .platform-doc-home .purchase-panel {
@@ -68,14 +68,14 @@ permalink: /fusion/
   padding: 1rem 1.1rem;
   background: var(--docs-panel);
   border: 1px solid var(--docs-border);
-  border-left: 3px solid #0ea5b7;
+  border-left: 3px solid var(--saga-cyan);
   border-radius: 6px;
 }
 
 .platform-doc-home .purchase-copy strong {
   display: block;
   margin-bottom: 0.25rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1.08rem;
 }
 
@@ -87,8 +87,8 @@ permalink: /fusion/
 .platform-doc-home .purchase-link:visited {
   flex: 0 0 auto;
   padding: 0.62rem 0.85rem;
-  color: #091316;
-  background: #7ddfed;
+  color: var(--saga-carbon);
+  background: var(--saga-cyan);
   border-radius: 5px;
   font-weight: 800;
   text-decoration: none;
@@ -96,7 +96,7 @@ permalink: /fusion/
 
 .platform-doc-home .purchase-link:hover,
 .platform-doc-home .purchase-link:focus-visible {
-  background: #a5edf6;
+  background: var(--saga-cyan);
   text-decoration: none;
 }
 
@@ -128,7 +128,7 @@ permalink: /fusion/
 .platform-doc-home .docs-index-card strong {
   display: block;
   margin-bottom: 0.35rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1.03rem;
 }
 
@@ -150,9 +150,9 @@ permalink: /fusion/
 
 .platform-doc-home .docs-index-card:hover,
 .platform-doc-home .docs-index-card:focus-visible {
-  color: #f5f7fa;
+  color: var(--saga-paper);
   background: var(--docs-panel-hover);
-  border-color: #5b626a;
+  border-color: var(--saga-border);
   text-decoration: none;
 }
 
@@ -175,7 +175,7 @@ permalink: /fusion/
 
 .platform-doc-home .platform-back {
   margin-top: 2rem;
-  color: #aeb5bd;
+  color: var(--saga-muted);
   font-size: 0.94rem;
 }
 
@@ -208,7 +208,7 @@ permalink: /fusion/
 <div class="platform-doc-home">
 
 <p class="platform-brand">
-  <img src="{{ '/assets/SAGA for Fusion.png' | relative_url }}" alt="SAGA for Fusion">
+  <img src="{{ '/assets/saga-for-fusion.svg' | relative_url }}" alt="SAGA for Fusion">
 </p>
 
 <p class="platform-intro">Create clear, illustrated assembly guides directly from Autodesk Fusion with SAGA's project, parts, step, markup, configuration, and PDF-authoring workflow.</p>

@@ -3,22 +3,35 @@
 
 @import "minima";
 
-/* SAGA charcoal theme and documentation layout */
+/* SAGA Werkform R2 — canonical website color roles. */
 :root {
   color-scheme: dark;
+  --saga-carbon: #171C22;
+  --saga-surface: #222A32;
+  --saga-paper: #F2EFE7;
+  --saga-ink: #20364E;
+  --saga-blue: #3D79B5;
+  --saga-cyan: #74C5CD;
+  --saga-muted: #A7B3BD;
+  --saga-amber: #E6B45C;
+  --saga-green: #70D3A0;
+  --saga-red: #FF8383;
+  --saga-lightblue: #245789;
+  --saga-lightteal: #246B73;
+  --saga-border: #46535F;
 }
 
 html,
 body {
-  background: #24272b;
-  color: #e8eaed;
+  background: var(--saga-carbon);
+  color: var(--saga-paper);
 }
 
 body,
 .site-header,
 .site-footer,
 .page-content {
-  background: #24272b;
+  background: var(--saga-carbon);
 }
 
 /* Keep Minima's gutters inside the viewport instead of adding them to it. */
@@ -29,8 +42,8 @@ body,
 }
 
 .site-header {
-  border-top-color: #0ea5b7;
-  border-bottom-color: #4a4f55;
+  border-top-color: var(--saga-cyan);
+  border-bottom-color: var(--saga-border);
 }
 
 .site-title,
@@ -45,7 +58,7 @@ body,
 .post-content h4,
 .post-content h5,
 .post-content h6 {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 body,
@@ -56,17 +69,17 @@ dd,
 blockquote,
 .post-meta,
 .footer-col-wrapper {
-  color: #e0e3e7;
+  color: var(--saga-paper);
 }
 
 a,
 a:visited {
-  color: #48c7d8;
+  color: var(--saga-cyan);
 }
 
 a:hover,
 a:focus {
-  color: #7ddfed;
+  color: var(--saga-cyan);
   text-decoration-thickness: 2px;
 }
 
@@ -74,7 +87,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 label:focus-visible {
-  outline: 3px solid #7ddfed;
+  outline: 3px solid var(--saga-cyan);
   outline-offset: 3px;
 }
 
@@ -90,47 +103,47 @@ label:focus-visible {
 }
 
 hr {
-  border-color: #4a4f55;
+  border-color: var(--saga-border);
 }
 
 pre,
 code {
-  background: #1b1d20;
-  border-color: #4a4f55;
-  color: #f1f3f5;
+  background: var(--saga-carbon);
+  border-color: var(--saga-border);
+  color: var(--saga-paper);
 }
 
 blockquote {
-  border-left-color: #5b626a;
+  border-left-color: var(--saga-border);
 }
 
 table {
-  color: #e8eaed;
-  background: #24272b;
-  border-color: #4a4f55;
+  color: var(--saga-paper);
+  background: var(--saga-carbon);
+  border-color: var(--saga-border);
 }
 
 table tr:nth-child(even) {
-  background: #2d3136;
+  background: var(--saga-surface);
 }
 
 table th {
-  background: #30353b;
-  color: #f5f7fa;
-  border-color: #5b626a;
-  border-bottom-color: #6b737c;
+  background: var(--saga-surface);
+  color: var(--saga-paper);
+  border-color: var(--saga-border);
+  border-bottom-color: var(--saga-border);
 }
 
 table td {
-  border-color: #4a4f55;
+  border-color: var(--saga-border);
 }
 
 .site-footer {
-  border-top-color: #4a4f55;
+  border-top-color: var(--saga-border);
 }
 
 .svg-icon {
-  fill: #c7cbd1;
+  fill: var(--saga-muted);
 }
 
 .site-nav .page-link {
@@ -166,7 +179,7 @@ table td {
 .post-content h2 {
   margin-top: 2.4rem;
   padding-top: 0.35rem;
-  border-top: 1px solid #42474d;
+  border-top: 1px solid var(--saga-border);
 }
 
 .post-content h3 {
@@ -199,9 +212,9 @@ table td {
 .start-card:visited {
   display: block;
   padding: 1rem 1.05rem;
-  color: #e8eaed;
-  background: #1d2024;
-  border: 1px solid #4a4f55;
+  color: var(--saga-paper);
+  background: var(--saga-surface);
+  border: 1px solid var(--saga-border);
   border-radius: 7px;
   text-decoration: none;
 }
@@ -209,20 +222,20 @@ table td {
 .start-card strong {
   display: block;
   margin-bottom: 0.35rem;
-  color: #7ddfed;
+  color: var(--saga-cyan);
   font-size: 1.05rem;
 }
 
 .start-card span {
   display: block;
-  color: #d4d8dd;
+  color: var(--saga-paper);
   line-height: 1.5;
 }
 
 .start-card:hover,
 .start-card:focus-visible {
-  border-color: #0ea5b7;
-  background: #24292e;
+  border-color: var(--saga-cyan);
+  background: var(--saga-surface);
   text-decoration: none;
 }
 
@@ -237,7 +250,7 @@ table td {
   max-width: 100%;
   height: auto;
   margin: 0 auto;
-  border: 1px solid #4a4f55;
+  border: 1px solid var(--saga-border);
   border-radius: 8px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
 }
@@ -259,7 +272,7 @@ table td {
 
 .guide-shot figcaption {
   margin-top: 0.65rem;
-  color: #b8bec6;
+  color: var(--saga-muted);
   font-size: 0.92rem;
 }
 
@@ -267,9 +280,9 @@ table td {
 .page-toc {
   margin: 1.25rem 0 1.75rem;
   padding: 1rem 1.15rem;
-  background: #1d2024;
-  border: 1px solid #4a4f55;
-  border-left: 4px solid #0ea5b7;
+  background: var(--saga-surface);
+  border: 1px solid var(--saga-border);
+  border-left: 4px solid var(--saga-cyan);
   border-radius: 6px;
 }
 
@@ -281,7 +294,7 @@ table td {
 .page-toc strong {
   display: block;
   margin-bottom: 0.65rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1.02rem;
 }
 
@@ -305,7 +318,7 @@ table td {
   position: absolute;
   left: 0;
   top: 0;
-  color: #48c7d8;
+  color: var(--saga-cyan);
   font-weight: 700;
 }
 
@@ -316,12 +329,12 @@ table td {
   gap: 0.35rem 1rem;
   margin-top: 0.8rem;
   padding-top: 1rem;
-  border-top: 1px solid #42474d;
+  border-top: 1px solid var(--saga-border);
   font-size: 0.94rem;
 }
 
 .footer-secondary strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
   margin-right: 0.2rem;
 }
 
@@ -331,7 +344,7 @@ table td {
 
 /* Make the important Discard Changes consequence easier to spot in the reference table. */
 #leaving-markup-with-unapplied-changes + p + table tbody tr:nth-child(2) td {
-  background: #332d22;
+  background: var(--saga-surface);
 }
 
 @media screen and (max-width: 780px) {
@@ -346,8 +359,8 @@ table td {
 
 @media screen and (max-width: 600px) {
   .site-nav {
-    background: #24272b;
-    border-color: #4a4f55;
+    background: var(--saga-carbon);
+    border-color: var(--saga-border);
   }
 
   /* Minima hides this checkbox completely; keep it keyboard-focusable instead. */
@@ -365,13 +378,13 @@ table td {
   }
 
   .site-nav .nav-trigger:focus-visible + label {
-    outline: 3px solid #7ddfed;
+    outline: 3px solid var(--saga-cyan);
     outline-offset: 3px;
     border-radius: 4px;
   }
 
   .site-nav .menu-icon > svg {
-    fill: #e8eaed;
+    fill: var(--saga-paper);
   }
 
   .post-content {
@@ -386,7 +399,7 @@ table td {
     overflow-x: auto;
     overscroll-behavior-inline: contain;
     -webkit-overflow-scrolling: touch;
-    scrollbar-color: #6b737c #1d2024;
+    scrollbar-color: var(--saga-border) var(--saga-surface);
   }
 
   .post-content table th,
@@ -398,4 +411,12 @@ table td {
   .brand-mark img {
     max-width: min(520px, 100%);
   }
+}
+
+/* Preserve the existing documentation layout; use the approved vector identity. */
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.site-title img { display: block; width: 24px; height: 24px; flex: 0 0 auto; }
+@media (prefers-reduced-motion: reduce) {
+  .saga-platform-home .platform-card { transition: none; }
+  .saga-platform-home .platform-card:hover, .saga-platform-home .platform-card:focus-visible { transform: none; }
 }

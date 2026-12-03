@@ -1,16 +1,22 @@
-# GitHub Engineer - SAGA Brand Asset Instructions
+# SAGA brand assets
 
-## Canonical marks
+Werkform R2 is the approved SAGA visual identity. Use the editable SVG masters in this directory; the former raster logo family is retired and remains available in Git history. Do not use old gradient marks or third-party logo graphics in new brand collateral.
 
-- `../01_APPROVED_MASTERS/SAGA_BOOK_ONLY_APPROVED_MASTER_1254.png`: canonical text-free book symbol.
-- `../01_APPROVED_MASTERS/SAGA_INAPP_PDF_APPROVED_MASTER_1254.png`: canonical SAGA-over-book treatment.
+| Asset | Use |
+| --- | --- |
+| `saga-logo.svg` | Primary lockup on dark surfaces |
+| `saga-logo-light.svg` | Primary lockup on light surfaces |
+| `saga-logo-mono-*.svg` | One-color reproduction |
+| `saga-symbol*.svg` | Book symbol, without lettering |
+| `saga-micro.svg`, `favicon.svg` | Small-size display |
+| `saga-wordmark.svg` | Custom vector lettering on light surfaces |
+| `saga-for-*.svg` | Compatibility lockups; not independent trademarks or release announcements |
+| `brand-palette.json` | Approved color values |
 
-## Website use
+SAGA originally stands for Shawn’s Assembly Guide Authoring. Public product descriptor: Assembly Guide Authoring. Every build tells a story.
 
-The support site may identify platform-specific areas as **SAGA for Fusion** and **SAGA for Blender**. The files in this folder are contextual references, not Autodesk submission assets. Keep the core SAGA book geometry and SAGA identity visually consistent across both product pages.
+The logo uses mirrored 30° pages, an 8-unit spine, and complementary 60° A diagonals. Keep the vector geometry unchanged. Do not stretch, add gradients, or reconstruct the wordmark with a font. Use dark and light variants as intended. Use Carbon and Technical Paper for reading contrast; cyan for interaction, amber for attention, green for confirmation, red for failure. Never use state color alone. Instrument Blue is a graphic color, not normal-size dark-background text.
 
-## Hard separation rule
+Third-party names identify compatibility only. Do not incorporate Autodesk, Blender, or Elgato logos without authorization. Preserve authentic host-interface screenshots. Store and application-package assets must be exported and qualified separately; this public support repository does not ship the application or plugin.
 
-**Never copy `REFERENCE_ONLY_SAGA_for_Blender.png` or any Blender-specific branding into the Fusion `.bundle`, Publisher Corner upload, Autodesk submission folder, or Fusion application package.**
-
-For Fusion documentation, the preferred product identity remains SAGA, with `for Fusion` used only where the page needs to distinguish platforms.
+Stream Deck control artwork remains subject to action inventory reconciliation and physical device qualification. Do not publish sample control states as supported product features.

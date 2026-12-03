@@ -2,8 +2,8 @@
 .site-footer {
   margin-top: 2.5rem;
   padding: 1.35rem 0 1.5rem;
-  background: #202327;
-  border-top: 1px solid #4a4f55;
+  background: var(--saga-carbon);
+  border-top: 1px solid var(--saga-border);
 }
 
 .docs-footer-main {
@@ -13,8 +13,10 @@
   gap: 1.5rem;
 }
 
+.docs-footer-brand { display: inline-flex; align-items: center; gap: 0.45rem; }
+
 .docs-footer-main strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .docs-footer-support {
@@ -27,13 +29,13 @@
   gap: 0.35rem 1rem;
   margin-top: 0.9rem;
   padding-top: 0.85rem;
-  border-top: 1px solid #383d43;
+  border-top: 1px solid var(--saga-border);
   font-size: 0.92rem;
 }
 
 .docs-footer-note {
   margin: 0.8rem 0 0;
-  color: #929aa3;
+  color: var(--saga-muted);
   font-size: 0.85rem;
 }
 
@@ -54,7 +56,7 @@
 
   <div class="wrapper">
     <div class="docs-footer-main">
-      <strong>SAGA Documentation</strong>
+      <strong class="docs-footer-brand"><img src="{{ '/assets/saga-micro.svg' | relative_url }}" width="24" height="24" alt="" aria-hidden="true"> SAGA Documentation</strong>
       <a class="docs-footer-support" href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a>
     </div>
 

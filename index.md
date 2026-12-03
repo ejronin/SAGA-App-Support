@@ -5,12 +5,12 @@ title: SAGA
 
 <style>
 .saga-platform-home {
-  --docs-border: #42474d;
-  --docs-panel: #1d2024;
-  --docs-panel-hover: #252a30;
-  --docs-text: #dfe3e7;
-  --docs-muted: #bbc2ca;
-  --docs-accent: #7ddfed;
+  --docs-border: var(--saga-border);
+  --docs-panel: var(--saga-surface);
+  --docs-panel-hover: var(--saga-surface);
+  --docs-text: var(--saga-paper);
+  --docs-muted: var(--saga-muted);
+  --docs-accent: var(--saga-cyan);
 }
 
 .saga-platform-home .saga-master {
@@ -22,25 +22,16 @@ title: SAGA
 }
 
 .saga-platform-home .saga-master img {
-  width: min(170px, 28vw);
+  width: min(510px, 100%);
   height: auto;
   border: 0;
   box-shadow: none;
 }
 
-.saga-platform-home .saga-master-name {
-  color: #f5f7fa;
-  font-family: Montserrat, "Arial Black", "Helvetica Neue", sans-serif;
-  font-size: clamp(3rem, 8vw, 6.2rem);
-  font-weight: 800;
-  letter-spacing: 0.015em;
-  line-height: 0.95;
-}
-
 .saga-platform-home .platform-intro {
   max-width: 66ch;
   margin: 0 auto 2rem;
-  color: #cfd4da;
+  color: var(--saga-paper);
   font-size: 1.08rem;
   line-height: 1.6;
   text-align: center;
@@ -71,9 +62,9 @@ title: SAGA
 
 .saga-platform-home .platform-card:hover,
 .saga-platform-home .platform-card:focus-visible {
-  color: #f5f7fa;
+  color: var(--saga-paper);
   background: var(--docs-panel-hover);
-  border-color: #626a73;
+  border-color: var(--saga-border);
   text-decoration: none;
   transform: translateY(-2px);
 }
@@ -92,9 +83,9 @@ title: SAGA
   align-self: flex-start;
   margin-bottom: 0.65rem;
   padding: 0.27rem 0.55rem;
-  color: #dff8fb;
-  background: #17353a;
-  border: 1px solid #2c6972;
+  color: var(--saga-green);
+  background: var(--saga-surface);
+  border: 1px solid var(--saga-green);
   border-radius: 999px;
   font-size: 0.7rem;
   font-weight: 800;
@@ -103,22 +94,22 @@ title: SAGA
 }
 
 .saga-platform-home .platform-status.coming-soon {
-  color: #fff0df;
-  background: #4a2c12;
-  border-color: #8c5320;
+  color: var(--saga-muted);
+  background: var(--saga-surface);
+  border-color: var(--saga-border);
 }
 
 .saga-platform-home .platform-price {
   display: block;
   margin: -0.1rem 0 0.65rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 0.94rem;
   font-weight: 700;
 }
 
 .saga-platform-home .platform-card strong {
   margin-bottom: 0.45rem;
-  color: #f5f7fa;
+  color: var(--saga-paper);
   font-size: 1.05rem;
 }
 
@@ -132,10 +123,6 @@ title: SAGA
   padding-top: 1rem;
   color: var(--docs-accent);
   font-weight: 700;
-}
-
-.saga-platform-home .platform-card.blender .platform-action {
-  color: #f3a14c;
 }
 
 .saga-platform-home h2 {
@@ -156,17 +143,17 @@ title: SAGA
 }
 
 .saga-platform-home .difference-row strong {
-  color: #f5f7fa;
+  color: var(--saga-paper);
 }
 
 .saga-platform-home .difference-row span {
-  color: #cbd1d7;
+  color: var(--saga-paper);
   line-height: 1.5;
 }
 
 .saga-platform-home .home-note {
   margin-top: 2rem;
-  color: #aeb5bd;
+  color: var(--saga-muted);
   font-size: 0.9rem;
   line-height: 1.5;
 }
@@ -187,9 +174,7 @@ title: SAGA
     gap: 0.7rem;
   }
 
-  .saga-platform-home .saga-master img {
-    width: 105px;
-  }
+  .saga-platform-home .saga-master img { width: min(510px, 100%); }
 }
 </style>
 
@@ -199,15 +184,14 @@ title: SAGA
 <div class="saga-platform-home">
 
 <div class="saga-master" aria-label="SAGA">
-  <img src="{{ '/assets/SAGA_BookOnly_Transparent_512x512.png' | relative_url }}" alt="">
-  <span class="saga-master-name">SAGA</span>
+  <img src="{{ '/assets/saga-logo.svg' | relative_url }}" alt="SAGA — Assembly Guide Authoring" width="510" height="150">
 </div>
 
-<p class="platform-intro">SAGA turns 3D maker projects into clear, structured assembly guides. Choose the host application that matches the project you're documenting.</p>
+<p class="platform-intro">Every build tells a story. SAGA turns 3D maker projects into clear, structured assembly guides. Choose the host application that matches the project you're documenting.</p>
 
 <div class="platform-grid">
   <a class="platform-card fusion" href="{{ '/fusion/' | relative_url }}">
-    <img src="{{ '/assets/SAGA for Fusion.png' | relative_url }}" alt="SAGA for Fusion">
+    <img src="{{ '/assets/saga-for-fusion.svg' | relative_url }}" alt="SAGA for Fusion">
     <span class="platform-status">Marketplace Live</span>
     {% if fusion_commerce.show_purchase and fusion_commerce.price != '' %}<span class="platform-price">{{ fusion_commerce.price | escape }}</span>{% endif %}
     <strong>For Autodesk Fusion workflows</strong>
@@ -216,7 +200,7 @@ title: SAGA
   </a>
 
   <a class="platform-card blender" href="{{ '/blender/' | relative_url }}">
-    <img src="{{ '/assets/SAGA for Blender.png' | relative_url }}" alt="SAGA for Blender">
+    <img src="{{ '/assets/saga-for-blender.svg' | relative_url }}" alt="SAGA for Blender">
     <span class="platform-status coming-soon">Coming Soon</span>
     {% if blender_commerce.show_purchase and blender_commerce.price != '' %}<span class="platform-price">{{ blender_commerce.price | escape }}</span>{% endif %}
     <strong>For Blender-based maker projects</strong>
@@ -250,6 +234,6 @@ title: SAGA
   </div>
 </div>
 
-<p class="home-note">Fusion and Blender product names and marks are shown only to identify the host applications supported by the respective SAGA versions.</p>
+<p class="home-note">Autodesk Fusion and Blender are identified solely to describe compatible host applications. SAGA is independently developed and is not affiliated with or endorsed by Autodesk or the Blender Foundation.</p>
 
 </div>
