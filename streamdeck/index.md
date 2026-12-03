@@ -198,7 +198,7 @@ permalink: /streamdeck/
   <p class="platform-brand">
     <img src="{{ '/assets/saga-for-stream-deck.svg' | relative_url }}" alt="SAGA plugin for Elgato Stream Deck" width="510" height="150">
   </p>
-  <span class="coming-soon-badge">Coming Soon</span>
+  <span class="coming-soon-badge">Coming Soon · Free companion</span>
   <p class="platform-intro">A dedicated companion plugin in development for SAGA assembly-guide authoring. The goal is to keep frequently used controls and meaningful workflow feedback within reach, while you work in your authoring application.</p>
 
   <div class="overview-panel">
@@ -220,7 +220,7 @@ permalink: /streamdeck/
     <div class="roadmap-card"><strong>Dials and touch displays</strong><span>Supported feedback and interactions on compatible hardware.</span></div>
     <div class="roadmap-card"><strong>Troubleshooting</strong><span>Connection, configuration and feedback recovery guidance.</span></div>
   </div>
-  <p>The plugin is not yet available. Final compatibility, features, pricing and release timing will be published once confirmed. This page describes the design direction, not a shipping feature list.</p>
+  <p>The plugin is not yet available. It will be free and requires the corresponding SAGA add-on to be installed. Final compatibility, features and release timing will be published once confirmed. This page describes the design direction, not a shipping feature list.</p>
   <p>Elgato and Stream Deck are used solely to identify the intended hardware platform. SAGA is independently developed and is not endorsed by Elgato.</p>
   <p class="platform-back"><a href="{{ '/' | relative_url }}">← Back to SAGA platforms</a> · <a href="{{ '/support.html' | relative_url }}">Support</a></p>
 </div>

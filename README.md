@@ -21,7 +21,7 @@ SAGA helps makers, independent product designers, and small hardware developers 
 
 - [Autodesk Fusion](https://ejronin.github.io/SAGA-App-Support/fusion/) — available
 - [Blender](https://ejronin.github.io/SAGA-App-Support/blender/) — coming soon
-- [Stream Deck](https://ejronin.github.io/SAGA-App-Support/streamdeck/) — coming soon
+- [Stream Deck](https://ejronin.github.io/SAGA-App-Support/streamdeck/) — coming soon; free companion, requires the corresponding SAGA add-on
 
 ## Brand identity
 

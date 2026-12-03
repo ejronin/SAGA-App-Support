@@ -215,8 +215,9 @@ title: SAGA
   <a class="platform-card streamdeck" href="{{ '/streamdeck/' | relative_url }}">
     <img src="{{ '/assets/saga-for-stream-deck.svg' | relative_url }}" alt="SAGA plugin for Elgato Stream Deck">
     <span class="platform-status coming-soon">Coming Soon</span>
+    <span class="platform-price">Free companion</span>
     <strong>For Stream Deck control surfaces</strong>
-    <span>A companion plugin in development for controlling SAGA authoring workflows, with context-aware keys and dial feedback planned where supported.</span>
+    <span>A free companion plugin in development. Requires the corresponding SAGA add-on; context-aware keys and dial feedback are planned where supported.</span>
     <span class="platform-action">Preview SAGA for Stream Deck →</span>
   </a>
 </div>
