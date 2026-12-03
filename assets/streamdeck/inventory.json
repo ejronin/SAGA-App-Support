@@ -1,6 +1,6 @@
 {
-  "revision": "Werkform SD 1.0 review",
-  "status": "reference artwork only; state-matrix.json governs applicability; UUID mapping pending",
+  "revision": "Werkform R2 / registered artwork 1.0 + provisional library",
+  "status": "Only SAGA Workspace and SAGA Connection have reconciled finalized design masters; 28 other candidates remain reference only. Physical/runtime qualification pending.",
   "actions": [
     {
       "id": "project",
@@ -15,7 +15,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/project.svg",
       "keyPaths": {
         "ready": "keys/project-ready.svg",
@@ -36,7 +36,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Open project/workspace; no persistent Active unless workspace visibility is exposed.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "save",
@@ -54,7 +54,7 @@
         "confirmed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/save.svg",
       "keyPaths": {
         "ready": "keys/save-ready.svg",
@@ -78,7 +78,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Host reports durable save; unsaved changes may be Attention if actionable.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "parts",
@@ -93,7 +93,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/parts.svg",
       "keyPaths": {
         "ready": "keys/parts-ready.svg",
@@ -114,7 +114,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "bom",
@@ -129,7 +129,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/bom.svg",
       "keyPaths": {
         "ready": "keys/bom-ready.svg",
@@ -150,7 +150,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "steps",
@@ -165,7 +165,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/steps.svg",
       "keyPaths": {
         "ready": "keys/steps-ready.svg",
@@ -186,7 +186,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "add-step",
@@ -201,7 +201,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/add-step.svg",
       "keyPaths": {
         "ready": "keys/add-step-ready.svg",
@@ -222,7 +222,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "previous",
@@ -237,7 +237,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/previous.svg",
       "keyPaths": {
         "ready": "keys/previous-ready.svg",
@@ -258,7 +258,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "At first step, Disabled if host reports boundary; no success flash for navigation.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "next",
@@ -273,7 +273,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/next.svg",
       "keyPaths": {
         "ready": "keys/next-ready.svg",
@@ -294,7 +294,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "At last step, Disabled if host reports boundary; no success flash for navigation.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "capture",
@@ -312,7 +312,7 @@
         "confirmed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/capture.svg",
       "keyPaths": {
         "ready": "keys/capture-ready.svg",
@@ -336,7 +336,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Capture completion and optional review are separate facts; show Confirmed only after actual completion.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "retake",
@@ -354,7 +354,7 @@
         "confirmed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/retake.svg",
       "keyPaths": {
         "ready": "keys/retake-ready.svg",
@@ -378,7 +378,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Same lifecycle as capture; replace prior result only after host confirms.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "normal",
@@ -395,7 +395,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/normal.svg",
       "keyPaths": {
         "ready": "keys/normal-ready.svg",
@@ -418,7 +418,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only when host confirms this visualization mode.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "isolate",
@@ -435,7 +435,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/isolate.svg",
       "keyPaths": {
         "ready": "keys/isolate-ready.svg",
@@ -458,7 +458,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only when host confirms isolation.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "ghost",
@@ -475,7 +475,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/ghost.svg",
       "keyPaths": {
         "ready": "keys/ghost-ready.svg",
@@ -498,7 +498,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only when host confirms ghosting.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "highlight",
@@ -515,7 +515,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/highlight.svg",
       "keyPaths": {
         "ready": "keys/highlight-ready.svg",
@@ -538,7 +538,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only when host confirms highlighting.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "show-all",
@@ -555,7 +555,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/show-all.svg",
       "keyPaths": {
         "ready": "keys/show-all-ready.svg",
@@ -578,7 +578,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only if Show All is a maintained host mode; otherwise a momentary command.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "markup",
@@ -593,7 +593,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/markup.svg",
       "keyPaths": {
         "ready": "keys/markup-ready.svg",
@@ -614,7 +614,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "arrow",
@@ -631,7 +631,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/arrow.svg",
       "keyPaths": {
         "ready": "keys/arrow-ready.svg",
@@ -654,7 +654,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only while host confirms the tool is selected.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "callout",
@@ -671,7 +671,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/callout.svg",
       "keyPaths": {
         "ready": "keys/callout-ready.svg",
@@ -694,7 +694,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Active only while host confirms the tool is selected.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "undo",
@@ -709,7 +709,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/undo.svg",
       "keyPaths": {
         "ready": "keys/undo-ready.svg",
@@ -730,7 +730,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Disabled when undo unavailable; no persistent Active.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "redo",
@@ -745,7 +745,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/redo.svg",
       "keyPaths": {
         "ready": "keys/redo-ready.svg",
@@ -766,7 +766,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Disabled when redo unavailable; no persistent Active.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "validate",
@@ -784,7 +784,7 @@
         "confirmed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/validate.svg",
       "keyPaths": {
         "ready": "keys/validate-ready.svg",
@@ -808,7 +808,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Confirmed = passed; Attention = actionable findings; Failed = validation execution failure, not ordinary findings.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "publish",
@@ -826,7 +826,7 @@
         "confirmed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/publish.svg",
       "keyPaths": {
         "ready": "keys/publish-ready.svg",
@@ -850,7 +850,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use real progress if exposed; Confirmed only after host reports completed output.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "zoom-in",
@@ -865,7 +865,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/zoom-in.svg",
       "keyPaths": {
         "ready": "keys/zoom-in-ready.svg",
@@ -886,7 +886,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "zoom-out",
@@ -901,7 +901,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/zoom-out.svg",
       "keyPaths": {
         "ready": "keys/zoom-out-ready.svg",
@@ -922,7 +922,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "fit",
@@ -937,7 +937,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/fit.svg",
       "keyPaths": {
         "ready": "keys/fit-ready.svg",
@@ -958,7 +958,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Momentary view command; no persistent Active or success flash.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "rotate",
@@ -973,7 +973,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/rotate.svg",
       "keyPaths": {
         "ready": "keys/rotate-ready.svg",
@@ -994,7 +994,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Use live angle where exposed; Active only for a real maintained mode, not rotation event.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "opacity",
@@ -1010,7 +1010,7 @@
         "active"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/opacity.svg",
       "keyPaths": {
         "ready": "keys/opacity-ready.svg",
@@ -1032,7 +1032,7 @@
         "Offline": "R"
       },
       "lifecycleNotes": "Continuous value feedback; Active only if a maintained adjustment mode is exposed.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "settings",
@@ -1047,7 +1047,7 @@
         "failed"
       ],
       "uuid": null,
-      "qualification": "candidate; reconcile with actual SDK action",
+      "qualification": "not registered; reference only",
       "glyph": "glyphs/settings.svg",
       "keyPaths": {
         "ready": "keys/settings-ready.svg",
@@ -1068,20 +1068,36 @@
         "Offline": "C"
       },
       "lifecycleNotes": "Local plugin settings may remain available when host is offline; host-specific settings need separate mapping.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "artworkStatus": "provisional; implementation contract required"
     },
     {
       "id": "toggle-saga",
-      "label": "TOGGLE SAGA",
+      "label": "SAGA Workspace",
       "kind": "mode",
-      "uuid": null,
-      "qualification": "candidate; exact SDK action semantics required",
-      "glyph": null,
-      "keyPaths": {},
-      "states": [],
+      "uuid": "com.ejronin.saga-poc.open",
+      "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending",
+      "glyph": "glyphs/toggle-saga.svg",
+      "states": [
+        "ready",
+        "active",
+        "processing",
+        "attention",
+        "failed",
+        "disabled",
+        "offline"
+      ],
+      "keyPaths": {
+        "ready": "keys/toggle-saga-ready.svg",
+        "active": "keys/toggle-saga-active.svg",
+        "processing": "keys/toggle-saga-processing.svg",
+        "attention": "keys/toggle-saga-attention.svg",
+        "failed": "keys/toggle-saga-failed.svg",
+        "disabled": "keys/toggle-saga-disabled.svg",
+        "offline": "keys/toggle-saga-offline.svg"
+      },
       "semanticStates": {
         "Ready": "R",
-        "Active": "C",
+        "Active": "R",
         "Processing": "C",
         "Confirmed": "—",
         "Attention": "C",
@@ -1089,8 +1105,135 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "lifecycleNotes": "Active means the exact SDK-defined SAGA toggle condition is confirmed; engineer must clarify workspace visibility vs enablement. Ready means inactive but available, not disconnected.",
-      "artworkStatus": "reference only; semantic matrix governs applicability"
+      "lifecycleNotes": "Toggle native authoring palette visibility in already-running Fusion; clean-only close; never launch Fusion. No project close, discard, add-in unload or enablement toggle.",
+      "artworkStatus": "registered action artwork finalized; runtime pending",
+      "variants": {
+        "Processing": [
+          {
+            "asset": "keys/toggle-saga-processing.svg",
+            "label": "OPENING",
+            "when": "correlated queued/running open command"
+          },
+          {
+            "asset": "keys/toggle-saga-closing.svg",
+            "label": "CLOSING",
+            "when": "correlated queued/running close command"
+          }
+        ],
+        "Attention": [
+          {
+            "asset": "keys/toggle-saga-attention.svg",
+            "label": "MULTIPLE FUSION",
+            "when": "multiple authenticated Fusion sessions; ambiguity without verified multiplicity must not use this label"
+          },
+          {
+            "asset": "keys/toggle-saga-check-fusion.svg",
+            "label": "CHECK FUSION",
+            "when": "single authenticated host; actionable guard refusal or unreconciled unknown; no dirty/entitlement-specific assertion"
+          }
+        ],
+        "Disabled": [
+          {
+            "asset": "keys/toggle-saga-busy.svg",
+            "label": "BUSY",
+            "when": "host explicitly reports busy"
+          },
+          {
+            "asset": "keys/toggle-saga-disabled.svg",
+            "label": "UNAVAILABLE",
+            "when": "known unavailable without a specific busy predicate"
+          }
+        ]
+      },
+      "connecting": {
+        "asset": "keys/toggle-saga-connecting.svg",
+        "frames": [
+          "motion/toggle-saga-connecting/00.svg",
+          "motion/toggle-saga-connecting/01.svg",
+          "motion/toggle-saga-connecting/02.svg",
+          "motion/toggle-saga-connecting/03.svg",
+          "motion/toggle-saga-connecting/04.svg",
+          "motion/toggle-saga-connecting/05.svg"
+        ],
+        "frameDurationMs": 200,
+        "cycleDurationMs": 1200,
+        "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+        "stopOn": [
+          "usable session",
+          "offline",
+          "ambiguity",
+          "hidden context",
+          "disconnection",
+          "discovery deadline"
+        ],
+        "staticFallback": true
+      },
+      "canonicalMapping": "registered-action-assets.json"
+    },
+    {
+      "id": "connection",
+      "label": "SAGA Connection",
+      "kind": "indicator",
+      "uuid": "com.ejronin.saga-poc.status",
+      "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending",
+      "glyph": "glyphs/connection.svg",
+      "states": [
+        "ready",
+        "active",
+        "attention",
+        "offline"
+      ],
+      "keyPaths": {
+        "ready": "keys/connection-ready.svg",
+        "active": "keys/connection-active.svg",
+        "attention": "keys/connection-attention.svg",
+        "offline": "keys/connection-offline.svg"
+      },
+      "semanticStates": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "—",
+        "Disabled": "—",
+        "Offline": "R"
+      },
+      "lifecycleNotes": "Read-only optional connection and native palette visibility indicator; no keyDown execution; busy does not disable observation.",
+      "artworkStatus": "registered action artwork finalized; runtime pending",
+      "variants": {
+        "Attention": [
+          {
+            "asset": "keys/connection-attention.svg",
+            "label": "MULTIPLE FUSION",
+            "when": "multiple authenticated Fusion sessions; no session silently chosen"
+          }
+        ]
+      },
+      "connecting": {
+        "asset": "keys/connection-connecting.svg",
+        "frames": [
+          "motion/connection-connecting/00.svg",
+          "motion/connection-connecting/01.svg",
+          "motion/connection-connecting/02.svg",
+          "motion/connection-connecting/03.svg",
+          "motion/connection-connecting/04.svg",
+          "motion/connection-connecting/05.svg"
+        ],
+        "frameDurationMs": 200,
+        "cycleDurationMs": 1200,
+        "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+        "stopOn": [
+          "usable session",
+          "offline",
+          "ambiguity",
+          "hidden context",
+          "disconnection",
+          "discovery deadline"
+        ],
+        "staticFallback": true
+      },
+      "canonicalMapping": "registered-action-assets.json"
     }
   ],
   "devices": [
@@ -1155,7 +1298,8 @@
       ],
       "successFrame": "keys/capture-confirmed.svg",
       "failureFrame": "keys/capture-failed.svg",
-      "progress": "indeterminate; use actual progress if exposed"
+      "progress": "indeterminate; use actual progress if exposed",
+      "qualification": "provisional; action not registered"
     },
     "retake": {
       "frames": [
@@ -1180,7 +1324,8 @@
       ],
       "successFrame": "keys/retake-confirmed.svg",
       "failureFrame": "keys/retake-failed.svg",
-      "progress": "indeterminate; use actual progress if exposed"
+      "progress": "indeterminate; use actual progress if exposed",
+      "qualification": "provisional; action not registered"
     },
     "publish": {
       "frames": [
@@ -1205,7 +1350,8 @@
       ],
       "successFrame": "keys/publish-confirmed.svg",
       "failureFrame": "keys/publish-failed.svg",
-      "progress": "indeterminate; use actual progress if exposed"
+      "progress": "indeterminate; use actual progress if exposed",
+      "qualification": "provisional; action not registered"
     },
     "validate": {
       "frames": [
@@ -1230,7 +1376,8 @@
       ],
       "successFrame": "keys/validate-confirmed.svg",
       "failureFrame": "keys/validate-failed.svg",
-      "progress": "indeterminate; use actual progress if exposed"
+      "progress": "indeterminate; use actual progress if exposed",
+      "qualification": "provisional; action not registered"
     },
     "save": {
       "frames": [
@@ -1255,7 +1402,56 @@
       ],
       "successFrame": "keys/save-confirmed.svg",
       "failureFrame": "keys/save-failed.svg",
-      "progress": "indeterminate; use actual progress if exposed"
+      "progress": "indeterminate; use actual progress if exposed",
+      "qualification": "provisional; action not registered"
+    },
+    "toggle-saga-connecting": {
+      "asset": "keys/toggle-saga-connecting.svg",
+      "frames": [
+        "motion/toggle-saga-connecting/00.svg",
+        "motion/toggle-saga-connecting/01.svg",
+        "motion/toggle-saga-connecting/02.svg",
+        "motion/toggle-saga-connecting/03.svg",
+        "motion/toggle-saga-connecting/04.svg",
+        "motion/toggle-saga-connecting/05.svg"
+      ],
+      "frameDurationMs": 200,
+      "cycleDurationMs": 1200,
+      "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+      "stopOn": [
+        "usable session",
+        "offline",
+        "ambiguity",
+        "hidden context",
+        "disconnection",
+        "discovery deadline"
+      ],
+      "staticFallback": true,
+      "qualification": "registered transport artwork; bounded runtime qualification pending"
+    },
+    "connection-connecting": {
+      "asset": "keys/connection-connecting.svg",
+      "frames": [
+        "motion/connection-connecting/00.svg",
+        "motion/connection-connecting/01.svg",
+        "motion/connection-connecting/02.svg",
+        "motion/connection-connecting/03.svg",
+        "motion/connection-connecting/04.svg",
+        "motion/connection-connecting/05.svg"
+      ],
+      "frameDurationMs": 200,
+      "cycleDurationMs": 1200,
+      "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+      "stopOn": [
+        "usable session",
+        "offline",
+        "ambiguity",
+        "hidden context",
+        "disconnection",
+        "discovery deadline"
+      ],
+      "staticFallback": true,
+      "qualification": "registered transport artwork; bounded runtime qualification pending"
     }
   }
 }

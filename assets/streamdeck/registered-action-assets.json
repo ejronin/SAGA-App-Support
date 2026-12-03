@@ -1,0 +1,411 @@
+{
+  "revision": "Werkform R2 / SD registered artwork 1.0",
+  "basis": "Engineering reconciliation 1.0; plugin 0.1.2.0 / Workstation Test B",
+  "scope": "Two registered actions only; not a shipping feature claim. Test B unchanged; no plugin code modified.",
+  "canonical": {
+    "symbol": "../saga-symbol.svg",
+    "symbolBlob": "96bf65d29249284e8dfa4e5accad8d74467a1b81",
+    "micro": "../saga-micro.svg",
+    "microBlob": "e532cdd149b96acc04ebdda883a93cb0ec60d19b",
+    "palette": "../brand-palette.json",
+    "paletteBlob": "7cf7ca559479dc09a44713f02f45ebd14bd5eb99"
+  },
+  "reconciledSource": {
+    "brandChapterBlob": "1ef9daf032cb48e67db6ba8d8138473754386cfe",
+    "stateMatrixBlob": "5ff2800c0b631540bac94faf1f030f81b4f67cfe",
+    "referenceInventoryBlob": "c0114e598f1265508b1bd0fa769df95b7fdb712a"
+  },
+  "categories": [
+    "Ready",
+    "Active",
+    "Processing",
+    "Confirmed",
+    "Attention",
+    "Failed",
+    "Disabled",
+    "Offline"
+  ],
+  "actions": {
+    "com.ejronin.saga-poc.open": {
+      "id": "toggle-saga",
+      "name": "SAGA Workspace",
+      "uuid": "com.ejronin.saga-poc.open",
+      "controller": "Keypad",
+      "nativeStateCount": 1,
+      "kind": "mode",
+      "stateApplicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "C",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "C",
+        "Disabled": "R",
+        "Offline": "R"
+      },
+      "states": {
+        "Ready": {
+          "applicability": "R",
+          "predicate": "Exactly one authenticated fresh protocol-1 session; paletteVisible=false; not busy.",
+          "asset": "keys/toggle-saga-ready.svg",
+          "availability": "required design coverage"
+        },
+        "Active": {
+          "applicability": "R",
+          "predicate": "Same session; native paletteVisible=true. Visibility is not browser readiness, entitlement or add-in enablement.",
+          "asset": "keys/toggle-saga-active.svg",
+          "availability": "required design coverage"
+        },
+        "Processing": {
+          "applicability": "C",
+          "predicate": "Correlated command reports queued/running; show opening or closing only while pending. Connecting is a separate transport substate, not proof of host work.",
+          "asset": "keys/toggle-saga-processing.svg",
+          "availability": "conditional; use only authoritative predicate"
+        },
+        "Confirmed": {
+          "applicability": "—",
+          "predicate": "No separate success flash; observed native visibility returns to Ready/Active.",
+          "asset": null,
+          "availability": "not applicable"
+        },
+        "Attention": {
+          "applicability": "C",
+          "predicate": "Ambiguous discovery, explicit guard refusal needing user action, or terminal unknown after fresh-state reconciliation. Generic rejection alone cannot identify dirty data.",
+          "asset": "keys/toggle-saga-attention.svg",
+          "availability": "conditional; use only authoritative predicate",
+          "selectionRule": "Select MULTIPLE FUSION only on verified multiple sessions, CHECK FUSION only for known single authenticated session. For other ambiguity, do not guess; SDK must clarify whether a distinct generic ambiguity face is required."
+        },
+        "Failed": {
+          "applicability": "C",
+          "predicate": "Explicit terminal failed or known non-actionable rejection, with fresh state not matching desired visibility. Unknown must not be classified failed.",
+          "asset": "keys/toggle-saga-failed.svg",
+          "availability": "conditional; use only authoritative predicate"
+        },
+        "Disabled": {
+          "applicability": "R",
+          "predicate": "Authenticated host but busy or action not available; close requires fresh clean guard and native recheck. Unknown guard availability must not be presented as guaranteed close.",
+          "asset": "keys/toggle-saga-disabled.svg",
+          "availability": "required design coverage"
+        },
+        "Offline": {
+          "applicability": "R",
+          "predicate": "No usable authenticated session; failed discovery or expired state. No automatic launch.",
+          "asset": "keys/toggle-saga-offline.svg",
+          "availability": "required design coverage"
+        }
+      },
+      "variants": {
+        "Processing": [
+          {
+            "asset": "keys/toggle-saga-processing.svg",
+            "label": "OPENING",
+            "when": "correlated queued/running open command"
+          },
+          {
+            "asset": "keys/toggle-saga-closing.svg",
+            "label": "CLOSING",
+            "when": "correlated queued/running close command"
+          }
+        ],
+        "Attention": [
+          {
+            "asset": "keys/toggle-saga-attention.svg",
+            "label": "MULTIPLE FUSION",
+            "when": "multiple authenticated Fusion sessions; ambiguity without verified multiplicity must not use this label"
+          },
+          {
+            "asset": "keys/toggle-saga-check-fusion.svg",
+            "label": "CHECK FUSION",
+            "when": "single authenticated host; actionable guard refusal or unreconciled unknown; no dirty/entitlement-specific assertion"
+          }
+        ],
+        "Disabled": [
+          {
+            "asset": "keys/toggle-saga-busy.svg",
+            "label": "BUSY",
+            "when": "host explicitly reports busy"
+          },
+          {
+            "asset": "keys/toggle-saga-disabled.svg",
+            "label": "UNAVAILABLE",
+            "when": "known unavailable without a specific busy predicate"
+          }
+        ]
+      },
+      "glyph": "glyphs/toggle-saga.svg",
+      "connecting": {
+        "asset": "keys/toggle-saga-connecting.svg",
+        "frames": [
+          "motion/toggle-saga-connecting/00.svg",
+          "motion/toggle-saga-connecting/01.svg",
+          "motion/toggle-saga-connecting/02.svg",
+          "motion/toggle-saga-connecting/03.svg",
+          "motion/toggle-saga-connecting/04.svg",
+          "motion/toggle-saga-connecting/05.svg"
+        ],
+        "frameDurationMs": 200,
+        "cycleDurationMs": 1200,
+        "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+        "stopOn": [
+          "usable session",
+          "offline",
+          "ambiguity",
+          "hidden context",
+          "disconnection",
+          "discovery deadline"
+        ],
+        "staticFallback": true
+      },
+      "qualified": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending",
+      "behavior": "Toggle native authoring palette visibility in already-running Fusion; clean-only close; never launch Fusion. No project close, discard, add-in unload or enablement toggle.",
+      "userTitleEnabledCurrent": false,
+      "multiActionsCurrent": false,
+      "keyLogicCurrent": false,
+      "raster": {
+        "archive": "registered-raster-exports.zip",
+        "sizes": [
+          72,
+          144,
+          96,
+          120,
+          112
+        ],
+        "listSizes": [
+          20,
+          40
+        ],
+        "paths": "<size>/<SVG relative path with .png extension>; list/<20 or 40>/<design-id>.png",
+        "microSvg": "micro/<key or motion SVG path> for 72 px"
+      }
+    },
+    "com.ejronin.saga-poc.status": {
+      "id": "connection",
+      "name": "SAGA Connection",
+      "uuid": "com.ejronin.saga-poc.status",
+      "controller": "Keypad",
+      "nativeStateCount": 1,
+      "kind": "indicator",
+      "stateApplicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "—",
+        "Disabled": "—",
+        "Offline": "R"
+      },
+      "states": {
+        "Ready": {
+          "applicability": "R",
+          "predicate": "Exactly one authenticated fresh session; paletteVisible=false; indicate Connected.",
+          "asset": "keys/connection-ready.svg",
+          "availability": "required design coverage"
+        },
+        "Active": {
+          "applicability": "R",
+          "predicate": "Exactly one authenticated fresh session; paletteVisible=true; indicate SAGA Open.",
+          "asset": "keys/connection-active.svg",
+          "availability": "required design coverage"
+        },
+        "Processing": {
+          "applicability": "—",
+          "predicate": "Read-only indicator has no host operation; discovery is a transport substate.",
+          "asset": null,
+          "availability": "not applicable"
+        },
+        "Confirmed": {
+          "applicability": "—",
+          "predicate": "No command is submitted; no success flash.",
+          "asset": null,
+          "availability": "not applicable"
+        },
+        "Attention": {
+          "applicability": "C",
+          "predicate": "Multiple authenticated Fusion sessions or discovery ambiguity; do not choose a session silently.",
+          "asset": "keys/connection-attention.svg",
+          "availability": "conditional; use only authoritative predicate",
+          "selectionRule": "MULTIPLE FUSION only on verified multiple sessions. Other discovery ambiguity has no separately specified face; SDK must confirm whether a distinct generic attention face is necessary."
+        },
+        "Failed": {
+          "applicability": "—",
+          "predicate": "No action execution; transport errors resolve to offline/attention, not command failure.",
+          "asset": null,
+          "availability": "not applicable"
+        },
+        "Disabled": {
+          "applicability": "—",
+          "predicate": "Indicator is not an executable command; host busy does not disable observation.",
+          "asset": null,
+          "availability": "not applicable"
+        },
+        "Offline": {
+          "applicability": "R",
+          "predicate": "No usable authenticated fresh session. Distinguish unavailable host from known application exit where possible.",
+          "asset": "keys/connection-offline.svg",
+          "availability": "required design coverage"
+        }
+      },
+      "variants": {
+        "Attention": [
+          {
+            "asset": "keys/connection-attention.svg",
+            "label": "MULTIPLE FUSION",
+            "when": "multiple authenticated Fusion sessions; no session silently chosen"
+          }
+        ]
+      },
+      "glyph": "glyphs/connection.svg",
+      "connecting": {
+        "asset": "keys/connection-connecting.svg",
+        "frames": [
+          "motion/connection-connecting/00.svg",
+          "motion/connection-connecting/01.svg",
+          "motion/connection-connecting/02.svg",
+          "motion/connection-connecting/03.svg",
+          "motion/connection-connecting/04.svg",
+          "motion/connection-connecting/05.svg"
+        ],
+        "frameDurationMs": 200,
+        "cycleDurationMs": 1200,
+        "loop": "only during bounded actual discovery; never restart on ordinary healthy poll",
+        "stopOn": [
+          "usable session",
+          "offline",
+          "ambiguity",
+          "hidden context",
+          "disconnection",
+          "discovery deadline"
+        ],
+        "staticFallback": true
+      },
+      "qualified": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending",
+      "behavior": "Read-only optional connection and native palette visibility indicator; no keyDown execution; busy does not disable observation.",
+      "userTitleEnabledCurrent": false,
+      "multiActionsCurrent": false,
+      "keyLogicCurrent": false,
+      "raster": {
+        "archive": "registered-raster-exports.zip",
+        "sizes": [
+          72,
+          144,
+          96,
+          120,
+          112
+        ],
+        "listSizes": [
+          20,
+          40
+        ],
+        "paths": "<size>/<SVG relative path with .png extension>; list/<20 or 40>/<design-id>.png",
+        "microSvg": null
+      }
+    }
+  },
+  "hardware": [
+    {
+      "name": "Stream Deck XL",
+      "type": 2,
+      "nativeKey": [
+        96,
+        96
+      ],
+      "proof": "proofs/registered-xl.png",
+      "qualification": "runtime pending"
+    },
+    {
+      "name": "Stream Deck +",
+      "type": 7,
+      "nativeKey": [
+        120,
+        120
+      ],
+      "proof": "proofs/registered-plus.png",
+      "qualification": "Test A key connectivity/opening verified; Test B pending"
+    },
+    {
+      "name": "Stream Deck + XL",
+      "type": 13,
+      "nativeKey": [
+        112,
+        112
+      ],
+      "proof": "proofs/registered-plus-xl.png",
+      "qualification": "runtime pending"
+    },
+    {
+      "name": "Corsair Galleon 100 SD",
+      "type": 12,
+      "nativeKey": null,
+      "qualification": "LCD geometry/layers/events and runtime pending"
+    },
+    {
+      "name": "Corsair GKeys",
+      "type": 4,
+      "nativeKey": null,
+      "qualification": "optional capability-based input; LCD not assumed"
+    },
+    {
+      "name": "Corsair Voyager",
+      "type": 6,
+      "nativeKey": null,
+      "qualification": "optional model-specific qualification"
+    }
+  ],
+  "proofOrder": [
+    "toggle-saga-ready",
+    "toggle-saga-active",
+    "toggle-saga-offline",
+    "toggle-saga-connecting",
+    "toggle-saga-attention",
+    "toggle-saga-check-fusion",
+    "toggle-saga-disabled",
+    "toggle-saga-busy",
+    "toggle-saga-processing",
+    "toggle-saga-closing",
+    "toggle-saga-failed",
+    "connection-ready",
+    "connection-active",
+    "connection-offline",
+    "connection-attention",
+    "connection-connecting"
+  ],
+  "policy": {
+    "connectedBorder": "#70D3A0",
+    "offlineBorder": "#FF8383",
+    "connectingBorder": "#E6B45C",
+    "ambiguousBorder": "#E6B45C",
+    "confirmedConnectedConditionalBorder": "#70D3A0",
+    "foreground": "#F2EFE7",
+    "background": "#171C22",
+    "conditionalMarker": {
+      "Processing": "#74C5CD",
+      "Attention": "#E6B45C",
+      "Failed": "#FF8383",
+      "Disabled": "#A7B3BD"
+    },
+    "pulseOpacity": [
+      1,
+      0.82,
+      0.62,
+      0.48,
+      0.62,
+      0.82
+    ],
+    "pulseFrameMs": 200,
+    "animationOnlyDuringBoundedDiscovery": true,
+    "neverReplayUnknown": true,
+    "encoderActionsRegistered": 0,
+    "customization": "Existing title disabled, baked labels; explicit opt-out and user overrides require agreement before shipping. Preserve assignments, UUIDs and existing profiles.",
+    "timingFromHandoff": {
+      "discoveryPollMs": 500,
+      "httpCallTimeoutMs": 2000,
+      "commandStatusPollMs": 250,
+      "nominalCommandPollBudgetMs": 12000,
+      "nativeOpenWaitMs": 8000,
+      "closeGuardMs": 2000,
+      "browserSnapshotValidityMs": 2000
+    },
+    "testScope": "Test B unchanged; validate native visibility, clean-only close, repeated input, cancel, stale responses, disconnect/reconnect, multiple sessions, no Fusion launch, customization, legibility; no encoder artwork finalized."
+  }
+}

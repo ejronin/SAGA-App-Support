@@ -1,6 +1,6 @@
 {
-  "revision": "Werkform R2 state applicability 1.0",
-  "status": "candidate action reconciliation required; category definitions approved; final action artwork not approved",
+  "revision": "Werkform R2 state applicability 1.1",
+  "status": "Two registered actions reconciled against engineering contract; remaining 28 are provisional; not a feature list.",
   "categories": [
     "Ready",
     "Active",
@@ -32,7 +32,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Open project/workspace; no persistent Active unless workspace visibility is exposed."
+      "notes": "Open project/workspace; no persistent Active unless workspace visibility is exposed.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "save",
@@ -49,7 +50,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Host reports durable save; unsaved changes may be Attention if actionable."
+      "notes": "Host reports durable save; unsaved changes may be Attention if actionable.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "parts",
@@ -66,7 +68,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "bom",
@@ -83,7 +86,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "steps",
@@ -100,7 +104,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "add-step",
@@ -117,7 +122,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "previous",
@@ -134,7 +140,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "At first step, Disabled if host reports boundary; no success flash for navigation."
+      "notes": "At first step, Disabled if host reports boundary; no success flash for navigation.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "next",
@@ -151,7 +158,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "At last step, Disabled if host reports boundary; no success flash for navigation."
+      "notes": "At last step, Disabled if host reports boundary; no success flash for navigation.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "capture",
@@ -168,7 +176,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Capture completion and optional review are separate facts; show Confirmed only after actual completion."
+      "notes": "Capture completion and optional review are separate facts; show Confirmed only after actual completion.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "retake",
@@ -185,7 +194,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Same lifecycle as capture; replace prior result only after host confirms."
+      "notes": "Same lifecycle as capture; replace prior result only after host confirms.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "normal",
@@ -202,7 +212,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only when host confirms this visualization mode."
+      "notes": "Active only when host confirms this visualization mode.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "isolate",
@@ -219,7 +230,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only when host confirms isolation."
+      "notes": "Active only when host confirms isolation.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "ghost",
@@ -236,7 +248,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only when host confirms ghosting."
+      "notes": "Active only when host confirms ghosting.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "highlight",
@@ -253,7 +266,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only when host confirms highlighting."
+      "notes": "Active only when host confirms highlighting.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "show-all",
@@ -270,7 +284,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only if Show All is a maintained host mode; otherwise a momentary command."
+      "notes": "Active only if Show All is a maintained host mode; otherwise a momentary command.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "markup",
@@ -287,7 +302,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action."
+      "notes": "Use availability and actual host rejection or actionable condition only; no persistent or success state unless defined by the SDK action.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "arrow",
@@ -304,7 +320,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only while host confirms the tool is selected."
+      "notes": "Active only while host confirms the tool is selected.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "callout",
@@ -321,7 +338,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active only while host confirms the tool is selected."
+      "notes": "Active only while host confirms the tool is selected.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "undo",
@@ -338,7 +356,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Disabled when undo unavailable; no persistent Active."
+      "notes": "Disabled when undo unavailable; no persistent Active.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "redo",
@@ -355,7 +374,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Disabled when redo unavailable; no persistent Active."
+      "notes": "Disabled when redo unavailable; no persistent Active.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "validate",
@@ -372,7 +392,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Confirmed = passed; Attention = actionable findings; Failed = validation execution failure, not ordinary findings."
+      "notes": "Confirmed = passed; Attention = actionable findings; Failed = validation execution failure, not ordinary findings.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "publish",
@@ -389,7 +410,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use real progress if exposed; Confirmed only after host reports completed output."
+      "notes": "Use real progress if exposed; Confirmed only after host reports completed output.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "zoom-in",
@@ -406,7 +428,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement."
+      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "zoom-out",
@@ -423,7 +446,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement."
+      "notes": "Use live value if exposed; no celebratory success or busy loop for normal movement.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "fit",
@@ -440,7 +464,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Momentary view command; no persistent Active or success flash."
+      "notes": "Momentary view command; no persistent Active or success flash.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "rotate",
@@ -457,7 +482,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Use live angle where exposed; Active only for a real maintained mode, not rotation event."
+      "notes": "Use live angle where exposed; Active only for a real maintained mode, not rotation event.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "opacity",
@@ -474,7 +500,8 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Continuous value feedback; Active only if a maintained adjustment mode is exposed."
+      "notes": "Continuous value feedback; Active only if a maintained adjustment mode is exposed.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "settings",
@@ -491,16 +518,17 @@
         "Disabled": "C",
         "Offline": "C"
       },
-      "notes": "Local plugin settings may remain available when host is offline; host-specific settings need separate mapping."
+      "notes": "Local plugin settings may remain available when host is offline; host-specific settings need separate mapping.",
+      "qualification": "unregistered; reference only"
     },
     {
       "id": "toggle-saga",
-      "label": "TOGGLE SAGA",
-      "uuid": null,
+      "label": "SAGA Workspace",
+      "uuid": "com.ejronin.saga-poc.open",
       "category": "mode",
       "applicability": {
         "Ready": "R",
-        "Active": "C",
+        "Active": "R",
         "Processing": "C",
         "Confirmed": "—",
         "Attention": "C",
@@ -508,7 +536,26 @@
         "Disabled": "R",
         "Offline": "R"
       },
-      "notes": "Active means the exact SDK-defined SAGA toggle condition is confirmed; engineer must clarify workspace visibility vs enablement. Ready means inactive but available, not disconnected."
+      "notes": "Toggle native authoring palette visibility in already-running Fusion; clean-only close; never launch Fusion. No project close, discard, add-in unload or enablement toggle.",
+      "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending"
+    },
+    {
+      "id": "connection",
+      "label": "SAGA Connection",
+      "uuid": "com.ejronin.saga-poc.status",
+      "category": "indicator",
+      "applicability": {
+        "Ready": "R",
+        "Active": "R",
+        "Processing": "—",
+        "Confirmed": "—",
+        "Attention": "C",
+        "Failed": "—",
+        "Disabled": "—",
+        "Offline": "R"
+      },
+      "notes": "Read-only optional connection and native palette visibility indicator; no keyDown execution; busy does not disable observation.",
+      "qualification": "artwork finalized to handoff; integration, Test B and physical hardware qualification pending"
     }
   ]
 }

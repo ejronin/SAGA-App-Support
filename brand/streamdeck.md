@@ -6,13 +6,15 @@ permalink: /brand/streamdeck.html
 
 [← Brand book](index.md) · [Asset library](../assets/streamdeck/README.md) · [Action inventory](../assets/streamdeck/inventory.json) · [State matrix JSON](../assets/streamdeck/state-matrix.json)
 
-**Werkform R2 visual standards · action reconciliation and production artwork qualification pending.**
+**Werkform R2 visual standards · two registered action families reconciled; remaining artwork provisional.**
 
-This chapter governs the appearance and semantics of the free SAGA companion, which requires the corresponding installed SAGA add-on. It does not establish shipping features, UUIDs, or final action artwork. The eight state categories derive from the approved Werkform R2 standard.
+[Registered action artwork, runtime mapping and native proofs](streamdeck-registered.md) is the governing supplement for SAGA Workspace and SAGA Connection.
+
+This chapter governs the appearance and semantics of the free SAGA companion, which requires the corresponding installed SAGA add-on. It does not establish shipping features. The two registered UUIDs and finalized artwork are documented in the supplement; all other action art remains provisional. The eight state categories derive from the approved Werkform R2 standard.
 
 ## 1. Complete visual state applicability matrix
 
-**R** = required design coverage if the action is implemented as described. **C** = conditional on meaningful, authoritative host/SDK information. **—** = not applicable to the ordinary lifecycle. A cell does not establish that the plugin implements that action. The matrix covers every currently identified design candidate, including Toggle SAGA; the SDK engineer must reconcile every actual UUID, split combined actions where needed and add any missing actions. Unknown states must not be invented.
+**R** = required design coverage if the action is implemented as described. **C** = conditional on meaningful, authoritative host/SDK information. **—** = not applicable to the ordinary lifecycle. A cell does not establish that the plugin implements that action. The first 28 rows remain unregistered design candidates. The two named SAGA rows are reconciled against the engineering handoff. Unknown states must not be invented.
 
 | Action | Ready | Active | Processing | Confirmed | Attention | Failed | Disabled | Offline |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -44,7 +46,8 @@ This chapter governs the appearance and semantics of the free SAGA companion, wh
 | ROTATE | R | C | — | — | — | C | R | R |
 | OPACITY | R | C | — | — | — | C | R | R |
 | SETTINGS | R | — | — | — | C | C | C | C |
-| TOGGLE SAGA | R | C | C | — | C | C | R | R |
+| SAGA Workspace | R | R | C | — | C | C | R | R |
+| SAGA Connection | R | R | — | — | C | — | — | R |
 
 ### Action-specific lifecycle requirements
 
@@ -76,7 +79,8 @@ This chapter governs the appearance and semantics of the free SAGA companion, wh
 - **ROTATE:** Use live angle where exposed; Active only for a real maintained mode, not rotation event.
 - **OPACITY:** Continuous value feedback; Active only if a maintained adjustment mode is exposed.
 - **SETTINGS:** Local plugin settings may remain available when host is offline; host-specific settings need separate mapping.
-- **TOGGLE SAGA:** Active means the exact SDK-defined SAGA toggle condition is confirmed; engineer must clarify workspace visibility vs enablement. Ready means inactive but available, not disconnected.
+- **SAGA Workspace:** Active means actual native palette visibility; Ready means one fresh authenticated session, palette closed and not busy. No separate success flash; use observed visibility.
+- **SAGA Connection:** Read-only. Active means native palette visible, not activation of the key. No host operation, press, success, failure or disabled face.
 
 ## 2. Eight governing visual states
 
@@ -99,14 +103,13 @@ Toggle: Ready → request → confirmed Active or Ready; show Processing only if
 
 ## 3. Action atlas — reference artwork
 
-These are illustrative SVG assets for 28 visual families; Toggle SAGA is pending exact action semantics. The [state matrix](../assets/streamdeck/state-matrix.json), not this artwork, governs applicable categories. Use [glyph masters](https://github.com/ejronin/SAGA-App-Support/tree/main/assets/streamdeck/glyphs/) and [key masters](https://github.com/ejronin/SAGA-App-Support/tree/main/assets/streamdeck/keys/). Final pictograms, label treatment and state faces require engineering reconciliation and design approval.
+The following atlas contains 28 unregistered reference families, not production art. The Workspace and Connection masters are separately documented in the registered supplement. The [state matrix](../assets/streamdeck/state-matrix.json), not this artwork, governs applicable categories. Use [glyph masters](https://github.com/ejronin/SAGA-App-Support/tree/main/assets/streamdeck/glyphs/) and [key masters](https://github.com/ejronin/SAGA-App-Support/tree/main/assets/streamdeck/keys/). Final pictograms, label treatment and state faces require engineering reconciliation and design approval.
 
 ### Project and navigation
 
 | Action | Monochrome glyph | Reference key |
 | --- | --- | --- |
 | PROJECT | ![PROJECT](../assets/streamdeck/glyphs/project.svg) | ![PROJECT](../assets/streamdeck/keys/project-ready.svg) |
-| TOGGLE SAGA | Pending action semantics | Pending |
 | SAVE | ![SAVE](../assets/streamdeck/glyphs/save.svg) | ![SAVE](../assets/streamdeck/keys/save-ready.svg) |
 | PARTS | ![PARTS](../assets/streamdeck/glyphs/parts.svg) | ![PARTS](../assets/streamdeck/keys/parts-ready.svg) |
 | BOM | ![BOM](../assets/streamdeck/glyphs/bom.svg) | ![BOM](../assets/streamdeck/keys/bom-ready.svg) |
@@ -154,6 +157,7 @@ These are illustrative SVG assets for 28 visual families; Toggle SAGA is pending
 | Stream Deck + XL | 13 | 36 | 112 × 112 | 6; 200 × 100 per dial |
 | Corsair Galleon 100 SD | 12 | 12 | Verify actual dimensions | 2 physical dials; native layers; verify feedback geometry/events |
 | Corsair G-Keys | 4 | Model-dependent | No LCD assumed | Verify model |
+| Corsair Voyager | 6 | Model-dependent capacitive keys | Verify model | Optional capability-based compatibility |
 
 The + and + XL use per-dial layouts; the full-width strip proofs are composition previews, not a single renderable SDK layout. Corsair requires dedicated hardware and SDK qualification. Preserve native layer switching. Detect device type and available controls rather than hard-code assumptions.
 
@@ -167,7 +171,9 @@ Transparent white action-list icons use a 64-unit glyph grid and a 40 px SVG can
 
 The common Capture example shows the visual vocabulary, not a Capture-specific list of valid states.
 
-## 5. Motion
+## 5. Provisional motion references
+
+The only finalized motion is the bounded connecting pulse documented in the [registered action supplement](streamdeck-registered.md). The following examples belong to unregistered actions and must not be integrated without contracts.
 
 | Sequence | Artwork | Rule |
 | --- | --- | --- |
@@ -179,7 +185,9 @@ The common Capture example shows the visual vocabulary, not a Capture-specific l
 
 Each sequence has eight static SVG frame files, candidate 125 ms intervals. Some motifs repeat. Use dynamic image updates only while the host reports processing; runtime GIF playback is not supported. Stop on success, error, attention, disabled, offline or action hidden. Do not loop at idle. Skip animations for instantaneous work, use real progress when available, prefer a static fallback if update load or user preference demands it. Acknowledgement 80–120 ms and confirmation dwell 600–1000 ms are candidate targets, not artificial waits. Never animate camera navigation merely to show a press.
 
-## 6. Dial feedback and profile composition
+## 6. Provisional dial feedback and profile composition
+
+No encoder action is currently registered; no dial-specific mapping or final artwork is approved.
 
 [Reusable 200 × 100 background](../assets/streamdeck/dials/background.svg). Candidate tiles: [Step](../assets/streamdeck/dials/step-proof.svg), [Zoom](../assets/streamdeck/dials/zoom-proof.svg), [Rotation](../assets/streamdeck/dials/rotation-proof.svg), [Opacity](../assets/streamdeck/dials/opacity-proof.svg), [Value](../assets/streamdeck/dials/value-proof.svg), [Mode](../assets/streamdeck/dials/mode-proof.svg).
 

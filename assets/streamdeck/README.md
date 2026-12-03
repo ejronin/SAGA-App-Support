@@ -1,12 +1,17 @@
 # Werkform Stream Deck asset library
 
-Visual review candidates; not an inventory of implemented SDK actions. Read [the governing chapter](../../brand/streamdeck.md).
+Read the [governing visual standards](../../brand/streamdeck.md) and [registered-action supplement](../../brand/streamdeck-registered.md).
 
-- `glyphs/`: transparent white action-list SVG masters (40 px viewport; scale to 20 px as needed).
-- `keys/`: 144 × 144 SVG key masters for supported candidate action/state combinations. SDK scales these to all three Stream Deck models. No device-specific duplicate sources.
-- `proofs/`: native-size composite previews (96/112/120 px tiles) and 200 px dial strip samples.
-- `dials/`: reusable background and illustrative 200 × 100 feedback examples. Static example text is not live feedback.
-- `motion/`: eight distinct SVG frames per processing sequence. Frame durations and stop rules are in inventory.json. Runtime swaps static frames; no infinite animated idle images.
-- `inventory.json`: stable design IDs, valid state mappings, source paths, device targets and motion timing. UUIDs intentionally null pending engineering mapping.
+**Finalized design masters:** SAGA Workspace (`com.ejronin.saga-poc.open`) and SAGA Connection (`com.ejronin.saga-poc.status`), reconciled against engineering handoff 1.0. These are not runtime-qualified. The other 28 action families, their key faces/motion and all dial examples remain provisional. No encoder action is registered.
 
-Do not paste example values into runtime feedback. Do not label unsupported actions as available. Use actual host events, preserve user overrides, and qualify SVG rendering, clipping, title placement, animation cadence and physical hardware readability. If SVG rendering is unavailable, rasterize masters at the target native size or the 72/144 SDK asset sizes as appropriate. Separate native binary states from runtime operational conditions. Corsair Galleon layout bounds and key resolution remain open; reuse vector masters once verified.
+- [registered-action-assets.json](registered-action-assets.json): authoritative artwork paths, state predicates, variants, UUIDs, connection pulse timing, export mapping and hardware qualification status.
+- [registered-raster-exports.zip](registered-raster-exports.zip): 72/144 key exports, 96/112/120 native proofs, 20/40 transparent list exports and proof sheets.
+- `keys/toggle-saga-*.svg`, `keys/connection-*.svg`: finalized registered static faces.
+- `glyphs/toggle-saga.svg`, `glyphs/connection.svg`: transparent white action-list icons.
+- `motion/toggle-saga-connecting/`, `motion/connection-connecting/`: six 200 ms frames, actual bounded discovery only.
+- `micro/`: 72 px Workspace key and pulse variants using canonical micro-mark.
+- `proofs/registered-*`: digital proof sheets.
+- [state-matrix.json](state-matrix.json): eight categories, two reconciled rows and 28 provisional rows.
+- [inventory.json](inventory.json): mixed inventory; only the two UUID-bearing registered families have finalized artwork.
+
+Never use unregistered candidate art as a feature claim. Do not assign new UUIDs, fabricate state, apply command feedback to a read-only indicator, or invent dial values/capabilities. Preserve existing assignments and user overrides. Qualify conditional states against typed authoritative outcomes, test hardware and customization before release. No plugin source is maintained here.

@@ -92,7 +92,7 @@ Illustrations should show the relevant part, its context, direction of movement 
 
 **[Detailed Stream Deck visual standards, action atlas, complete state matrix, motion frames and hardware proofs](streamdeck.md)**
 
-The linked chapter governs the eight state categories and action-specific applicability; review and press acknowledgement are contextual variants rather than additional state categories. Corsair Galleon 100 SD is an added qualification target.
+The linked chapter governs eight state categories and action-specific applicability. **[Registered action artwork and engineering mappings](streamdeck-registered.md)** covers the two reconciled Keypad families: SAGA Workspace and SAGA Connection. Green is the approved connection border for both connected idle states; red indicates Offline, amber pulses only during actual connection establishment. These transport cues are separate from semantic Active/Processing colors. Corsair hardware remains a qualification target.
 
 The visual grammar prioritizes recognition, meaning, consistency and then brand expression. Use familiar pictograms for camera, folder, save, arrows and other conventional actions; use literal object/context illustrations for specialized isolate, ghost and highlight functions. Include short labels where needed. Do not force all operational glyphs to resemble the brand symbol.
 
@@ -117,7 +117,7 @@ Native binary state, runtime-driven operational state and contextual values are 
 
 Use vector glyph masters and test native-size raster proofs. Action-list icons and hardware key faces are different asset classes. Dial displays should communicate the active mode, current value, relevant scale and press action when supported. Use actual progress instead of fabricated progress. Retain user customization where supported.
 
-These control rules establish the design direction only. The candidate action atlas, state applicability matrix, reference animation frames and dial proofs are available in the linked chapter. The actual UUID mapping, supported transitions, production artwork, profiles and hardware qualification remain pending the plugin engineering handoff. Do not interpret illustrative control examples as promises of functionality.
+These control rules establish the design direction only. The candidate action atlas, state applicability matrix, reference animation frames and dial proofs are available in the linked chapter. The two registered action UUIDs and visual specifications are now reconciled and their design masters finalized; runtime qualification, profiles, physical hardware and the other 28 action contracts remain pending. Do not interpret illustrative control examples as promises of functionality.
 
 ## VI. Production and governance
 
@@ -130,3 +130,5 @@ All production changes must be traceable to the governing brand revision. Review
 The support repository contains public brand and documentation assets only. Application, Marketplace and Stream Deck release packages are separately controlled. Update this book and the palette together when a new identity revision is approved.
 
 **Revision record:** 1.0 — approved Werkform R2 identity, custom vector lettering, dark/light variants, semantic palette and initial digital/control standards. Hardware and physical print qualification remain open.
+
+**Interaction supplement 1.1** — Workspace and Connection finalized artwork, state mapping, 200 ms connection pulse, native-size proofs and raster exports. No new registered actions or device compatibility claims.
