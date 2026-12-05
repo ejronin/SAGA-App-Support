@@ -14,3 +14,7 @@ header_pages:
   - troubleshooting.md
   - faq.md
   - support.md
+
+# Engineering records are versioned in Git, not published on the support site.
+exclude:
+  - _development/

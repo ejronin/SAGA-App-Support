@@ -48,7 +48,7 @@ Support is provided by email only, Monday through Friday, 10:00 a.m. to 5:00 p.m
 
 ## Repository scope
 
-This public repository contains support, policy and public brand materials only. It does not contain the SAGA application source code, Autodesk Marketplace package, entitlement implementation, internal release records, customer projects, credentials, payment information, or private development material.
+This public repository contains support, policy and public brand materials, plus selected engineering planning and qualification summaries excluded from the deployed support site. It does not contain the SAGA application source code, Autodesk Marketplace package, entitlement implementation, raw qualification evidence, customer projects, credentials, payment information, or confidential development material. Engineering summaries are not release announcements.
 
 SAGA is published by Shawn Gordon. SAGA is not an Autodesk product and is not endorsed, sponsored, or warranted by Autodesk.
 

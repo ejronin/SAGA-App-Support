@@ -1,0 +1,40 @@
+# Qualification and engineering evidence
+
+Revision 0.1 | 2026-12-05
+
+## Gate 0 — intake
+Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); these are historical results, not a fresh independent run.
+
+## Gate 1 — actual Fusion Personal Use probes
+Fusion 2707.1.23 / Python 3.14.7. Raw probe statuses:
+
+| Laboratory | Pass | Review | Fail | Deferred | Cleanup |
+|---|---:|---:|---:|---:|---|
+| 0.1.0 | 1 | 0 | 1 | 5 | Closed |
+| 0.1.1 | 8 | 7 | 0 | 4 | Closed |
+| 0.2.0 | 7 | 3 | 0 | 2 | Closed |
+
+Initial camera extents error was a projection-handling defect, not a demonstrated license restriction. Corrected tests separated camera failures from independent probes.
+
+| Probe | Bounded demonstrated result | Open |
+|---|---|---|
+| F01 | Personal Use detection | Other entitlement/capability matrix |
+| F02/F03/P_BOM | Nested/repeated occurrence inventory and counts | Body policy, linked designs, reconciliation |
+| F04/F04B | Same-session resolution and rename recovery | Saved/reopened/versioned documents, replacements/reparenting |
+| F07/F10 | Perspective camera restoration and framing | Other projection modes, persistent scenes |
+| F05/F08/P_GRAPHICS | Nondestructive displaced, ghosted, highlighted graphics; nested sibling visibility | Complex joints, linked assemblies, failure/recovery, styling |
+| F06 | Opaque and genuine-alpha capture | Other sizes/styles/render contexts |
+| RESTORE | Fixture timeline/transforms preserved; original/restored image hashes identical | General lifecycle and CAD safety |
+| F09 | Calibrated projection residuals 0.60/0.55/0.63 px | Other cameras, cropping, occlusion, anchored editing |
+| F11 | Geometry edit 24.0 to 33.6 cm³; unrelated revision ID also changed | Qualified dependency-specific fingerprints; volume alone insufficient |
+| F12 | Installation frames generated; sample MP4 encoded externally | Integrated video pipeline and distribution dependencies |
+| F13 | Valid nested world-space mesh indices and separated bounds | Browser viewer/materials/optimization/consent |
+| F14 | Temporary section intersection geometry | Finished cutaways |
+| F15 | 100 simple occurrences: inventory 0.012 s, capture 0.110 s, 24 graphics instances 0.922 s, full probe 2.866 s | Complex geometry and sustained performance |
+
+Gate 1 passed for bounded architectural feasibility, not production qualification. No production SAGA modifications. Keep raw evidence outside Git; fingerprints in BASELINE.md.
+
+## Proposed acceptance targets — not measured product results
+First three-step sample manual under 5 minutes; 40% less authoring time versus 1.0.x on a fixed benchmark; exact supported BOM counts; no loss of committed work; no unauthorized CAD mutation; reproducible scenes; no missing/clipped publication content; correct external command feedback. Establish baseline, test method and reviewed targets before claiming them.
+
+Benchmark equal assemblies and outputs across baseline, candidate and BuildBook. Include simple assembly, repeated hardware, nested/mirrored subassemblies, variants, revised design, complex jointed and linked assemblies, performance, novice workflow and failure recovery. Separate unsupported operations from failures. Obtain owner consent before cloud fixture creation.

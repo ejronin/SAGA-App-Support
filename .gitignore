@@ -1,0 +1,27 @@
+# Local engineering material; do not commit or publish.
+*.zip
+*.7z
+*.rar
+*.msi
+*.exe
+*.pyc
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+credentials.json
+secrets.json
+/_development/private/
+/_development/source/
+/_development/installers/
+/_development/raw-evidence/
+/_development/local/
+/_development/build/
+/_development/dist/
+/_site/
+.jekyll-cache/
+.jekyll-metadata

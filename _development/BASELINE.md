@@ -1,0 +1,32 @@
+# SAGA for Fusion — modernization engineering baseline
+
+Record: SAGA-FUS-MOD-001 | Revision 0.1 | 2026-12-05
+
+**Engineering working record; not customer documentation.** This directory is excluded from GitHub Pages, but is publicly readable in Git. The owner approved this arrangement. Keep confidential material and source archives in controlled storage outside this repository.
+
+## Authority
+Fusion only. Modernize the existing product rather than rewrite it by default. Target one coherent public release; 2.0.0 is provisional, not an approved version or release promise. Owner-approved decisions take precedence over engineering proposals. No production changes or Marketplace submission are authorized by this record alone.
+
+Statuses: **LOCKED** = owner-approved direction; **DEMONSTRATED** = bounded test evidence; **PROPOSED** = engineering recommendation, not a shipping commitment; **OPEN** = unresolved or unqualified. A feasibility pass is not production qualification.
+
+## Source baseline
+- Installed SAGA Fusion 1.0.1 is authoritative. Autodesk 1.0.2 is the distribution designation for the same core, owner-confirmed; MSI equivalence has not been independently compared.
+- Original Fusion source embedded in the frozen Stream Deck handoff was verified identical to the installed archive (123 files). Preserve originals and derive a working tree.
+- Intake reported 49 Python files passing static syntax parsing. Original complete development tests were not in the installed bundle; recover tests from the frozen handoff and reproduce independently.
+- Blender is reference only; no changes, shared-platform requirement or code incorporation authorized. The reference package is designated GPL-3.0-or-later.
+- Source and evidence identifiers (SHA-256 from intake; originals remain outside Git):
+  - Fusion installed archive: 6f4747bdcf56064ffee638088b591455b890b1fc511594abb06f0ee680293d91
+  - Stream Deck frozen handoff: bd833974ac9e5cec8ec4f3c0b14c61caa6e219b98cc5b902e0abf3c1169b4230
+  - Gate 1 initial evidence: 9848860664b7e851d4174e423588493fdba8d6a6d733cbd36dedcb37e82e6f42
+  - Gate 1 corrected evidence: 3dc2be092f6d24bc513df0452f807777909451cf33647d4ffefab4e60ed653ec
+  - Gate 1 consolidated evidence: d607d834bcd40a88b5592f80963f3545471a6063567c51bfa316facc08a53cde
+
+## Reading order
+1. [Decision register](DECISION_REGISTER.md) — binding scope and controls.
+2. [Requirements](REQUIREMENTS.md) — proposed feature groups and traceability.
+3. [Architecture](ARCHITECTURE.md) — existing foundations, proposed service boundaries.
+4. [Qualification](QUALIFICATION.md) and [compatibility matrix](COMPATIBILITY_MATRIX.md) — evidence and limitations.
+5. [Development status](DEVELOPMENT_STATUS.md) — gates, blockers and next actions.
+6. [Change control](CHANGE_CONTROL.md) — engineering handoff and release rules.
+
+The earlier standalone baseline and Gate 1–2 engineering record remain preserved outside this repository. This public-Git working set captures their substantive direction without raw evidence, source, credentials or workstation identifiers.
