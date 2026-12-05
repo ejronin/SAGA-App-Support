@@ -1,0 +1,34 @@
+# Gate 3 — Acceptance and test traceability
+
+Revision 0.2 | 2026-12-05 | PROPOSED test plan
+
+Each test family needs executable cases, fixtures, observed results, evidence and owner-reviewed gate disposition. Existing demonstrations do not count as passing these production cases. Offline tests run before a consolidated host session. Critical failures block release; no false pass on unsupported/unknown state. 
+
+| ID | Requirements | Required cases / acceptance | Mode |
+|---|---|---|---|
+| T01 | A01 D05 | Personal Use, non-Personal, detection error, host restriction, missing API, read-only and offline; independently supported core retained; optional availability/reason matches actual result | Offline + host |
+| T02 | A02 D08/D09 | All existing command routes retain behavior; invalid params, stale context, duplicate ID/same and different payload, concurrency, cancellation, unknown outcome, durable success and monotonic state | Offline + host |
+| T03 | A03 D06 | Round-trip schema 12 and supported legacy corpus, path preview/IDs/quantities/images/notices equivalence; future schema rejection; original hashes unchanged during upgrade preview | Offline |
+| T04 | A03 | Fault injection at asset stage, manifest save, disk full, permission denial, replace/cancel/crash, concurrent writer; recover last committed assets, no broken links; traversal/symlink protection | Offline |
+| T05 | A04 | Nested repeated instances, identical names/different definitions, leaf/body/root/subassembly modes, incomplete enumeration; exact ground truth, no double count or manual item loss | Offline + host |
+| T06 | A04 | Rename, reparent, duplicate name, delete/recreate, save/reopen/version, linked occurrences; correct target or explicit missing/ambiguous, no silent wrong bind | Host |
+| T07 | A05 D07 | Repeated siblings, hidden parent, jointed and linked designs; ordered motion/pivots, perspective/ortho, capture; compare host state before/after, no CAD mutation or non-owned graphic removal | Offline + host |
+| T08 | A05 D07 | Error during each scene phase, cancellation, doc switch, close/stop; recovery or explicit blocked state, no false success; interrupted session restoration with owned-state checks | Offline + host |
+| T09 | A05/A06 | Capture alpha, actual dimensions, aspect ratio/crop, edges/ghosts, projected anchors, occlusion, moved parts, multiple images; manual fallback; staged recapture preserves old image on error | Offline + host + visual |
+| T10 | A07 | Existing linear and single split/suffix behavior, nested groups, shared rejoin, invalid graphs, repeats, choice changes; per-path sequence/counts, tools/consumables/reference semantics | Offline |
+| T11 | A08 | One changed component, unrelated revision-ID churn, geometry same volume/different shape, appearance/transform, hidden ancestors, new/removed parts; no false current for unresolved dependencies, reasoned review states | Offline + host |
+| T12 | A09 | Guided and direct author paths, existing markup, notices and rubber-band marker, undo/discard, keyboard/focus, small palette and scaling; no forced navigation, actionable errors | Offline + visual + host |
+| T13 | A10 | PDF baseline parity, branding, notices, path numbering, BOM, multiple images, long text, layout presets/preview; render pages and inspect; no clipping/missing assets/invalid links | Offline + visual |
+| T14 | A10 | HTML fully offline, local-only resources, path navigation, keyboard/mobile readability, escaping and packaged relative assets; verify no hidden geometry or remote calls | Offline browser |
+| T15 | A10 | Motion interpolation, frame ordering, cancellation, missing encoder, local output validation, reproducible timing; no production preview API dependence; encoder license review | Offline + host |
+| T16 | A10/A11 D06 | Explicit opt-in geometry and external data scope, no hidden upload, no accidental model disclosure, safe local viewer, no silent generated instructions or translation | Offline + host if in scope |
+| T17 | A02/A09 D09 | 139 frozen tests reproduced; modern adapter tests, native/manual-close-only, no launch/replay, authentication, stale states, hardware cases, approved art and no mandatory device | Offline + hardware after resume approval |
+| T18 | A12 D10 | B01–B08 benchmark, repeatable performance method, complex fixtures, usability, release regression; measured targets compared to baseline, no invented superiority | Offline + host |
+| T19 | A01/A12 D05 | Actual Personal Use and legitimate commercial sessions, trial/downgrade preservation and optional enhancements; test permitted environments without asking owner to upgrade by default | Host |
+| T20 | A12 D03/D04/D13 | Installer upgrade/restore, correct manifests/platform, entitlement/trial behavior, third-party notices, backup and release integrity; accurate Marketplace statements, no early customer page changes | Offline + host + review |
+
+## Consolidated host test plan
+Use disposable fixtures and authorized copies only. Next integrated session should cover T06–T09 and T11 together where practical, plus representative performance; saved-document and linked tests require explicit consent before cloud creation. Reuse script location when appropriate. Do not repeat unchanged passing probes unless regression relevance. Later candidate session covers full workflow, Personal Use and separate legitimate commercial environment. Stream Deck installation only after resumption and physical qualification approval. Gate 1 timings/projection remain bounded.
+
+## Evidence protocol
+Record application and host versions, test ID, fixture ID/hash, environment, commands, expected/actual, status, limits and evidence hash. Status: PASS, FAIL, REVIEW, BLOCKED, NOT RUN, NOT APPLICABLE (reason required). Keep raw output outside public Git; publish selected summaries only. Record exact gate exit and any approved deferral. No source or workstation identifiers in this repository.

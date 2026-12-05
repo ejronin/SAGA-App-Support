@@ -1,0 +1,41 @@
+# Gate 3 — Master engineering specification
+
+Revision 0.2 | 2026-12-05 | PROPOSED for review, not a shipping commitment
+
+Authority: BASELINE, D01–D13, A01–A12. Fusion only. Product release version provisional. Preserve local projects and current entitlement, independent of host license. No code or sensitive implementation assets belong in this public Git working set. Full contracts are in TECHNICAL_CONTRACTS; test IDs in ACCEPTANCE_MATRIX.
+
+## Product design
+The core workflow is **select or import → plan → prepare scene → capture/illustrate → review → publish**. The existing capture-only workflow remains available for CAD bodies with uncertain references, imported photos, or authors who prefer manual preparation. Do not force creation of a complete assembly plan or imported catalog before first capture. Preserve parts, instructions, notices, annotation styles, customer branding, product/manual revisions and configuration meaning.
+
+### Release priorities
+P0 = foundational and parity target; P1 = proposed differentiating features, dependent on P0; P2 = conditional feasibility and release-scope review. These tiers sequence implementation, not separate public release numbers. No automatic feature deletion if P2 cannot qualify; record disposition and seek owner approval for changes in agreed scope.
+
+| Group | Priority | Required behavior |
+|---|---|---|
+| A01 | P0 | Adaptive host capability state; core functions do not depend on a commercial host license. Distinguish unknown, unsupported, host restriction, unavailable context and SAGA entitlement. |
+| A02 | P0 | Command registry, shared validation/results/state; stable existing UI protocol adapter and future Stream Deck adapter. No automatic replay of uncertain effects. |
+| A03 | P0 | Explicit migration from supported legacy formats and schema 12, transactional data/assets, undo/discard, recovery; no change to originals before validated upgrade. |
+| A04 | P0 | Native CAD inventory and preview/accept BOM reconciliation; definitions vs occurrences; optional explicit body counting; stable IDs and repair. |
+| A05 | P0 | Optional saved step scene, camera/visibility/presentation, independent occurrence motion, exact restoration and batch recapture. |
+| A06 | P0/P1 | P0 ordered translate/rotate, trail/alignment, highlights/ghosts, anchors and manual fallback. P1 multi-image, detail inset, before/after, correct/incorrect, visual inventory. P2 section/cutaway rendering pending host and clarity tests. |
+| A07 | P0/P1 | P0 selection-to-step, reuse/duplicate, simple grouping, preserve existing paths. P1 structured nested alternatives, rejoin, repeats and variant-aware allocations; author approves suggested sequence. |
+| A08 | P1 | Step/illustration-specific dependency review, reference repair, change report, selective recapture. Never infer equivalence from a revision token or volume alone. |
+| A09 | P0/P1 | P0 existing controls, clear readiness, progressive disclosure, bulk editing, keyboard access, guided sample, undo/discard. P1 reviewed contextual workflow and external controls after contract qualification. |
+| A10 | P0/P1/P2 | P0 preserve PDF and BOM exports; P1 PDF preview/presets, local offline HTML, visual inventory and local motion/video pipeline; P2 optional geometry-enabled viewer, advanced layouts and multilingual publication subject to dependency/consent qualification. |
+| A11 | P2 | Optional author-controlled drafting/translation/review. No mandatory external provider, automatic data upload or unsupported assembly correctness claim. |
+| A12 | P0 | Reproducible builds, regression/migration, host restoration, Personal Use/commercial qualification, evidence and accurate release claims. |
+
+## Authoring workflow and interaction requirements
+- Entry: open existing project or quick-create with explicit defaults for nonessential metadata. Keep current project identity and save location behavior; ask before binding a different design. If no design is open, retain independent editing/publication where existing assets suffice and authorization permits.
+- Plan: component tree with selection and count preview; choose leaf/subassembly/body interpretation; reconcile rather than overwrite catalog. Use existing manual item categories and allocation meanings. Proposed steps are draft until accepted. No inferred fastener torque, material compatibility or safe sequence without author input.
+- Build: visible step list with readiness, selected path, current instructions, parts and actions; guide inexperienced authors through existing Details/Image/Markup concepts while allowing experienced users direct access. Avoid permanent takeover of Fusion workspace or forced docking. Preserve viewport navigation and existing shortcuts. Establish final layout after palette-size/runtime review.
+- Scene: explicit enter/restore/exit, visibility modes, camera and motion controls, previews; move graphics not CAD. Manual capture option available. Scene save and image capture are distinct operations; committed capture remains valid until replacement is committed.
+- Illustration: edit existing markup or create geometry-anchored markup; clearly distinguish draft changes from saved content. Multiple images are separately identifiable and ordered; each may have a scene/capture and annotations. Undo/redo and discard must not delete the last committed image. Preserve warnings, notices, markers including rubber bands and quantity semantics.
+- Review: continuous nonblocking readiness, grouped errors vs warnings vs review-required; select issue to navigate to relevant step/item. Author can acknowledge advisory issues with reason, but cannot silently publish unresolved required data. Recompute final path steps and totals from resolved path.
+- Publish: immutable validated snapshot, preview and format selection; independent PDF/HTML from existing assets; explicit recapture only when needed. No silent geometry distribution. Report success only after outputs are written and checked.
+
+## Design controls
+Keep Fusion's supported API and main-thread access separated from pure domain/publishing logic. Reuse actual schema-12 models and adapters until migration is designed; do not reserve a schema number until implementation review. No mandatory cloud, paid workspace or preview API for core. Use standard host APIs with permitted independent fallback, not bypasses. Maintain captured image assets for offline project editing even if host references break. 
+
+## Release criteria
+All P0 and owner-approved release scope must satisfy ACCEPTANCE_MATRIX; P1/P2 must have qualified implementation or explicit reviewed deferral. Prioritize robust geometry-first authoring and maintenance over feature count. Benchmark with common fixtures. The author-facing UI design, encoder selection, interactive 3D assets, supported host-version range and final schema are open design decisions. No paid capability claims until actual runtime evidence. Maintain unchanged customer site and listing until review.

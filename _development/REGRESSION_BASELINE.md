@@ -1,0 +1,24 @@
+# Independent regression baseline
+
+Revision 0.2 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+
+Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
+
+| Command (relative to extracted Test C) | Pass | Fail | Exit |
+|---|---:|---:|---:|
+| python -m unittest discover -s regression -p 'test_*.py' | 60 | 0 | 0 |
+| python -m unittest discover -s tests -p 'test_*.py' | 18 | 0 | 0 |
+| (cd regression && node --test test_*.mjs test_*.cjs) | 29 | 0 | 0 |
+| node --test tests/test_*.mjs | 32 | 0 | 0 |
+| Total | 139 | 0 | — |
+
+Verified 195/195 handoff checksums after execution. Frozen originals remain unchanged. No missing-art guard bypass, physical hardware test or candidate installation. Nine unrecovered historical Test A tests remain a coverage gap. These tests cover the frozen candidate and simulated contracts, not the entire shipping Fusion application.
+
+## Shipping-source smoke checks
+Used original 1.0.1 repository/domain code directly, in a temporary synthetic project with product metadata, catalog item, instruction and capture path:
+- Schema-12 save/load reserialization equality: PASS (IDs, catalog, instruction, capture path).
+- Unsupported future schema 999 rejected: PASS.
+These are two bounded smoke assertions, not a full migration or asset-integrity test.
+
+## Disposition
+Use this as independently reproduced pre-modernization evidence. Preserve historical test suites and add focused baseline/migration cases against actual shipping source. Raw logs retained outside public Git. No production source changes or new host runtime test.
