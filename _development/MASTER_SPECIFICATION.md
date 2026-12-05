@@ -1,6 +1,6 @@
 # Gate 3 — Master engineering specification
 
-Revision 0.2 | 2026-12-05 | PROPOSED for review, not a shipping commitment
+Revision 0.3 | 2026-12-05 | OWNER-APPROVED development direction; not a shipping commitment
 
 Authority: BASELINE, D01–D13, A01–A12. Fusion only. Product release version provisional. Preserve local projects and current entitlement, independent of host license. No code or sensitive implementation assets belong in this public Git working set. Full contracts are in TECHNICAL_CONTRACTS; test IDs in ACCEPTANCE_MATRIX.
 
@@ -39,3 +39,6 @@ Keep Fusion's supported API and main-thread access separated from pure domain/pu
 
 ## Release criteria
 All P0 and owner-approved release scope must satisfy ACCEPTANCE_MATRIX; P1/P2 must have qualified implementation or explicit reviewed deferral. Prioritize robust geometry-first authoring and maintenance over feature count. Benchmark with common fixtures. The author-facing UI design, encoder selection, interactive 3D assets, supported host-version range and final schema are open design decisions. No paid capability claims until actual runtime evidence. Maintain unchanged customer site and listing until review.
+
+## Review disposition
+Owner approved proceeding on 2026-12-05 from Git revision 91bbd744. Foundation implementation authorized; individual technical designs, feasibility-dependent scope and release claims remain subject to qualification and change control. See GATE4A_FOUNDATION.md. No public version lock or Stream Deck resumption authorized.

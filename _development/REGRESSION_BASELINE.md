@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.2 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+Revision 0.3 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -22,3 +22,6 @@ These are two bounded smoke assertions, not a full migration or asset-integrity 
 
 ## Disposition
 Use this as independently reproduced pre-modernization evidence. Preserve historical test suites and add focused baseline/migration cases against actual shipping source. Raw logs retained outside public Git. No production source changes or new host runtime test.
+
+## Gate 4A verification
+Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated foundation and actual original repository/domain code; reproduced in a clean extraction plus checkpoint overlay. The 8 repository cases include twelve synthetic version subcases. Two additional defect probes are recorded as defects, not passes. See GATE4A_FOUNDATION.md for precise scope and artifact hash. No production source replaced or host tests performed.

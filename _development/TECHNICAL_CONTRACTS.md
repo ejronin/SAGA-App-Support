@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.2 | 2026-12-05 | PROPOSED; field names are conceptual until reviewed
+Revision 0.3 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -37,3 +37,6 @@ Render validated immutable publication snapshot containing resolved path/steps, 
 
 ## Open design issues
 Actual Fusion reference stability across save/reopen and linked context, projection variants, appearance fingerprint fidelity, complex jointed models, renderer/encoder choice, commercial availability, migration corpus, final schema and UI. Resolve with testable decisions before dependent implementation. See ACCEPTANCE_MATRIX and DEVELOPMENT_STATUS.
+
+## Gate 4A implementation status
+C01 and C02 isolated foundations implemented and tested; no real host or UI binding. C03 legacy regression fixture coverage expanded, with two baseline defects recorded. See GATE4A_FOUNDATION.md for precise limits, route mapping and implementation sequence. This checkpoint does not qualify any full production contract.

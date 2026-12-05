@@ -1,6 +1,6 @@
 # SAGA for Fusion — modernization engineering baseline
 
-Record: SAGA-FUS-MOD-001 | Revision 0.2 | 2026-12-05
+Record: SAGA-FUS-MOD-001 | Revision 0.3 | 2026-12-05
 
 **Engineering working record; not customer documentation.** This directory is excluded from GitHub Pages, but is publicly readable in Git. The owner approved this arrangement. Keep confidential material and source archives in controlled storage outside this repository.
 
@@ -29,6 +29,8 @@ Statuses: **LOCKED** = owner-approved direction; **DEMONSTRATED** = bounded test
 5. [Development status](DEVELOPMENT_STATUS.md) — gates, blockers and next actions.
 6. [Change control](CHANGE_CONTROL.md) — engineering handoff and release rules.
 7. [Competitive assessment](COMPETITIVE_ASSESSMENT.md) and [regression baseline](REGRESSION_BASELINE.md) — Gate 2 source benchmark plan and independent tests.
-8. [Master specification](MASTER_SPECIFICATION.md), [technical contracts](TECHNICAL_CONTRACTS.md), and [acceptance matrix](ACCEPTANCE_MATRIX.md) — Gate 3 draft; design review open.
+8. [Master specification](MASTER_SPECIFICATION.md), [technical contracts](TECHNICAL_CONTRACTS.md), and [acceptance matrix](ACCEPTANCE_MATRIX.md) — Gate 3 development direction approved; dependent design and runtime qualification remain open.
 
 The earlier standalone baseline and Gate 1–2 engineering record remain preserved outside this repository. This public-Git working set captures their substantive direction without raw evidence, source, credentials or workstation identifiers.
+
+9. [Gate 4A foundation](GATE4A_FOUNDATION.md) — owner approval, isolated implementation, verification, defects and reproducible checkpoint provenance.
