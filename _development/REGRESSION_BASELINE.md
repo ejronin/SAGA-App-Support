@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.3 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+Revision 0.4 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -25,3 +25,6 @@ Use this as independently reproduced pre-modernization evidence. Preserve histor
 
 ## Gate 4A verification
 Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated foundation and actual original repository/domain code; reproduced in a clean extraction plus checkpoint overlay. The 8 repository cases include twelve synthetic version subcases. Two additional defect probes are recorded as defects, not passes. See GATE4A_FOUNDATION.md for precise scope and artifact hash. No production source replaced or host tests performed.
+
+## Gate 4B verification
+66/66 cases in derived copy and clean reconstruction, including 38 prior cases, 27 new verification cases and one explicit G4-R03 defect reproduction. Original 122/123 files byte-identical; one derived repository source file changed. Prior frozen 139/139 evidence not rerun. See [G4B checkpoint](../checkpoints/2026-12-05_G4B.md) for archive fingerprints and limits.

@@ -25,3 +25,10 @@ secrets.json
 /_site/
 .jekyll-cache/
 .jekyll-metadata
+
+# Checkpoint records are tracked; source archives and raw evidence are not.
+/checkpoints/private/
+/checkpoints/source/
+/checkpoints/raw-evidence/
+/checkpoints/local/
+/checkpoints/artifacts/

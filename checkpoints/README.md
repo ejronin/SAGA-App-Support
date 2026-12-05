@@ -1,0 +1,14 @@
+# Engineering checkpoint register
+
+Established by owner direction, 2026-12-05. This directory is explicitly excluded from the deployed Jekyll website and is not linked from customer navigation. The repository itself is public; this is not a private archive.
+
+Record a new immutable checkpoint for each meaningful implementation or qualification boundary. A failed checkpoint is also a record. Include the prior Git revision and checkpoint, requirement/contract IDs, artifact filename and SHA-256, original baseline identity, file inventory, test results, known defects, scope limitations, exact reconstruction instructions and next action. Correct historical records via a new dated entry or Git revision; do not silently relabel a failed test or replace a baseline. Use the Git commit history for the document timeline.
+
+Under D13, do not commit proprietary source, binary checkpoint packages containing source, installers, raw evidence, credentials or customer data. Keep those artifacts in controlled storage; their hashes and selected non-sensitive inventories are recorded here. A manifest is not a backup of its payload. Recovery requires the referenced original archive and checkpoint artifact, not Git alone. Do not use GitHub releases or attachments to bypass this boundary.
+
+| Checkpoint | Disposition | Record |
+|---|---|---|
+| G4A | Offline capability and command foundation; 38 cases passed | [G4A](2026-12-05_G4A.md) |
+| G4B | Offline persistence prototype and route classification; 66 cases passed, one case reproduces a known defect | [G4B](2026-12-05_G4B.md) |
+
+Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.

@@ -18,3 +18,4 @@ header_pages:
 # Engineering records are versioned in Git, not published on the support site.
 exclude:
   - _development/
+  - checkpoints/
