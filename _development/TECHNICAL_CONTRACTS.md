@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.4 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.5 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -43,3 +43,6 @@ C01 and C02 isolated foundations implemented and tested; no real host or UI bind
 
 ## Gate 4B implementation status
 C03 isolated transaction and migration preview implemented; immutable staged assets, optimistic hash and cooperating lock, prior manifest recovery snapshots, read-only recovery inspection. No current project service binding; G4-R03 proves existing draft recapture can change committed image bytes. Must preserve old asset semantics during integration. C02 all 45 legacy routes classified, not rerouted. Full C02/C03 production qualification remains open. See [G4B checkpoint](../checkpoints/2026-12-05_G4B.md).
+
+## Gate 4C1 implementation status
+Derived service now uses independent asset revisions for capture, annotations, duplication, deletion and import/removal. G4-R03 positive offline regression passed; previously committed bytes retained. Existing save entry point centralizes durable effects. Canonical schema-12 transaction available through opt-in service mode; default bootstrap remains legacy save mode until migration-copy/recovery UX and host checks qualify. No new route, schema or entitlement change. Prior asset retention is intentionally conservative; no automatic garbage collection. C01/C02 real host and asynchronous integration remain open. See [G4C1](../checkpoints/2026-12-05_G4C1.md).
