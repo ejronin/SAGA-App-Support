@@ -32,3 +32,6 @@ Use disposable fixtures and authorized copies only. Next integrated session shou
 
 ## Evidence protocol
 Record application and host versions, test ID, fixture ID/hash, environment, commands, expected/actual, status, limits and evidence hash. Status: PASS, FAIL, REVIEW, BLOCKED, NOT RUN, NOT APPLICABLE (reason required). Keep raw output outside public Git; publish selected summaries only. Record exact gate exit and any approved deferral. No source or workstation identifiers in this repository.
+
+## Cross-cutting regression extension (2026-12-06)
+T05/T07/T09/T10/T12: combine a multiple-item step, multi-target scene, alternative configuration paths, common final step, save/reopen and image recapture. Verify unchanged IDs, membership, numbering, allocations, other-branch assets and original project. No user-facing mode switch required for multiple targets. Include common steps with variant-specific illustration needs, repeated parts and group movement without double allocation. Verify mutually exclusive paths independently (one part on A or B consumes one per build, not two); distinguish per-path BOM and optional procurement totals. G4D6 combined probe passed for preservation; G4-R04 remains open for allocation validation. No complete production qualification claimed.

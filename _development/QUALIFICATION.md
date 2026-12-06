@@ -47,3 +47,6 @@ Eight automatic PASS, one visual REVIEW accepted for motion/restoration, three D
 
 ## G4D5 runtime
 Three PASS, one visual REVIEW accepted for native scene pipeline, three DEFERRED, no FAIL; fixture closed. Scene record, actual camera/leaf preview, byte-identical native restoration, local transactional capture commit, old image/source preservation and review flags demonstrated. All three images decoded, alpha 0–255. Dark ghost style open. Synthetic binding, Windows directory sync unsupported. See [G4D5 runtime](../checkpoints/2026-12-05_G4D5_RUNTIME.md). No linked/cross-version, commercial, installed palette or power-loss qualification. G4D6 native multi-scene/cue qualification open.
+
+## G4D6 runtime and combined regression (2026-12-06)
+Three PASS, one visual REVIEW, three DEFERRED, zero FAIL; fixture closed. Two styled targets, actual transparency, camera/native restoration and capture commitment demonstrated. Ghost contrast and cue occlusion/intent remain review issues. 336 offline cases rerun and separate combined branch/scene probe passed; cross-branch allocation issue G4-R04 reproduced. See [runtime record](../checkpoints/2026-12-06_G4D6_RUNTIME.md).
