@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.7 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.8 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -52,3 +52,6 @@ C01 read-only host observation adapter attached additively to system.ping; API e
 
 ## Gate 4C3 implementation status
 C02 native Save pilot (default disabled) retains legacy response and uses small verified manifest receipt; duplicate IDs, pre-effect context recheck, uncertain-result containment. No general legacy bridge or asynchronous effects bound. C03 reviewed migration copy preserves source, hashes referenced assets, blocks stale/incomplete/unsafe copies and writes destination manifest last; not yet a user-facing migration or recovery UI. Both Save and stricter transaction pilots remain disabled by default. See [G4C3](../checkpoints/2026-12-05_G4C3.md).
+
+## Gate 4D1 implementation status
+C04 read-only local inventory and context-verified session references, no persistent/linked identity guarantee or catalog reconciliation. C05 pure ordered root-space motions, in-process restoration journal and narrow single-leaf Fusion graphics pilot with mocked tests. Actual host adapter behavior unqualified; no global scene lock, persistent recovery, whole assembly scenes or palette activation. Consolidated standalone runtime lab prepared; see [G4D1](../checkpoints/2026-12-05_G4D1.md).
