@@ -29,5 +29,6 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 | G4D9 | Original-pane prepared capture and actionable selection diagnostics; 410 Python + 18 browser cases passed | [G4D9](2026-12-06_G4D9.md) |
 | G4D9 runtime | Three identical incomplete attempts; startup ping only; blank pane | [Runtime](2026-12-06_G4D9_RUNTIME.md) |
 | G4D9R1 | Startup harness correction; 414 Python + 20 browser cases passed; native paint unqualified | [G4D9R1](2026-12-06_G4D9R1.md) |
+| G4D9R1 runtime | Native startup and visible pane passed; capture not executed | [Runtime](2026-12-06_G4D9R1_RUNTIME.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.
