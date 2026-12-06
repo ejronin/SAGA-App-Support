@@ -25,5 +25,6 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 | G4D6 runtime | Three automatic passes, two styled targets and restoration demonstrated; combined branch regression passed; allocation issue G4-R04 open | [Runtime](2026-12-06_G4D6_RUNTIME.md) |
 | G4D7 | Configuration-aware allocations and combined scene regression; 350 Python + 10 browser cases passed | [G4D7](2026-12-06_G4D7.md) |
 | G4D8 | Scene authoring draft session and temporary native palette pilot; 384 Python + 13 browser cases passed; native evidence required | [G4D8](2026-12-06_G4D8.md) |
+| G4D8 runtime | Native communication observed; selection rejected, zero captures; incomplete / review required | [Runtime](2026-12-06_G4D8_RUNTIME.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.

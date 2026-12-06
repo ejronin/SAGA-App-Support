@@ -50,3 +50,6 @@ Three PASS, one visual REVIEW accepted for native scene pipeline, three DEFERRED
 
 ## G4D6 runtime and combined regression (2026-12-06)
 Three PASS, one visual REVIEW, three DEFERRED, zero FAIL; fixture closed. Two styled targets, actual transparency, camera/native restoration and capture commitment demonstrated. Ghost contrast and cue occlusion/intent remain review issues. 336 offline cases rerun and separate combined branch/scene probe passed; cross-branch allocation issue G4-R04 reproduced. See [runtime record](../checkpoints/2026-12-06_G4D6_RUNTIME.md).
+
+## G4D8 native attempt (2026-12-06)
+Incomplete / REVIEW_REQUIRED. Twelve successful native events, five scene.targets ValueErrors, zero captures or saves, no image evidence; final native-state comparison false, no owned restoration pending, cleanup REVIEW_REQUIRED. Exact rejection reason not captured. Original disposable project and branch data unchanged. Owner reported unclear test instructions and no visible effect. See [runtime record](../checkpoints/2026-12-06_G4D8_RUNTIME.md). No immediate rerun requested pending investigation; do not qualify native scene authoring from this evidence.
