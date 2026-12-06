@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.18 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.22 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -79,3 +79,6 @@ Experimental schema-13 scene session supports multiple staged steps, one-operati
 
 ## G4D9 implementation status
 C04 actionable selection diagnostics; C05/C06 optional one-shot prepared capture in original Steps > Image. Uses existing schema-12 service, ticket/context and restoration verification, ordinary draft image attachment and Save. Four default-off local routes, no automatic geometry markup, persistent scene data or general production dispatcher qualification. Current recapture clears markup only with replacement confirmation. In-process owned recovery; unload/crash recovery remains unqualified. See [G4D9](../checkpoints/2026-12-06_G4D9.md).
+
+## G4D9R2B implementation status
+C04/C05/C06 session-only hierarchy group and one-shot capture pipeline, whole local B-Rep scope, root/body/component/subassembly groups, overlap protection, fixed targets, radial draft, rotations, orthographic fit. Top-level subtree replica and owned restore verification, no native geometry motion. Rendered review cached and exact bytes attached only on acceptance; normal Capture View shared route retained. Default-off pilot, schema 12 unchanged, no durable scene editing or live drag. See [G4D9R2B](../checkpoints/2026-12-06_G4D9R2B.md) for limits and qualification boundary.

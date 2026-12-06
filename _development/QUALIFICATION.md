@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.8 | 2026-12-06
+Revision 0.9 | 2026-12-06
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -62,3 +62,6 @@ Three identical incomplete reports, one successful ping and zero scene/capture/s
 
 ## G4D9R1 native startup
 Visible docked pane confirmed by owner screenshot and seven healthy browser samples, zero recorded errors, resource checks passed. Overall diagnostic incomplete by design: ping only, no selection/capture/save. CRC, report and source/palette identity verified. No pending owned restoration. Startup passed, prepared capture unqualified. See [runtime](../checkpoints/2026-12-06_G4D9R1_RUNTIME.md).
+
+## G4D9R1 subsequent capture and R2B follow-up
+Further R1 runtime evidence confirms 50 successful events, three one-occurrence reviews, eight rejected reviews and failed prepared capture; zero captures/saves, no owned restore pending. Actual cause not proven. [Evidence](../checkpoints/2026-12-06_G4D9R1_CAPTURE_ATTEMPT.md). Ordinary capture absent from R1 router. R2B fixes router and introduces hierarchy and reviewed-image pipeline, 444 Python + 23 browser cases passed offline twice. [Checkpoint](../checkpoints/2026-12-06_G4D9R2B.md). Actual native geometry, fit, viewport capture and ordinary route qualification still required.

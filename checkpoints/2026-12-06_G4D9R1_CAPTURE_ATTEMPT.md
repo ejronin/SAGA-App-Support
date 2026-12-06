@@ -1,0 +1,7 @@
+# G4D9R1 — Subsequent native selection and capture attempt
+
+2026-12-06 | REVIEW_REQUIRED; zero captures.
+
+Retrospective evidence record supplementing [G4D9R2A](2026-12-06_G4D9R2A.md), which incorrectly stated no new evidence ZIP was available for the attempt. Returned Gate4D9R1_Integrated_20261206_131447_1521a0.zip SHA-256 8bcdd72b14e1ec0dac6a7f1194223aa237163844dbbd4b7af50225e0a9687cda. ZIP CRC and report checksum passed; report SHA-256 f7fb6a024072b68babad859997add5feeba7cdcc1c604027b4487f87829ab1f0. Source and palette payload identities match G4D9R1. 50 successful native events, healthy pane and zero browser errors, three successful one-occurrence selection reviews, one selection_count rejection and seven saved_design_required rejections, one failed scene capture (RuntimeError). Owner screenshot identifies temporary body/occurrence context mismatch. No exact causal proof of mismatch or saved-design rejection; no owner fault inferred. No successful ordinary capture event; inspection established temporary router omitted step.capture. No images or saves, clean disposable guide, original project/branch allocation/numbering preserved, no pending owned restoration. No completed capture restoration proof.
+
+Owner requires whole-assembly, subassembly, component and body grouping with visual feedback and existing working-pane continuity. G4D9R2B addresses this with a rendered preview rather than leaving native temporary scene changes active between requests. No retrospective reclassification of failed capture as pass.
