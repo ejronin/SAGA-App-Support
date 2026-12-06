@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.13 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+Revision 0.15 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -55,3 +55,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## Gate 4D6 verification
 336/336 Python cases in working copy and clean reconstruction (305 inherited + 31 new). 61/61 payload hashes, 74 bundle Python sources parsed, 117/123 original entries preserved. Exact embedded multi-scene diagnostic smoke passed with simulated host ports. G4D5 actual scene runtime recorded separately; not qualification of G4D6. Prior browser/frozen tests not rerun. See [G4D6](../checkpoints/2026-12-05_G4D6.md).
+
+## G4D7 verification
+350/350 Python and 10/10 Chromium cases in working copy and clean reconstruction. 70/70 payload hashes, 74 Python files parsed, JS syntax checked, 112/123 original entries preserved. Combined branch and scene regression retained. G4-R04 corrected offline; actual installed markup workflow not qualified. See [G4D7](../checkpoints/2026-12-06_G4D7.md).

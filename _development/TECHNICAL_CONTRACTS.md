@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.13 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.15 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -70,3 +70,6 @@ Same-version saved reference and catalog runtime passed within scope. C03/C05/C0
 
 ## G4D5 runtime and G4D6 implementation status
 Native stored single-target scene/capture/restore/commit passed within fixture scope. C05/C06 experimental multi-target record v2, per-target motion/style, actual occurrence alias rejection and reverse cleanup tested offline; prior v1 remains supported. Strict scene PNG validation and draft insertion-cue projection added; no occlusion, physical correctness or persisted anchor provenance claim. Multi-target native qualification open. See [runtime](../checkpoints/2026-12-05_G4D5_RUNTIME.md) and [G4D6](../checkpoints/2026-12-05_G4D6.md).
+
+## G4D6 runtime and G4D7 implementation status
+Native multi-target displacement/restoration and alpha capture passed within fixture scope; ghost contrast and cue intent/occlusion remain review issues. C07 path-aware consumption implemented in derived domain, service, palette and BOM inference: max single-path requirement, distinct variant totals, reusable tools, reference-only non-consumption, no auto procurement or per-variant planned quantities. Existing branches retained; G4-R04 offline regression passed. See [G4D7](../checkpoints/2026-12-06_G4D7.md). Scene authoring and native palette remain open.
