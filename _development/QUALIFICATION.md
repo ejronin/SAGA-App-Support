@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.4 | 2026-12-05
+Revision 0.5 | 2026-12-05
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -44,3 +44,6 @@ See [G4D1 runtime record](../checkpoints/2026-12-05_G4D1_RUNTIME.md). Six PASS, 
 
 ## G4D4 runtime
 Eight automatic PASS, one visual REVIEW accepted for motion/restoration, three DEFERRED, zero FAIL; fixture closed. Four nested occurrences resolved after actual same-version saved design reopen, distinct contexts preserved, incorrect bindings rejected, clean afterward. Catalog apply/undo/save and asset preservation passed with simulated SAGA entitlement. See [G4D4 runtime](../checkpoints/2026-12-05_G4D4_RUNTIME.md). No linked/cross-version, commercial, installed palette or power-loss qualification. G4D5 native scene pipeline remains open.
+
+## G4D5 runtime
+Three PASS, one visual REVIEW accepted for native scene pipeline, three DEFERRED, no FAIL; fixture closed. Scene record, actual camera/leaf preview, byte-identical native restoration, local transactional capture commit, old image/source preservation and review flags demonstrated. All three images decoded, alpha 0–255. Dark ghost style open. Synthetic binding, Windows directory sync unsupported. See [G4D5 runtime](../checkpoints/2026-12-05_G4D5_RUNTIME.md). No linked/cross-version, commercial, installed palette or power-loss qualification. G4D6 native multi-scene/cue qualification open.
