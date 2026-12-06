@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.5 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.6 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -46,3 +46,6 @@ C03 isolated transaction and migration preview implemented; immutable staged ass
 
 ## Gate 4C1 implementation status
 Derived service now uses independent asset revisions for capture, annotations, duplication, deletion and import/removal. G4-R03 positive offline regression passed; previously committed bytes retained. Existing save entry point centralizes durable effects. Canonical schema-12 transaction available through opt-in service mode; default bootstrap remains legacy save mode until migration-copy/recovery UX and host checks qualify. No new route, schema or entitlement change. Prior asset retention is intentionally conservative; no automatic garbage collection. C01/C02 real host and asynchronous integration remain open. See [G4C1](../checkpoints/2026-12-05_G4C1.md).
+
+## Gate 4C2 implementation status
+C01 read-only host observation adapter attached additively to system.ping; API eligibility is not optional Autodesk permission. C02 isolated deferred completion, correlation, cancel signals, bounded results and context-change containment passed offline. No effects routed via new engine; real revision publisher, callback bridge, durable verification and Fusion event qualification remain open. No transfer path migrated. See [G4C2](../checkpoints/2026-12-05_G4C2.md).

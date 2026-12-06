@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.5 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+Revision 0.6 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -31,3 +31,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## Gate 4C1 verification
 114/114 cases passed twice, including clean reconstruction. 66 inherited cases with G4-R03 converted from defect reproduction to regression, 42 service asset cases across two save modes, six opt-in transaction-specific cases. Initial fixture error (required manual title missing) corrected; final run no failures or skips. 15/15 payload hashes, 55 Python sources parsed, 120/123 original entries preserved. Prior frozen 139/139 not rerun. See [G4C1](../checkpoints/2026-12-05_G4C1.md). No real Fusion or Windows testing.
+
+## Gate 4C2 verification
+139/139 current offline cases passed in working copy and clean reconstruction (114 inherited + 25 new). Initial module discovery failure resolved by adding Contents to PYTHONPATH. 17/17 payload hashes; 56 Python sources parsed; 120/123 original entries preserved. The separate frozen 139/139 result is historical and not included or rerun. See [G4C2](../checkpoints/2026-12-05_G4C2.md). No actual Fusion/Windows/hardware qualification.

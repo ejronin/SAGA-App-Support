@@ -10,7 +10,7 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 |---|---|---|
 | G4A | Offline capability and command foundation; 38 cases passed | [G4A](2026-12-05_G4A.md) |
 | G4B | Offline persistence prototype and route classification; 66 cases passed, one case reproduces a known defect | [G4B](2026-12-05_G4B.md) |
-
 | G4C1 | Service asset lifecycle and opt-in transaction integration; 114 cases passed | [G4C1](2026-12-05_G4C1.md) |
+| G4C2 | Deferred command lifecycle and host context adapter; 139 cases passed | [G4C2](2026-12-05_G4C2.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.
