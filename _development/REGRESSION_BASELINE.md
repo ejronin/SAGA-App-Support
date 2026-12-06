@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.9 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
+Revision 0.10 | 2026-12-05 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -43,3 +43,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## Gate 4D2 verification
 219/219 offline cases twice (201 inherited + 18 reconciliation). 30 payload hashes verified, 63 bundle Python files parsed, 120/123 original files unchanged. See [G4D2](../checkpoints/2026-12-05_G4D2.md). Earlier G4D1 runtime evidence is bounded and not a test of G4D2 code.
+
+## Gate 4D3 verification
+250/250 Python and 8/8 Chromium browser cases passed in working copy and clean reconstruction. 38/38 payload hashes, 65 Python sources parsed, 117/123 original entries preserved. Browser fixture uses actual derived palette and service with simulated host/licensing; not Fusion embedded-browser qualification. See [G4D3](../checkpoints/2026-12-05_G4D3.md). Prior frozen 139 tests not rerun.
