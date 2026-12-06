@@ -1,6 +1,6 @@
 # Development status
 
-Revision 0.6 | 2026-12-05
+Revision 0.7 | 2026-12-05
 
 | Gate | Status | Exit criterion |
 |---|---|---|
@@ -8,7 +8,7 @@ Revision 0.6 | 2026-12-05
 | 1 Host feasibility | Passed, bounded | Fixture demonstrations with limitations retained |
 | 2 Competitive engineering | Source assessment and benchmark plan complete; live comparison deferred | Source comparison and objective benchmark plan |
 | 3 Master specification | Owner-approved direction; foundation review complete, dependent designs open | Reviewed requirements, priorities, contracts, UX, risk and test traceability |
-| 4 Core architecture | In progress — G4C1/C2 offline checkpoints passed; live command binding open | Derived working tree, regression/migration coverage, stable command contracts |
+| 4 Core architecture | In progress — G4C1/C2/C3 offline checkpoints passed; host qualification and scene foundations open | Derived working tree, regression/migration coverage, stable command contracts |
 | 5 Feature engineering | Pending | Controlled implementation and qualification |
 | 6 Integration/production | Pending | Cross-license, migration, recovery, complex models, performance, comparison, packaging |
 | 7 Commercial relaunch | Pending | Autodesk review, owner approval, sample manuals, demonstrations, accurate release information |
@@ -19,7 +19,7 @@ BuildBook v1.0.0 (MIT) source demonstrates a geometry-first approach including C
 ## Next engineering actions
 1. Owner approved Gate 3 direction. G4A delivered isolated capability/command infrastructure and expanded shipping regression: 38/38; original 123 bundle entries unchanged. See GATE4A_FOUNDATION.md.
 2. G4B: derived repository fixes G4-R01/R02, opt-in persistence prototype and migration preview, all 45 routes classified. 66 cases passed including one baseline defect reproduction G4-R03 (unsaved recapture affects committed image). G4-R03 was subsequently corrected in derived service; see G4C1. See [G4B checkpoint](../checkpoints/2026-12-05_G4B.md).
-3. G4C1: asset lifecycle integration and opt-in service transaction, 114/114 tests; [checkpoint](../checkpoints/2026-12-05_G4C1.md). Actual bootstrap retains existing save mode by design; migration-copy/recovery UX and Windows qualification needed before switching default. G4C2: read-only Fusion adapter and deferred command lifecycle, 139/139 current tests; [checkpoint](../checkpoints/2026-12-05_G4C2.md). Next: live context publication, legacy bridge and independently verified completion; G4D: reference/scene foundations. Reconcile frozen Stream Deck changes without resuming development.
+3. G4C1: asset lifecycle integration and opt-in service transaction, 114/114 tests; [checkpoint](../checkpoints/2026-12-05_G4C1.md). Actual bootstrap retains existing save mode by design; migration-copy/recovery UX and Windows qualification needed before switching default. G4C2: read-only Fusion adapter and deferred command lifecycle, 139/139 current tests; [checkpoint](../checkpoints/2026-12-05_G4C2.md). G4C3: native Save bridge pilot and migration-copy foundation, 171/171 tests; [checkpoint](../checkpoints/2026-12-05_G4C3.md). Save pilot disabled by default. General live context publication, async effects and migration/recovery UX open. G4D next: reference/scene foundations. Reconcile frozen Stream Deck changes without resuming development.
 4. Consolidate later runtime checks: saved references, external links, joints, projection/occlusion, recovery and representative stress. Commercial environment must be legitimate; no owner upgrade required without approval.
 5. Qualify core contracts before authorizing Stream Deck resumption; recover approved artwork before physical qualification.
 

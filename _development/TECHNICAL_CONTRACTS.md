@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.6 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.7 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -49,3 +49,6 @@ Derived service now uses independent asset revisions for capture, annotations, d
 
 ## Gate 4C2 implementation status
 C01 read-only host observation adapter attached additively to system.ping; API eligibility is not optional Autodesk permission. C02 isolated deferred completion, correlation, cancel signals, bounded results and context-change containment passed offline. No effects routed via new engine; real revision publisher, callback bridge, durable verification and Fusion event qualification remain open. No transfer path migrated. See [G4C2](../checkpoints/2026-12-05_G4C2.md).
+
+## Gate 4C3 implementation status
+C02 native Save pilot (default disabled) retains legacy response and uses small verified manifest receipt; duplicate IDs, pre-effect context recheck, uncertain-result containment. No general legacy bridge or asynchronous effects bound. C03 reviewed migration copy preserves source, hashes referenced assets, blocks stale/incomplete/unsafe copies and writes destination manifest last; not yet a user-facing migration or recovery UI. Both Save and stricter transaction pilots remain disabled by default. See [G4C3](../checkpoints/2026-12-05_G4C3.md).
