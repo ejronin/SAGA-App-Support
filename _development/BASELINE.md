@@ -1,6 +1,6 @@
 # SAGA for Fusion — modernization engineering baseline
 
-Record: SAGA-FUS-MOD-001 | Revision 0.8 | 2026-12-05
+Record: SAGA-FUS-MOD-001 | Revision 0.9 | 2026-12-05
 
 **Engineering working record; not customer documentation.** This directory is excluded from GitHub Pages, but is publicly readable in Git. The owner approved this arrangement. Keep confidential material and source archives in controlled storage outside this repository.
 
@@ -35,4 +35,4 @@ The earlier standalone baseline and Gate 1–2 engineering record remain preserv
 
 9. [Gate 4A foundation](GATE4A_FOUNDATION.md) — owner approval, isolated implementation, verification, defects and reproducible checkpoint provenance.
 
-10. [Checkpoint register](../checkpoints/README.md) — owner-directed milestone provenance and recovery instructions, excluded from GitHub Pages. Latest [G4D1 checkpoint](../checkpoints/2026-12-05_G4D1.md).
+10. [Checkpoint register](../checkpoints/README.md) — owner-directed milestone provenance and recovery instructions, excluded from GitHub Pages. Latest [G4D2 checkpoint](../checkpoints/2026-12-05_G4D2.md).

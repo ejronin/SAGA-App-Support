@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.2 | 2026-12-05
+Revision 0.3 | 2026-12-05
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -38,3 +38,6 @@ Gate 1 passed for bounded architectural feasibility, not production qualificatio
 First three-step sample manual under 5 minutes; 40% less authoring time versus 1.0.x on a fixed benchmark; exact supported BOM counts; no loss of committed work; no unauthorized CAD mutation; reproducible scenes; no missing/clipped publication content; correct external command feedback. Establish baseline, test method and reviewed targets before claiming them.
 
 See ACCEPTANCE_MATRIX.md for T01–T20 and COMPETITIVE_ASSESSMENT.md for B01–B08. Benchmark equal assemblies and outputs across baseline, candidate and BuildBook. Include simple assembly, repeated hardware, nested/mirrored subassemblies, variants, revised design, complex jointed and linked assemblies, performance, novice workflow and failure recovery. Separate unsupported operations from failures. Obtain owner consent before cloud fixture creation.
+
+## Gate 4 derived implementation runtime
+See [G4D1 runtime record](../checkpoints/2026-12-05_G4D1_RUNTIME.md). Six PASS, one visual REVIEW accepted, three DEFERRED, no FAIL, fixture closed. Evidence checksums verified. Actual Personal Use host, disposable local project service, simulated SAGA entitlement. Save/migration and nested single-leaf preview/restoration demonstrated. Not installed palette, saved/linked identity, commercial or power-loss qualification.

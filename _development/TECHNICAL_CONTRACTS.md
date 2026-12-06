@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.8 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.9 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -55,3 +55,6 @@ C02 native Save pilot (default disabled) retains legacy response and uses small 
 
 ## Gate 4D1 implementation status
 C04 read-only local inventory and context-verified session references, no persistent/linked identity guarantee or catalog reconciliation. C05 pure ordered root-space motions, in-process restoration journal and narrow single-leaf Fusion graphics pilot with mocked tests. Actual host adapter behavior unqualified; no global scene lock, persistent recovery, whole assembly scenes or palette activation. Consolidated standalone runtime lab prepared; see [G4D1](../checkpoints/2026-12-05_G4D1.md).
+
+## G4D1 runtime and G4D2 status
+G4D1 bounded Personal Use runtime accepted, with directory-sync, simulated entitlement and palette/persistent identity limitations. C04 reviewed catalog preview/draft API tested offline; no persistent bindings or live commit/undo yet. See [runtime](../checkpoints/2026-12-05_G4D1_RUNTIME.md) and [G4D2](../checkpoints/2026-12-05_G4D2.md).
