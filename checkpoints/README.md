@@ -33,5 +33,7 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 | G4D9R2A | Interim multi-body component preparation; 418 Python + 20 browser cases passed; broader explode workflow open | [G4D9R2A](2026-12-06_G4D9R2A.md) |
 | G4D9R1 subsequent capture | Selection passed intermittently; capture failed; zero saved images | [Runtime](2026-12-06_G4D9R1_CAPTURE_ATTEMPT.md) |
 | G4D9R2B | Hierarchy groups, rendered review and normal capture route; 444 Python + 23 browser cases passed | [G4D9R2B](2026-12-06_G4D9R2B.md) |
+| G4D9R2B runtime | Ordinary capture passed, four hierarchy groups; restoration unresolved, zero saved images | [Runtime](2026-12-06_G4D9R2B_RUNTIME.md) |
+| G4D9R2C | Restoration diagnostics and complete authoring-workflow pilot; 456 Python + 25 browser cases passed | [G4D9R2C](2026-12-06_G4D9R2C.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.
