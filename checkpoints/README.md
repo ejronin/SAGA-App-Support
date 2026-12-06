@@ -18,5 +18,7 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 | G4D2 | CAD-to-catalog review foundation; 219 offline cases passed | [G4D2](2026-12-05_G4D2.md) |
 | G4D3 | Catalog service and native palette pilot; 250 Python + 8 browser cases passed | [G4D3](2026-12-05_G4D3.md) |
 | G4D4 | Saved-version reference foundation; 266 offline cases passed; actual reopen required | [G4D4](2026-12-05_G4D4.md) |
+| G4D4 runtime | Eight automatic passes; four nested saved references recovered; visual review accepted | [Runtime](2026-12-05_G4D4_RUNTIME.md) |
+| G4D5 | Experimental scene copy, capture coordinator and provenance; 305 offline cases passed | [G4D5](2026-12-05_G4D5.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.

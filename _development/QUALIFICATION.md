@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.3 | 2026-12-05
+Revision 0.4 | 2026-12-05
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -41,3 +41,6 @@ See ACCEPTANCE_MATRIX.md for T01–T20 and COMPETITIVE_ASSESSMENT.md for B01–B
 
 ## Gate 4 derived implementation runtime
 See [G4D1 runtime record](../checkpoints/2026-12-05_G4D1_RUNTIME.md). Six PASS, one visual REVIEW accepted, three DEFERRED, no FAIL, fixture closed. Evidence checksums verified. Actual Personal Use host, disposable local project service, simulated SAGA entitlement. Save/migration and nested single-leaf preview/restoration demonstrated. Not installed palette, saved/linked identity, commercial or power-loss qualification.
+
+## G4D4 runtime
+Eight automatic PASS, one visual REVIEW accepted for motion/restoration, three DEFERRED, zero FAIL; fixture closed. Four nested occurrences resolved after actual same-version saved design reopen, distinct contexts preserved, incorrect bindings rejected, clean afterward. Catalog apply/undo/save and asset preservation passed with simulated SAGA entitlement. See [G4D4 runtime](../checkpoints/2026-12-05_G4D4_RUNTIME.md). No linked/cross-version, commercial, installed palette or power-loss qualification. G4D5 native scene pipeline remains open.
