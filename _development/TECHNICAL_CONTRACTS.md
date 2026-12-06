@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.10 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.11 | 2026-12-05 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -61,3 +61,6 @@ G4D1 bounded Personal Use runtime accepted, with directory-sync, simulated entit
 
 ## G4D3 implementation status
 C04 reviewed catalog reconciliation integrated with actual derived project service, single-use trusted read ticket, draft apply and guarded undo. Native Parts pilot uses four new local-only routes behind default-off feature gate and existing entitlement, no durable CAD binding. 250 Python + 8 browser cases passed; actual native event/host qualification remains open. See [G4D3](../checkpoints/2026-12-05_G4D3.md).
+
+## G4D4 implementation status
+C04 version-qualified read-only saved-reference record and adapter added; exact lineage/version, clean fully processed saved design, contextual entity/ancestry resolution, no silent cross-version/path rebind. Offline verified only; actual host close/reopen needed. No persisted scene or schema change. See [G4D4](../checkpoints/2026-12-05_G4D4.md).
