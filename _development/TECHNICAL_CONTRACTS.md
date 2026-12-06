@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.23 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.24 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -85,3 +85,6 @@ C04/C05/C06 session-only hierarchy group and one-shot capture pipeline, whole lo
 
 ## G4D9R2C implementation status
 C05 restoration checks remain fail-closed; native and camera comparisons independent, sanitized failure categories and phase exposed. In-process retry only, no forced overwrite or tolerance relaxation. C04/C06/C07/C09 full test-only original-pane authoring router with real catalog, explicit allocation, saved opening capture, scene review, markup, publication and guide readback. Qualification sequencing not a product constraint; no scene dependency on BOM assignments. Actual native restoration still blocked in prior R2B run. See [R2C](../checkpoints/2026-12-06_G4D9R2C.md).
+
+## G4D9R2D implementation status
+C04 catalog observations independent of scene reference eligibility. Expanded review offers readable linked/uncertain occurrences individually, root/mixed-parent groups, hidden/local definitions, named diagnostics. Explicit partial acknowledgment; no incomplete quantity adoption; manual confirmed new item quantity permitted; stale-ticket and allocation guards retained. No durable binding, general body/subassembly catalog scope or automatic ambiguous merges. See [R2D](../checkpoints/2026-12-06_G4D9R2D.md).

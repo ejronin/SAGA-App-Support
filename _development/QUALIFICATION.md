@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.10 | 2026-12-06
+Revision 0.11 | 2026-12-06
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -68,3 +68,6 @@ Further R1 runtime evidence confirms 50 successful events, three one-occurrence 
 
 ## G4D9R2B runtime and R2C follow-up
 One ordinary native capture, four hierarchy groups, prepared preview failed restoration, three unresolved reviews, no saved images, original guide preserved. [R2B evidence](../checkpoints/2026-12-06_G4D9R2B_RUNTIME.md). Exact cause unknown. R2C full workflow passed offline; adds precise restoration telemetry and visible feedback. Native restoration not yet resolved; one consolidated native run required, stop and export on failure. [R2C](../checkpoints/2026-12-06_G4D9R2C.md).
+
+## G4D9R2C native and R2D follow-up
+Three native catalog previews/cancels, no apply or scene capture; first finalization RuntimeError, other two incomplete and no pending restoration. Screenshot classifications not proof of CAD invalidity. [Evidence](../checkpoints/2026-12-06_G4D9R2C_RUNTIME.md). Expanded partial inventory passed offline 474 Python + 26 Chromium twice. New actual catalog apply and restoration test required. [R2D](../checkpoints/2026-12-06_G4D9R2D.md).
