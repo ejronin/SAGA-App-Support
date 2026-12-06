@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.16 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.18 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -76,3 +76,6 @@ Native multi-target displacement/restoration and alpha capture passed within fix
 
 ## G4D8 implementation status
 Experimental schema-13 scene session supports multiple staged steps, one-operation undo, explicit discard, verified transactional Save and exact-image/scene cue review. Trusted local bridge and clean exact-version native source adapter implemented; 12 pilot-only routes, no shipping bootstrap exposure. No rendered annotation composite or persistent anchor, general command ledger or production integration. Temporary native qualification palette prepared; actual saved-design temporary effects and native events unqualified. See [G4D8](../checkpoints/2026-12-06_G4D8.md).
+
+## G4D9 implementation status
+C04 actionable selection diagnostics; C05/C06 optional one-shot prepared capture in original Steps > Image. Uses existing schema-12 service, ticket/context and restoration verification, ordinary draft image attachment and Save. Four default-off local routes, no automatic geometry markup, persistent scene data or general production dispatcher qualification. Current recapture clears markup only with replacement confirmation. In-process owned recovery; unload/crash recovery remains unqualified. See [G4D9](../checkpoints/2026-12-06_G4D9.md).

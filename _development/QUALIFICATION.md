@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.5 | 2026-12-05
+Revision 0.6 | 2026-12-06
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -53,3 +53,6 @@ Three PASS, one visual REVIEW, three DEFERRED, zero FAIL; fixture closed. Two st
 
 ## G4D8 native attempt (2026-12-06)
 Incomplete / REVIEW_REQUIRED. Twelve successful native events, five scene.targets ValueErrors, zero captures or saves, no image evidence; final native-state comparison false, no owned restoration pending, cleanup REVIEW_REQUIRED. Exact rejection reason not captured. Original disposable project and branch data unchanged. Owner reported unclear test instructions and no visible effect. See [runtime record](../checkpoints/2026-12-06_G4D8_RUNTIME.md). No immediate rerun requested pending investigation; do not qualify native scene authoring from this evidence.
+
+## G4D9 follow-up (2026-12-06)
+G4D8 rejection cause remains unknown. New structured reason/count/index feedback and original-pane prepared capture integration passed 410 Python and 18 browser cases offline. Exact embedded working-pane test prepared; user will select after opening pane, observe readiness, image and restore, then save disposable guide and export evidence. No actual native pass yet. See [G4D9](../checkpoints/2026-12-06_G4D9.md).

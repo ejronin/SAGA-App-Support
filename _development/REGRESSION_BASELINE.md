@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.16 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
+Revision 0.18 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -61,3 +61,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## G4D8 verification
 384/384 Python and 13/13 Chromium cases in working copy and clean reconstruction. 82/82 payload hashes, 77 bundle Python sources parsed, original palette JS syntax checked, 112/123 original entries preserved. Exact embedded source/fixture smoke passed. Earlier test-fixture naming collision corrected. Browser scene pilot uses real derived bridge/session with simulated host ports, not actual native palette events. See [G4D8](../checkpoints/2026-12-06_G4D8.md). Native evidence required.
+
+## G4D9 verification
+410/410 Python and 18/18 Chromium cases passed in working copy and clean reconstruction. 91/91 payload checksums, 78 Python sources parsed, palette JS syntax passed, 112/123 original files preserved. Actual original pane, project service and prepared capture bridge tested with simulated CAD ports. No-op step dirty defect and malformed-step partial edit corrected. Exact embedded diagnostic smoke passed. See [G4D9](../checkpoints/2026-12-06_G4D9.md). Actual Fusion runtime remains open.
