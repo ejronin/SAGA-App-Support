@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.19 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
+Revision 0.21 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -67,3 +67,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## G4D9R1 verification
 414/414 Python and 20/20 Chromium cases twice (410+4 and 18+2), 96 payload hashes and archive CRC verified; no application bundle changes from G4D9. Native event mocks and inline resource fixture only; local file navigation blocked by policy, embedded Fusion paint not qualified. See [G4D9R1](../checkpoints/2026-12-06_G4D9R1.md).
+
+## G4D9R2A verification
+418/418 Python cases in working copy and clean reconstruction; 20/20 browser cases in working copy; 98 payload hashes verified. Interim multi-body local leaf preview and tight-bound comparison, four new mocked regressions. Native failure cause unconfirmed; individual body, subassembly, automatic explosion and visual feedback remain open. No refreshed runtime script. See [G4D9R2A](../checkpoints/2026-12-06_G4D9R2A.md).
