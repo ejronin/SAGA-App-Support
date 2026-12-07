@@ -132,3 +132,6 @@ The support repository contains public brand and documentation assets only. Appl
 **Revision record:** 1.0 — approved Werkform R2 identity, custom vector lettering, dark/light variants, semantic palette and initial digital/control standards. Hardware and physical print qualification remain open.
 
 **Interaction supplement 1.1** — Workspace and Connection finalized artwork, state mapping, 200 ms connection pulse, native-size proofs and raster exports. No new registered actions or device compatibility claims.
+
+
+**Interaction supplement 1.2 (review):** additive static CHECK CONNECTION Attention faces for generic discovery ambiguity. Accepted registered baseline remains 8d1b84d until the owner approves the supplemental artwork. See [registered action specification](streamdeck-registered.md).

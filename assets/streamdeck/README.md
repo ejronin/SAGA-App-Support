@@ -15,3 +15,7 @@ Read the [governing visual standards](../../brand/streamdeck.md) and [registered
 - [inventory.json](inventory.json): mixed inventory; only the two UUID-bearing registered families have finalized artwork.
 
 Never use unregistered candidate art as a feature claim. Do not assign new UUIDs, fabricate state, apply command feedback to a read-only indicator, or invent dial values/capabilities. Preserve existing assignments and user overrides. Qualify conditional states against typed authoritative outcomes, test hardware and customization before release. No plugin source is maintained here.
+
+## Discovery ambiguity supplement (review)
+
+The accepted baseline remains `8d1b84d44eab77ce0e0489421644a92aa0210cd0`. [CHECK CONNECTION raster delta](registered-check-connection-raster-delta.zip) contains ten additional PNGs only; retain the original raster archive. The two additional SVG masters and Workspace micro variant use the existing amber Attention grammar. See [registered-action supplement](../../brand/streamdeck-registered.md). Owner visual approval and SDK qualification remain pending.
