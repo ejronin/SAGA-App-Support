@@ -57,3 +57,6 @@ Separate BOM observation/review from eligibility for nonmutating scene operation
 
 ## Part numbering and assembly location (2026-12-07)
 Owner feedback calls for readable editable generated model/hardware identifiers, sequence width based on inventory, and subassembly-aware part use labels. Unresolved CAD candidates must be actionable in review. See [part identification design](PART_IDENTIFICATION_DESIGN.md) for proposed detailed semantics, distinction between catalog identity and placement, and outstanding decisions. No implementation or native qualification claimed.
+
+## Part numbering refinement (2026-12-08)
+Owner clarified that sequential generated part numbers are primarily for custom printed/manufactured/modeled designs, not individual copies, standard fasteners or purchased commercial items. Preserve genuine manufacturer and distributor identifiers from BOM imports, aggregate confirmed identical parts by quantity per applicable path, and distinguish hardware by type and complete relevant specification rather than forced sequence. Internal accounting IDs remain stable for all rows. This supersedes the proposed hardware-family sequential default; see PART_IDENTIFICATION_DESIGN.md. No source implementation claimed.
