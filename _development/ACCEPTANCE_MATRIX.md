@@ -44,3 +44,6 @@ Include local repeated/multi-body components, parent own geometry, root bodies, 
 
 ## Identification regression extension (2026-12-08)
 Test custom part sequence with reserved unresolved candidates and stable existing identifiers; imported purchased component with exact supplier number and two confirmed interchangeable copies (one row, qty 2 on a single path); standard hardware with multiple identical copies (one row, no generated serials), different lengths/pitches/grades (distinct rows), missing/ambiguous specifications (review, no silent merge), and preserved existing author numbers. Verify manufacturer and distributor identifiers are not conflated, ordinary BOM import and per-path consumption retained, shared subassembly usage and handed custom parts distinguished. Proposed tests, not executed qualification.
+
+## R2E verification (2026-12-09)
+Offline tests passed for sequence width, generated defaults and meaningful numbers, unknown quantity review, unnumbered hardware, supplier P/N duplicate source rows, distinct screw sizes, ambiguous import rejection, allocation protection and saved branch guide. Alternate identifiers preserved in notes, not structured dual fields. Shared subassembly location aliases, persistent identity ledger and complete actual native workflow remain open. [R2E](../checkpoints/2026-12-09_G4D9R2E.md).

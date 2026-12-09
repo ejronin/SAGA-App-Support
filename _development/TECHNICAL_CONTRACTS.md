@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.24 | 2026-12-06 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.25 | 2026-12-09 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -88,3 +88,6 @@ C05 restoration checks remain fail-closed; native and camera comparisons indepen
 
 ## G4D9R2D implementation status
 C04 catalog observations independent of scene reference eligibility. Expanded review offers readable linked/uncertain occurrences individually, root/mixed-parent groups, hidden/local definitions, named diagnostics. Explicit partial acknowledgment; no incomplete quantity adoption; manual confirmed new item quantity permitted; stale-ticket and allocation guards retained. No durable binding, general body/subassembly catalog scope or automatic ambiguous merges. See [R2D](../checkpoints/2026-12-06_G4D9R2D.md).
+
+## G4D9R2E implementation status
+C04 review candidates with unknown CAD quantity actionable; draft-only generated custom numbering, hardware no mandatory sequence, exact meaningful numbers preserved; no durable numbering ledger or location aliases. C07/C09 BOM import exact metadata consolidation and conflict/quantity protection, recognized supplier/manufacturer headers; alternate identifiers retained in notes within existing schema. No automatic ambiguous merge, no general import review UI or scene safety change. See [R2E](../checkpoints/2026-12-09_G4D9R2E.md).

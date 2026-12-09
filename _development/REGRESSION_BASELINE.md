@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.24 | 2026-12-06 | DEMONSTRATED in isolated engineering environment
+Revision 0.25 | 2026-12-09 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -79,3 +79,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## G4D9R2D verification
 474/474 Python and 26/26 Chromium in working copy and clean reconstruction. 120 payload checksums, CRC, 81 Python sources parsed, palette JS syntax, 112/123 original entries preserved. Expanded partial inventory, explicit quantity/manual acknowledgment, actual service/bridge and browser regression, exact packaged partial workflow with simulated CAD. Native read-only catalog and scene restoration not qualified. See [R2D](../checkpoints/2026-12-06_G4D9R2D.md).
+
+## G4D9R2E verification
+494/494 Python and 28/28 Chromium twice, 126/126 payload hashes, CRC, 82 bundle Python files parsed, 111/123 original entries preserved. Number suggestions, unresolved review, BOM reconciliation, actual palette and packaged branch workflow passed with simulated CAD. Historical embedded candidate rebuilt, inherited archive prefix fixed, disabled-option DOM test corrected; timed-out browser run excluded, full retry and reconstruction passed. No new native run. See [R2E](../checkpoints/2026-12-09_G4D9R2E.md).
