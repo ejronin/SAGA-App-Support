@@ -39,5 +39,6 @@ Under D13, do not commit proprietary source, binary checkpoint packages containi
 | G4D9R2D | Expanded reviewed partial inventory; 474 Python + 26 browser cases passed twice | [G4D9R2D](2026-12-06_G4D9R2D.md) |
 | G4D9R2D runtime | Native partial catalog apply passed; no Save or scene operation | [Runtime](2026-12-09_G4D9R2D_RUNTIME.md) |
 | G4D9R2E | Actionable unresolved review, numbering and BOM reconciliation; 494 Python + 28 browser cases passed twice | [G4D9R2E](2026-12-09_G4D9R2E.md) |
+| G4D9R2E runtime | 250-row cap blocked large review; 62 candidates read on second model, one draft item added; scale/UX review open | [Runtime](2026-12-09_G4D9R2E_RUNTIME.md) |
 
 Current status and engineering direction: [baseline](../_development/BASELINE.md), [development status](../_development/DEVELOPMENT_STATUS.md). No new public release or workstation intervention is authorized by a checkpoint record.

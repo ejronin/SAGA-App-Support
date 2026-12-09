@@ -47,3 +47,6 @@ Test custom part sequence with reserved unresolved candidates and stable existin
 
 ## R2E verification (2026-12-09)
 Offline tests passed for sequence width, generated defaults and meaningful numbers, unknown quantity review, unnumbered hardware, supplier P/N duplicate source rows, distinct screw sizes, ambiguous import rejection, allocation protection and saved branch guide. Alternate identifiers preserved in notes, not structured dual fields. Shared subassembly location aliases, persistent identity ledger and complete actual native workflow remain open. [R2E](../checkpoints/2026-12-09_G4D9R2E.md).
+
+## Large-catalog scale and workspace extension (2026-12-09)
+Proposed tests: 1,250 and 2,500 distinct candidates, repeated occurrences, long identifiers, chunked transfer, search/filter/group/bulk review, explicit exception handling, stale tickets, cancellation, exact commit/readback and responsive compact/expanded layout; no silent truncation or lost edits. Actual installed palette resizing, edge docking availability and state continuity require native test. Targets not measured capacity claims. Preserve one-step normal capture and complete authoring sequence; previous restoration remains unqualified.

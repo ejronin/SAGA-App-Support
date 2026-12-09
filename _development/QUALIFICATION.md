@@ -74,3 +74,6 @@ Three native catalog previews/cancels, no apply or scene capture; first finaliza
 
 ## G4D9R2D native and R2E follow-up
 Native partial catalog draft applied, five successful calls, four draft rows per owner screenshot, saved catalog count zero, no Save or captures. No pending owned restoration. [Runtime](../checkpoints/2026-12-09_G4D9R2D_RUNTIME.md). R2E 494 Python + 28 Chromium cases passed twice; native expanded review and scene restoration remain unqualified. [Checkpoint](../checkpoints/2026-12-09_G4D9R2E.md).
+
+## R2E native scale and usability (2026-12-09)
+Large-model review rejected by pilot cap, finalization RuntimeError unknown; second model 62 rows, one draft addition, no saved items, no capture. Exact source and evidence verified. No new restoration qualification. [Runtime](../checkpoints/2026-12-09_G4D9R2E_RUNTIME.md) records proposed corrective direction.
