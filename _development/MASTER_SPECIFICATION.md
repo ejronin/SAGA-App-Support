@@ -63,3 +63,6 @@ Owner clarified that sequential generated part numbers are primarily for custom 
 
 ## Large-assembly review and workspace (2026-12-09)
 Owner reports models exceeding 1,250 parts and confusing narrow row-by-row inventory review. Proposed: hierarchy-aware compact table, reviewed bulk inclusion of eligible rows, clear exception counts, explicit unresolved/excluded decisions, paging/chunked transfer and stable review state; preserve original pane and offer optional widened or floating workspace sharing the same project session. No automatic quantity adoption from incomplete inventory, no arbitrary native document tab or independent renderer assumed. Final UX and capacity subject to qualification. [Runtime record](../checkpoints/2026-12-09_G4D9R2E_RUNTIME.md).
+
+## Large-review implementation boundary (2026-12-10)
+R2F implements compact paginated review, filtered bulk, exceptions and same-session optional layout modes. Path search but no collapsible hierarchy or persistent locations yet. Full snapshot transport still outstanding. Pilot ceiling 10000, tested 2500 synthetic; not shipping maximum. Real host and competitive benchmark still open. See [R2F](../checkpoints/2026-12-10_G4D9R2F.md).

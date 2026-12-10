@@ -1,6 +1,6 @@
 # Gate 3 — Technical contracts and invariants
 
-Revision 0.25 | 2026-12-09 | Development direction approved; concrete interfaces subject to design and qualification
+Revision 0.27 | 2026-12-10 | Development direction approved; concrete interfaces subject to design and qualification
 
 ## C01 — Capability registry (A01)
 Separate SAGA entitlement from host context. Personal Use detection is a hint, not a complete capability inventory. Availability states: available, unavailable_host, unavailable_context, unsupported_version, unknown, busy, unavailable_saga_entitlement. Each optional operation has a stable capability ID, reason, evidence source and refresh trigger. Availability is evaluated at startup and context changes and rechecked before effects. Do not run destructive feature probes to discover entitlements. Unknown optional integrations remain guarded; unknown host-license detection does not disable independently supported core operations. Keep API failure distinct from confirmed Autodesk restriction. Publish identical state to all adapters.
@@ -91,3 +91,6 @@ C04 catalog observations independent of scene reference eligibility. Expanded re
 
 ## G4D9R2E implementation status
 C04 review candidates with unknown CAD quantity actionable; draft-only generated custom numbering, hardware no mandatory sequence, exact meaningful numbers preserved; no durable numbering ledger or location aliases. C07/C09 BOM import exact metadata consolidation and conflict/quantity protection, recognized supplier/manufacturer headers; alternate identifiers retained in notes within existing schema. No automatic ambiguous merge, no general import review UI or scene safety change. See [R2E](../checkpoints/2026-12-09_G4D9R2E.md).
+
+## G4D9R2F implementation status
+C04/C07 paged trusted review, server-side choices, filtered bulk eligible additions without planned count adoption, explicit skip, clear and final fresh reread. C02 local-only workspace layout with pending-scene protection and observed host size. New pilot cap 10000, tested 2500 synthetic; 50-row transfer, no full snapshot chunking yet. Path search not a full hierarchy tree. No production activation or restoration relaxation. [R2F](../checkpoints/2026-12-10_G4D9R2F.md).

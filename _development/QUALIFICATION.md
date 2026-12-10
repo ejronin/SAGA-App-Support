@@ -1,6 +1,6 @@
 # Qualification and engineering evidence
 
-Revision 0.12 | 2026-12-09
+Revision 0.13 | 2026-12-10
 
 ## Gate 0 — intake
 Fusion 1.0.1 installed archive accepted. Frozen Stream Deck source preserved and original Fusion baseline matched. Installed source syntax checks passed. Handoff reports 139 automated passes (60/18 Python, 29/32 JavaScript); independently reproduced all 139 on 2026-12-05 in an isolated extraction. See REGRESSION_BASELINE.md for commands and limitations.
@@ -77,3 +77,6 @@ Native partial catalog draft applied, five successful calls, four draft rows per
 
 ## R2E native scale and usability (2026-12-09)
 Large-model review rejected by pilot cap, finalization RuntimeError unknown; second model 62 rows, one draft addition, no saved items, no capture. Exact source and evidence verified. No new restoration qualification. [Runtime](../checkpoints/2026-12-09_G4D9R2E_RUNTIME.md) records proposed corrective direction.
+
+## G4D9R2F large inventory qualification
+Offline pass 513 Python and 33 browser twice. Synthetic 1250/2500 candidate inventories, repeated occurrences, verified saved draft, page/filtered bulk/exception handling and responsive same-pane mock layout. Native scale and actual sizing still require evidence, final full project response risk. Prior restore and finalization errors unresolved. [R2F](../checkpoints/2026-12-10_G4D9R2F.md).

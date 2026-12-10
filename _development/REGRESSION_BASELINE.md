@@ -1,6 +1,6 @@
 # Independent regression baseline
 
-Revision 0.25 | 2026-12-09 | DEMONSTRATED in isolated engineering environment
+Revision 0.27 | 2026-12-10 | DEMONSTRATED in isolated engineering environment
 
 Re-extracted installed Fusion and frozen Stream Deck archives into separate working directories. Original SHA-256 values match BASELINE. Reproduced frozen Test C tests using the documented commands in its handoff, without installing or resuming feature development. Python 3.13.5; Node v22.16.0; Linux engineering environment, simulated hosts and local tests. Actual Fusion runtime is Python 3.14.7 from Gate 1; production Stream Deck manifest requires Node 24.
 
@@ -82,3 +82,6 @@ Frozen suite re-run: 139/139, 195/195 checksums. Added 38 cases against isolated
 
 ## G4D9R2E verification
 494/494 Python and 28/28 Chromium twice, 126/126 payload hashes, CRC, 82 bundle Python files parsed, 111/123 original entries preserved. Number suggestions, unresolved review, BOM reconciliation, actual palette and packaged branch workflow passed with simulated CAD. Historical embedded candidate rebuilt, inherited archive prefix fixed, disabled-option DOM test corrected; timed-out browser run excluded, full retry and reconstruction passed. No new native run. See [R2E](../checkpoints/2026-12-09_G4D9R2E.md).
+
+## G4D9R2F verification
+513/513 Python + 33/33 Chromium twice, 135 payload checksums, CRC, 84 Python source files parsed, 111/123 original bundle files preserved. 1250/2500 synthetic candidates and up to 5000 occurrences, paged review and post-apply list, bulk scope/undo/stale checks, local layout guards and complete simulated authoring workflow. Native scale/layout/restore still unqualified. Three-trial synthetic timings and response sizes in [checkpoint](../checkpoints/2026-12-10_G4D9R2F.md); no human or competitor timings.

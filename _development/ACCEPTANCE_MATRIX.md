@@ -50,3 +50,6 @@ Offline tests passed for sequence width, generated defaults and meaningful numbe
 
 ## Large-catalog scale and workspace extension (2026-12-09)
 Proposed tests: 1,250 and 2,500 distinct candidates, repeated occurrences, long identifiers, chunked transfer, search/filter/group/bulk review, explicit exception handling, stale tickets, cancellation, exact commit/readback and responsive compact/expanded layout; no silent truncation or lost edits. Actual installed palette resizing, edge docking availability and state continuity require native test. Targets not measured capacity claims. Preserve one-step normal capture and complete authoring sequence; previous restoration remains unqualified.
+
+## R2F verification (2026-12-10)
+1250 and 2500 synthetic distinct candidates, up to 5000 occurrences, bounded 50-row review, path search, filters, bulk and per-row corrections, cancel, stale checks, exact save/readback, compact/expanded mock state continuity and pending-scene layout protection passed offline. Actual native layout, response transport, larger representative assemblies, full hierarchy controls and comparative author effort remain open. Prior restoration unresolved. [R2F](../checkpoints/2026-12-10_G4D9R2F.md).
