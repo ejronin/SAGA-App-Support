@@ -1,5 +1,5 @@
 {
-  "revision": "Werkform R2 / registered artwork 1.0 + provisional library",
+  "revision": "Werkform R2 / registered artwork 1.1 review + provisional library",
   "status": "Only SAGA Workspace and SAGA Connection have reconciled finalized design masters; 28 other candidates remain reference only. Physical/runtime qualification pending.",
   "actions": [
     {
@@ -1130,6 +1130,14 @@
             "asset": "keys/toggle-saga-check-fusion.svg",
             "label": "CHECK FUSION",
             "when": "single authenticated host; actionable guard refusal or unreconciled unknown; no dirty/entitlement-specific assertion"
+          },
+          {
+            "asset": "keys/toggle-saga-check-connection.svg",
+            "label": "CHECK CONNECTION",
+            "when": "SDK classifies generic ambiguity (excessive pairing files or duplicate process identifiers); no verified distinct-session multiplicity",
+            "animation": "none",
+            "border": "#E6B45C",
+            "rasterArchive": "registered-check-connection-raster-delta.zip"
           }
         ],
         "Disabled": [
@@ -1207,6 +1215,14 @@
             "asset": "keys/connection-attention.svg",
             "label": "MULTIPLE FUSION",
             "when": "multiple authenticated Fusion sessions; no session silently chosen"
+          },
+          {
+            "asset": "keys/connection-check-connection.svg",
+            "label": "CHECK CONNECTION",
+            "when": "SDK classifies generic ambiguity (excessive pairing files or duplicate process identifiers); no verified distinct-session multiplicity",
+            "animation": "none",
+            "border": "#E6B45C",
+            "rasterArchive": "registered-check-connection-raster-delta.zip"
           }
         ]
       },

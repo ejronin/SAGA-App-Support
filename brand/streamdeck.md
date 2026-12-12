@@ -200,3 +200,7 @@ Use dynamic text and bar items over the background; proof values and press hints
 Return a UUID-keyed matrix with each actual action, exact behavior, state applicability, host event or predicate, timeout/recovery policy, supported controllers, device-specific capability, artwork path and qualification result. Explicitly justify any deviation from the eight categories. Confirm native binary state versus runtime image/title feedback, and respect user overrides. Test external host changes, repeated input, cancellation, stale responses, host/device disconnect, reconnect, visibility changes, dial layers and physical readability. Do not ship unsupported candidate actions or unapproved artwork.
 
 Official technical references: [Devices](https://docs.elgato.com/streamdeck/sdk/guides/devices/), [Manifest](https://docs.elgato.com/streamdeck/sdk/references/manifest/), [Keys](https://docs.elgato.com/streamdeck/sdk/guides/keys/), [Layouts](https://docs.elgato.com/streamdeck/sdk/references/layouts/), [Plugin guidelines](https://docs.elgato.com/streamdeck/sdk/style-guide/plugin-guidelines/). Device-specific resolution and firmware behavior must be checked on actual hardware.
+
+## Registered discovery ambiguity — review supplement
+
+The proposed static amber CHECK CONNECTION Attention variant distinguishes generic ambiguity from verified distinct-process multiple Fusion sessions. See [registered artwork supplement](streamdeck-registered.md). No new category, action, animation or dial capability is introduced.
