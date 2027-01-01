@@ -1,15 +1,15 @@
 ---
 layout: default
 title: SAGA for Blender
-description: SAGA for Blender is in development. It is planned for creating step-by-step assembly guides from Blender scenes.
+description: SAGA for Blender is a planned add-on for creating step-by-step assembly guides from Blender scenes.
 permalink: /blender/
 ---
 {% assign commerce = site.data.platforms.blender %}
 <section class="prod">
   <div>
-    <p class="status"><span class="badge">Coming soon</span> In development</p>
+    <p class="status"><span class="badge">Planned</span></p>
     <h1>SAGA for Blender</h1>
-    <p class="lead">Give the builder a step-by-step guide made from your Blender scene. SAGA for Blender is in development for model kits, props, figures, mechanisms and other 3D projects.</p>
+    <p class="lead">Give the builder a step-by-step guide made from your Blender scene. SAGA for Blender is planned for model kits, props, figures, mechanisms and other 3D projects.</p>
     {%- if commerce.show_purchase and commerce.purchase_url != '' %}
     <div class="acts"><a class="btn" href="{{ commerce.purchase_url | escape }}">{{ commerce.purchase_label | escape }}</a><span>{{ commerce.price | escape }} from {{ commerce.store_name | escape }}</span></div>
     {%- endif %}
@@ -49,7 +49,7 @@ permalink: /blender/
   <div class="split">
     <h2>Availability</h2>
     <dl class="facts">
-      <div><dt>Release</dt><dd>Coming soon. SAGA for Blender is not available to download yet.</dd></div>
+      <div><dt>Release</dt><dd>Planned. SAGA for Blender is not available to download yet.</dd></div>
       <div><dt>Documentation</dt><dd>A Quick Start, User Guide, Troubleshooting and FAQ are planned for the release.</dd></div>
       <div><dt>Questions</dt><dd>Email <a href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a>.</dd></div>
     </dl>

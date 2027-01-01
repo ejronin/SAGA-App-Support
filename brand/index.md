@@ -164,12 +164,13 @@ permalink: /brand/
     <div><h3>Status words</h3>
       <dl class="facts">
         <div><dt>Available</dt><dd>Released. People can get it today.</dd></div>
+        <div><dt>Planned</dt><dd>Intended, but not being built now. Use this for Blender and Stream Deck.</dd></div>
         <div><dt>In development</dt><dd>Being built now. Not released.</dd></div>
         <div><dt>Coming soon</dt><dd>Announced, not released, with no date given.</dd></div>
         <div><dt>Illustration</dt><dd>Drawn to explain. Not a picture of the product.</dd></div>
         <div><dt>Concept</dt><dd>A proposed design that may change.</dd></div>
       </dl>
-      <p>Label real screenshots “Actual product capture”. Status badges are ink or outlined, never magenta.</p></div>
+      <p>On marketing pages, label real screenshots “Actual product capture”. Status badges are ink or outlined, never magenta.</p></div>
   </div>
 </section>
 

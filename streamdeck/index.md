@@ -6,7 +6,7 @@ permalink: /streamdeck/
 ---
 <section class="prod">
   <div>
-    <p class="status"><span class="badge">Coming soon</span> Planned free companion</p>
+    <p class="status"><span class="badge">Planned</span> Free companion</p>
     <h1>SAGA for Stream Deck</h1>
     <p class="lead">The builder gets the same guide. You get common SAGA actions and status on your keys and dials while you make it. The plugin is planned as a free companion to SAGA.</p>
     <p class="note soon"><strong>Available today:</strong> <a href="{{ '/fusion/' | relative_url }}">SAGA for Fusion</a>, with a free 30-day trial.</p>
@@ -35,7 +35,7 @@ permalink: /streamdeck/
     <h2>Availability</h2>
     <div>
       <dl class="facts">
-        <div><dt>Release</dt><dd>Coming soon. The plugin is not available to download yet.</dd></div>
+        <div><dt>Release</dt><dd>Planned. The plugin is not available to download yet.</dd></div>
         <div><dt>Price</dt><dd>Free.</dd></div>
         <div><dt>Requirements</dt><dd>The matching SAGA add-on must be installed. The list of supported devices and application versions is planned for the release.</dd></div>
         <div><dt>Documentation</dt><dd>Setup, key, dial and troubleshooting guides are planned for the release.</dd></div>
