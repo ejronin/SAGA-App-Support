@@ -12,3 +12,6 @@ relative_links:
 exclude:
   - _development/
   - checkpoints/
+  - brand/
+  - assets/README_GITHUB_ENGINEER.md
+  - assets/streamdeck/README.md

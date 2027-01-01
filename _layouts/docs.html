@@ -9,13 +9,6 @@ layout: default
 {%- endunless -%}
 <div class="docs">
   <nav class="rail" aria-label="Guide and help">
-    {%- if page.url contains '/brand/' %}
-    <ol>
-      <li><a href="{{ '/brand/' | relative_url }}">Brand guidelines</a></li>
-      <li><a href="{{ '/brand/streamdeck.html' | relative_url }}"{% if page.url == '/brand/streamdeck.html' %} aria-current="page"{% endif %}>Stream Deck standards</a></li>
-      <li><a href="{{ '/brand/streamdeck-registered.html' | relative_url }}"{% if page.url == '/brand/streamdeck-registered.html' %} aria-current="page"{% endif %}>Registered artwork</a></li>
-    </ol>
-    {%- else %}
     <ol>
       {%- for p in site.data.docs.guides %}
       <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a>
@@ -34,7 +27,6 @@ layout: default
       <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
       {%- endfor %}
     </ol>
-    {%- endif %}
   </nav>
   <article class="paper">
     <header>
@@ -46,9 +38,6 @@ layout: default
     </header>
     {%- if page.url == '/troubleshooting.html' -%}{%- include help-list.html -%}{%- endif -%}
     <div class="prose">
-      {%- if page.url contains '/brand/' %}
-      <div class="notice-box"><strong>Technical reference.</strong> This page is for developing the SAGA for Stream Deck plugin and describes an earlier artwork set. For product information, see <a href="{{ '/streamdeck/' | relative_url }}">SAGA for Stream Deck</a>.</div>
-      {%- endif %}
 {{ content }}
     </div>
     {%- if doc.next %}

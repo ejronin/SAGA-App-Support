@@ -23,10 +23,6 @@ SAGA helps makers, independent product designers, and small hardware developers 
 - [Blender](https://ejronin.github.io/SAGA-App-Support/blender/) — planned
 - [Stream Deck](https://ejronin.github.io/SAGA-App-Support/streamdeck/) — planned; free companion, requires the corresponding SAGA add-on
 
-## Brand identity
-
-[**SAGA brand guidelines, edition 2.0**](brand/index.md) · [Vector assets and usage](assets/README_GITHUB_ENGINEER.md)
-
 ## Documentation
 
 - [Quick Start](quick-start.md)
