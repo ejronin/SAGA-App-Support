@@ -15,6 +15,9 @@ guides:
       - { id: 6-add-the-instruction-and-markup, title: Add instruction }
       - { id: 7-check-the-project, title: Check project }
       - { id: 8-generate-the-pdf, title: Generate PDF }
+  - url: /fusion/assembly-instructions/
+    title: Assembly Guide Tutorial
+    description: Learn how to turn a Fusion model into a step-by-step PDF assembly guide, with a parts list, annotations and a downloadable example.
   - url: /user-guide.html
     title: User Guide
     description: How to use SAGA for Fusion, from installation and project setup to markup, configuration paths and PDF publication.

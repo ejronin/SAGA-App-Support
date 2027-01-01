@@ -2,6 +2,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- seo -%}
+  {% if page.url == "/" %}
+  <meta name="google-site-verification" content="XuPg-RYzJRYA7Dg5CONhP4E-pWmax5pyw1ait86Z4nE">
+  {% endif %}
+  <link rel="sitemap" type="application/xml" title="SAGA sitemap" href="{{ '/sitemap.xml' | absolute_url }}">
+
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
   <meta name="theme-color" content="#D9DCD8">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ '/assets/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2' | relative_url }}">

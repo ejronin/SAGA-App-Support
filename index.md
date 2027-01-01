@@ -1,7 +1,8 @@
 ---
 layout: default
-title: Create assembly guides from your 3D models
-description: Create assembly guides from your 3D models. SAGA is an add-in for Autodesk Fusion. Capture each step, add instructions and markup, and publish a PDF with a parts list.
+title: Create assembly guides in Autodesk Fusion (Fusion 360)
+description: Create PDF assembly instructions directly from your Autodesk Fusion model. Capture each step, add markup and a parts list, and publish a guide your builder can follow.
+image: /assets/seo/saga-social-preview.png
 ---
 {% assign fusion = site.data.platforms.fusion %}
 <section class="stage" data-stage>
@@ -79,6 +80,7 @@ description: Create assembly guides from your 3D models. SAGA is an add-in for A
   <div class="split">
     <div>
       <h2>Help and support</h2>
+  <p>New to assembly documentation? <a href="{{ '/fusion/assembly-instructions/' | relative_url }}">Learn how to create assembly instructions in Fusion</a> and download a sample PDF to see how the finished guide is organized.</p>
       <p style="margin-top:18px">Find a fix in Troubleshooting, or email <a href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a>. Support hours are Monday to Friday, 10 a.m. to 5 p.m. Eastern, except holidays.</p>
       <div class="acts"><a class="btn plain" href="{{ '/troubleshooting.html' | relative_url }}">Open Troubleshooting</a></div>
     </div>

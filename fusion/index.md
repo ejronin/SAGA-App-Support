@@ -1,7 +1,8 @@
 ---
 layout: default
 title: SAGA for Fusion
-description: Create assembly guides in Autodesk Fusion. List your parts, capture each step, add markup and publish a PDF. Windows, 30-day free trial.
+description: SAGA is a Windows add-in for Autodesk Fusion that creates illustrated PDF assembly instructions and bills of materials from your 3D model. Includes a 30-day trial.
+image: /assets/seo/saga-social-preview.png
 permalink: /fusion/
 ---
 {% assign commerce = site.data.platforms.fusion %}
@@ -10,6 +11,7 @@ permalink: /fusion/
     <p class="status"><span class="badge on">Available</span> Version 1.0.2, on the Autodesk Design and Make Marketplace</p>
     <h1>SAGA for Fusion</h1>
     <p class="lead">Give the builder a guide that runs from first part to finished build. List your parts, capture each step, add markup and publish a PDF without leaving Autodesk Fusion.</p>
+    <p><a href="{{ '/fusion/assembly-instructions/' | relative_url }}">Follow an assembly guide tutorial and see a sample PDF.</a></p>
     <div class="acts">
       {%- if commerce.show_purchase and commerce.purchase_url != '' %}
       <a class="btn" href="{{ commerce.purchase_url | escape }}">Start free trial</a>
