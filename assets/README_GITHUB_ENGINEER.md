@@ -13,7 +13,8 @@ The [SAGA brand book](../brand/index.md), edition 2.0, governs these files. The 
 | `app-icon/` | Assembly symbol for app listings and the Fusion toolbar |
 | `icons/` | The 25 two-part icons |
 | `fonts/` | Atkinson Hyperlegible Next and Mono, SIL Open Font License |
-| `brand-palette.json` | Color values |
+| `brand-palette-2.json` | Color values, edition 2.0 |
+| `brand-palette.json` | Edition 1 values. Keep unchanged: the registered Stream Deck artwork record lists this file's digest |
 | `site.css`, `saga.js` | Website styles and script |
 
 ## App icon

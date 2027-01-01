@@ -51,12 +51,12 @@ const LET={a:'M0 100V0H64V100H44V74H20V100ZM20 20V54H44V20Z',g:'M64 0V20H20V80H4
 const mark=(i,k,{small,title='SAGA mark',h}={})=>`<svg viewBox="0 0 64 100" ${h?`height="${h}"`:''} role="img" aria-label="${title}"><path fill="${i}" d="${small?M.baseS:M.base}"/><path fill="${i}" d="${small?M.capS:M.cap}"/><path data-p="key" fill="${k}" d="${small?M.keyS:M.key}"/></svg>`;
 const word=(i,k,{h}={})=>`<svg viewBox="0 0 304 100" ${h?`height="${h}"`:''} role="img" aria-label="SAGA"><path fill="${i}" d="${M.base}"/><path fill="${i}" d="${M.cap}"/><path data-p="key" fill="${k}" d="${M.key}"/><g fill="${i}" fill-rule="evenodd"><path transform="translate(80)" d="${LET.a}"/><path transform="translate(160)" d="${LET.g}"/><path transform="translate(240)" d="${LET.a}"/></g></svg>`;
 // Build sequence: everything starts as a ghost; each part arrives magenta and turns to ink when the next one lands.
-function build(el,{full=true,ink=INK,key=MAG,ghost='#9BA19D',pad=40}={}){
+function build(el,{full=true,ink=INK,key=MAG,ghost='#9BA19D',pad=40,onstep=()=>{}}={}){
  const P=[{d:M.base,x:0,f:[0,26]},{d:M.cap,x:0,f:[0,-26]},...(full?[{d:LET.a,x:80,f:[0,26]},{d:LET.g,x:160,f:[0,-26]},{d:LET.a,x:240,f:[0,26]}]:[]),{d:M.key,x:0,f:[44,0]}],N=P.length,W=full?304:64;
  el.replaceChildren(E('svg',{viewBox:`-2 -28 ${W+(full?4:pad+4)} 156`,role:'img','aria-label':`The SAGA ${full?'wordmark':'mark'} being built one part at a time`},[E('g',{fill:'none',stroke:ghost,'stroke-width':1,'fill-rule':'evenodd'},P.map(p=>E('path',{transform:`translate(${p.x})`,d:p.d}))),...P.map(p=>E('path',{'fill-rule':'evenodd',d:p.d}))]));
  const n=[...el.querySelectorAll('svg>path')],g=el.querySelector('g'),e=x=>1-Math.pow(1-x,4);
  // t runs 0..N. Part i travels during [i, i+1).
- const at=t=>{n.forEach((q,i)=>{const u=Math.max(0,Math.min(1,(t-i)*1.25)),k=e(u),p=P[i];q.setAttribute('transform',`translate(${p.x+p.f[0]*(1-k)} ${p.f[1]*(1-k)})`);q.style.opacity=u?Math.min(1,u*5):0;q.setAttribute('fill',i==N-1||t<i+1?key:ink)});g.style.opacity=t>=N?0:1};
+ const at=t=>{onstep(t);n.forEach((q,i)=>{const u=Math.max(0,Math.min(1,(t-i)*1.25)),k=e(u),p=P[i];q.setAttribute('transform',`translate(${p.x+p.f[0]*(1-k)} ${p.f[1]*(1-k)})`);q.style.opacity=u?Math.min(1,u*5):0;q.setAttribute('fill',i==N-1||t<i+1?key:ink)});g.style.opacity=t>=N?0:1};
  let r=0;const run=(ms=340)=>{cancelAnimationFrame(r);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return at(N);let a=0;const f=m=>{a=a||m;const t=Math.min(N,(m-a)/ms);at(t);if(t<N)r=requestAnimationFrame(f)};at(0);r=requestAnimationFrame(f)};
  at(N);return{at:t=>{cancelAnimationFrame(r);at(t)},run,N}}
 const STEPS=[['Set the base down','Recess facing up. Everything else stacks on this plate.','Base plate','BP-01',1],['Press in the bearing','Push the outer ring, not the inner one, until it sits flat.','Bearing','BR-22',1],['Seat the drive gear','Shaft up. It should turn freely before you go on.','Drive gear','DG-18',1],['Lower the cover','The shaft passes through the center hole.','Cover','CV-04',1],['Fix the cover','Start all four by hand, then tighten corner to corner.','M5 × 28 screw','HW-05',4],['Push on the knob','Press straight down until it stops.','Knob','KB-24',1]];
@@ -88,9 +88,10 @@ if(vm){const P=player($('svg',vm));P.go(3,false);P.mode('highlight');
  const B=$$('button',vm);B.forEach(b=>b.addEventListener('click',()=>{P.mode(b.value);B.forEach(x=>x.setAttribute('aria-pressed',x==b))}))}
 // Brand book: scrub the wordmark, step the sample.
 const bb=$('#build');
-if(bb){const B=build(bb),t=$('#build-t');t.addEventListener('input',()=>B.at(+t.value));$('#build-go').addEventListener('click',()=>{B.run();t.value=t.max});t.value=t.max}
+if(bb){const t=$('#build-t'),B=build(bb,{onstep:v=>t.value=v});t.addEventListener('input',()=>B.at(+t.value));$('#build-go').addEventListener('click',()=>B.run())}
 const sm=$('[data-sample]');
-if(sm){const P=player($('svg',sm),{dark:1,later:1});P.go(3,false);P.hold(.16);$('button',sm).addEventListener('click',()=>P.go(P.step%6+1))}
+if(sm){const P=player($('svg',sm),{dark:1,later:1});P.go(3,false);P.hold(.16);const sq=$('.seq',sm);
+ $('button',sm).addEventListener('click',()=>{P.go(P.step%6+1);sq.setAttribute('aria-label',`Step ${P.step} of 6`);$$('i',sq).forEach((e,i)=>e.className=i<P.step-1?'p':i==P.step-1?'n':'')})}
 // Guides: the side menu is the sequence bar.
 const rail=$('.rail .secs');
 if(rail){const L=$$('a',rail),H=L.map(a=>document.getElementById(a.hash.slice(1))),sq=rail.classList.contains('sequence');
