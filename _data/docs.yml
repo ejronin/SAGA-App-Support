@@ -2,6 +2,7 @@
 # `id` values are the heading anchors in each page.
 guides:
   - url: /quick-start.html
+    footer_group: documentation
     title: Quick Start
     sequence: true
     next: /user-guide.html
@@ -16,9 +17,11 @@ guides:
       - { id: 7-check-the-project, title: Check project }
       - { id: 8-generate-the-pdf, title: Generate PDF }
   - url: /fusion/assembly-instructions/
+    footer_group: documentation
     title: Assembly Guide Tutorial
     description: Learn how to turn a Fusion model into a step-by-step PDF assembly guide, with a parts list, annotations and a downloadable example.
   - url: /user-guide.html
+    footer_group: documentation
     title: User Guide
     description: How to use SAGA for Fusion, from installation and project setup to markup, configuration paths and PDF publication.
     sequence: true
@@ -36,15 +39,19 @@ guides:
       - { id: marketplace-access, title: Marketplace access }
       - { id: logs-help-and-support, title: Help and support }
   - url: /troubleshooting.html
+    footer_group: support
     title: Troubleshooting
     description: Find your problem and follow the steps to fix it.
   - url: /faq.html
+    footer_group: support
     title: FAQ
     description: Answers about SAGA, supported platforms, Marketplace access, licensing, privacy and support.
   - url: /support.html
+    footer_group: support
     title: Support
     description: Support hours, what’s covered and what to include in a support request.
   - url: /release-notes.html
+    footer_group: support
     title: Release Notes
     description: What’s included in the current release of SAGA for Fusion.
 

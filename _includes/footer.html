@@ -4,14 +4,28 @@
     {%- if page.layout == "default" %}
     <p class="tagline">Every build tells a story.</p>
     {%- endif %}
-    <nav aria-label="All pages">
-      {%- for p in site.data.docs.guides %}
-      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-      {%- endfor %}
-      {%- for p in site.data.docs.policies %}
-      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-      {%- endfor %}
-    </nav>
+    <div class="footer-groups">
+      <nav class="footer-group" aria-label="Documentation">
+        <strong>Documentation</strong>
+        {%- assign links = site.data.docs.guides | where: "footer_group", "documentation" %}
+        {%- for p in links %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        {%- endfor %}
+      </nav>
+      <nav class="footer-group" aria-label="Support">
+        <strong>Support</strong>
+        {%- assign links = site.data.docs.guides | where: "footer_group", "support" %}
+        {%- for p in links %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        {%- endfor %}
+      </nav>
+      <nav class="footer-group" aria-label="Policies">
+        <strong>Policies</strong>
+        {%- for p in site.data.docs.policies %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
   </div>
   <div>
     <p><a href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a></p>

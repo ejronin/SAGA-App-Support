@@ -37,7 +37,7 @@ img,svg{display:block;max-width:100%}img{height:auto}button{font:inherit;color:i
 
 /* Footer */
 .foot{background:var(--ink);color:#fff;display:flex;justify-content:space-between;gap:28px 60px;flex-wrap:wrap;padding:44px var(--edge);font-size:16px}
-.foot svg{height:44px;width:134px;margin-bottom:16px}.foot nav{display:flex;flex-wrap:wrap;gap:2px 20px;max-width:620px}.foot nav a{padding:6px 0}.foot p{max-width:54ch;margin:0 0 10px}.foot .tagline{font-size:28px;font-weight:600;letter-spacing:-.02em;margin-bottom:18px}
+.foot svg{height:44px;width:134px;margin-bottom:16px}.foot nav{display:flex;flex-wrap:wrap;gap:2px 20px;max-width:620px}.foot nav a{padding:6px 0}.foot .footer-groups{display:flex;flex-wrap:wrap;gap:20px 32px;max-width:620px}.foot nav.footer-group{display:flex;flex-direction:column;align-items:flex-start;gap:0;min-width:125px}.foot .footer-group strong{font-weight:600;margin-bottom:6px}.foot .footer-group a{padding:6px 0;min-height:32px}.foot p{max-width:54ch;margin:0 0 10px}.foot .tagline{font-size:28px;font-weight:600;letter-spacing:-.02em;margin-bottom:18px}
 
 /* Home */
 .stage{display:grid;grid-template-columns:1.5fr 1fr;gap:0 4vw;padding:0 var(--edge)}.stage>svg{width:100%;height:min(66vh,640px)}
