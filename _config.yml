@@ -1,5 +1,5 @@
 title: SAGA Support
-description: Support and documentation for SAGA assembly-guide authoring, including SAGA for Autodesk Fusion and upcoming SAGA integrations for Blender and Stream Deck.
+description: SAGA turns 3D maker projects into clear assembly guides. Product information, documentation and support for SAGA for Autodesk Fusion and the upcoming Blender and Stream Deck versions.
 theme: minima
 url: "https://ejronin.github.io"
 baseurl: "/SAGA-App-Support"
@@ -8,13 +8,6 @@ plugins:
 relative_links:
   enabled: true
   collections: true
-header_pages:
-  - quick-start.md
-  - user-guide.md
-  - troubleshooting.md
-  - faq.md
-  - support.md
-
 # Engineering records are versioned in Git, not published on the support site.
 exclude:
   - _development/

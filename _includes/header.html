@@ -1,165 +1,19 @@
-<style>
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  min-height: 0;
-  background: var(--saga-carbon);
-  border-top: 3px solid var(--saga-cyan);
-  border-bottom: 1px solid var(--saga-border);
-}
-
-.site-header .site-header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  min-height: 60px;
-}
-
-.site-title,
-.site-title:visited {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 0;
-  color: var(--saga-paper);
-  font-size: 1rem;
-  line-height: 1.2;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.site-title-product {
-  font-size: 1.14rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
-.site-title-section {
-  color: var(--saga-muted);
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-
-.site-nav {
-  float: none;
-  line-height: 1;
-}
-
-.site-nav .trigger {
-  display: flex;
-  align-items: center;
-  gap: 0.15rem;
-}
-
-.site-nav .page-link,
-.site-nav .page-link:visited {
-  margin: 0;
-  padding: 0.48rem 0.62rem;
-  color: var(--saga-paper);
-  border-radius: 4px;
-  text-decoration: none;
-}
-
-.site-nav .page-link:hover,
-.site-nav .page-link:focus-visible {
-  color: var(--saga-paper);
-  background: var(--saga-surface);
-  text-decoration: none;
-}
-
-.site-nav .page-link.is-current {
-  color: var(--saga-paper);
-  background: var(--saga-surface);
-  box-shadow: inset 0 -2px 0 var(--saga-cyan);
-}
-
-@media screen and (max-width: 600px) {
-  .site-header .site-header-inner {
-    display: block;
-    min-height: 54px;
-  }
-
-  .site-title {
-    line-height: 54px;
-  }
-
-  .site-nav .trigger {
-    display: block;
-  }
-}
-</style>
-
-{%- assign is_blender = false -%}
-{%- if page.url contains '/blender/' -%}
-  {%- assign is_blender = true -%}
-{%- endif -%}
-{%- assign is_streamdeck = false -%}
-{%- if page.url contains '/streamdeck/' -%}
-  {%- assign is_streamdeck = true -%}
-{%- endif -%}
-{%- assign is_brand = false -%}
-{%- if page.url contains '/brand/' -%}
-  {%- assign is_brand = true -%}
-{%- endif -%}
-{%- assign is_platform_root = false -%}
-{%- if page.url == '/' -%}
-  {%- assign is_platform_root = true -%}
-{%- endif -%}
-
-<header class="site-header" role="banner">
-  <div class="wrapper site-header-inner">
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}" aria-label="SAGA home">
-      <img src="{{ '/assets/saga-micro.svg' | relative_url }}" width="24" height="24" alt="" aria-hidden="true">
-      <span class="site-title-product">SAGA</span>
-      {%- if is_platform_root -%}
-        <span class="site-title-section">Platforms</span>
-      {%- elsif is_streamdeck -%}
-        <span class="site-title-section">Stream Deck · Coming Soon</span>
-      {%- elsif is_brand -%}
-        <span class="site-title-section">Brand Standards</span>
-      {%- elsif is_blender -%}
-        <span class="site-title-section">Blender · Coming Soon</span>
-      {%- else -%}
-        <span class="site-title-section">Fusion Documentation</span>
-      {%- endif -%}
-    </a>
-
-    <nav class="site-nav" aria-label="Primary">
-      <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-controls="primary-navigation" />
-      <label for="nav-trigger">
-        <span class="sr-only">Navigation menu</span>
-        <span class="menu-icon" aria-hidden="true">
-          <svg viewBox="0 0 18 15" width="18px" height="15px">
-            <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
-          </svg>
-        </span>
-      </label>
-
-      <div class="trigger" id="primary-navigation">
-        {%- if is_platform_root or is_blender or is_streamdeck or is_brand -%}
-          <a class="page-link{% if page.url == '/fusion/' %} is-current{% endif %}" href="{{ '/fusion/' | relative_url }}">Fusion</a>
-          <a class="page-link{% if is_blender %} is-current{% endif %}" href="{{ '/blender/' | relative_url }}"{% if is_blender %} aria-current="page"{% endif %}>Blender</a>
-          <a class="page-link{% if is_streamdeck %} is-current{% endif %}" href="{{ '/streamdeck/' | relative_url }}"{% if is_streamdeck %} aria-current="page"{% endif %}>Stream Deck</a>
-          <a class="page-link" href="{{ '/support.html' | relative_url }}">Support</a>
-        {%- else -%}
-          {%- assign default_paths = site.pages | map: "path" -%}
-          {%- assign page_paths = site.header_pages | default: default_paths -%}
-          {%- if page_paths -%}
-            {%- for path in page_paths -%}
-              {%- assign my_page = site.pages | where: "path", path | first -%}
-              {%- if my_page.title -%}
-                {%- assign nav_title = my_page.title -%}
-                {%- if path == 'faq.md' -%}
-                  {%- assign nav_title = 'FAQ' -%}
-                {%- endif -%}
-                <a class="page-link{% if page.url == my_page.url %} is-current{% endif %}" href="{{ my_page.url | relative_url }}"{% if page.url == my_page.url %} aria-current="page"{% endif %}>{{ nav_title | escape }}</a>
-              {%- endif -%}
-            {%- endfor -%}
-          {%- endif -%}
-        {%- endif -%}
-      </div>
-    </nav>
-  </div>
+{%- assign in_guides = site.data.docs.guides | where: "url", page.url | first -%}
+{%- assign help_page = false -%}
+{%- if page.url == '/troubleshooting.html' or page.url == '/faq.html' or page.url == '/support.html' -%}{%- assign help_page = true -%}{%- endif -%}
+{%- assign guide_page = false -%}
+{%- if page.url == '/quick-start.html' or page.url == '/user-guide.html' -%}{%- assign guide_page = true -%}{%- endif -%}
+<header class="top">
+  <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="SAGA home">{%- include wordmark.svg -%}</a>
+  <nav class="lens" aria-label="Choose your application">
+    <a href="{{ '/fusion/' | relative_url }}"{% if page.url == '/fusion/' %} aria-current="page"{% elsif in_guides %} aria-current="true"{% endif %}>Fusion</a>
+    <a href="{{ '/blender/' | relative_url }}"{% if page.url == '/blender/' %} aria-current="page"{% endif %}>Blender</a>
+    <a href="{{ '/streamdeck/' | relative_url }}"{% if page.url == '/streamdeck/' %} aria-current="page"{% endif %}>Stream Deck</a>
+  </nav>
+  <nav class="main-nav" aria-label="Main">
+    <a href="{{ '/quick-start.html' | relative_url }}"{% if guide_page %} aria-current="true"{% endif %}>Guide</a>
+    <a href="{{ '/troubleshooting.html' | relative_url }}"{% if help_page %} aria-current="true"{% endif %}>Help</a>
+    <a href="{{ '/fusion/#price' | relative_url }}">Price</a>
+    <a class="cta" href="{{ site.data.platforms.fusion.purchase_url }}">Start free trial</a>
+  </nav>
 </header>
