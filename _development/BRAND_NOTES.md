@@ -4,7 +4,7 @@ Internal background for the public [brand guidelines](../brand/index.md). This f
 
 ## Idea
 
-One New Part. Every build tells a story, and SAGA tells it one step at a time. The S is completed by its last piece, which stays magenta because it is the one new part. Working line: Tell how it's built, one step at a time.
+One New Part. Every build tells a story, and SAGA tells it one step at a time. The S is completed by its last piece, which stays magenta because it is the one new part. Tagline: Every build tells a story. It appears once per page, in the footer, and not on help pages.
 
 ## App icon status
 
@@ -27,7 +27,7 @@ A control may only show success after the host application confirms it. State me
 
 ## Website motion
 
-On the home page only, the S folds into the app symbol as the visitor scrolls, and unfolds on the way back (`assets/fold.js`).
+On the home page only, the S folds into the app symbol as the visitor scrolls, and unfolds on the way back (`assets/fold.js`). The section is at most one screen tall and is not pinned. With reduced motion, or without the script, it shows the finished symbol.
 
 ## Files
 

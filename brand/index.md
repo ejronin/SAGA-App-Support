@@ -27,6 +27,7 @@ permalink: /brand/
     </div>
   </div>
   {% include mark-frames.html %}
+  <p class="cap">Base, cap, and the magenta key that seats last.</p>
   <div class="tiles">
     <figure><div style="background:#D9DCD8"><img src="{{ '/assets/saga-logo-light.svg' | relative_url }}" alt="SAGA wordmark, ink with a magenta key" width="194" height="64"></div><figcaption>Standard logo, for light backgrounds</figcaption></figure>
     <figure><div style="background:#16181A"><img src="{{ '/assets/saga-logo.svg' | relative_url }}" alt="SAGA wordmark, white with a magenta key" width="194" height="64"></div><figcaption>For dark backgrounds</figcaption></figure>
@@ -88,7 +89,7 @@ permalink: /brand/
   <div class="split" style="margin-top:36px">
     <h2>Type</h2>
     <div>
-      <p>Use Atkinson Hyperlegible Next for all text. It was designed for the Braille Institute so that similar characters, such as 1 and l or 0 and O, are easy to tell apart.</p>
+      <p>Use Atkinson Hyperlegible Next on the website and in documents. Inside Fusion, Blender and Stream Deck, use the application’s own font wherever it sets one. Atkinson was designed for the Braille Institute so that similar characters, such as 1 and l or 0 and O, are easy to tell apart.</p>
       <p class="mono">DG-18&ensp;HW-05&ensp;0O 1lI 8B</p>
       <p>Use weight 600 for headings and labels and 400 for reading. Atkinson Hyperlegible Mono is for part numbers and code only. Write in sentence case, set lines of 45 to 75 characters, and go no smaller than 15 pixels on the web.</p>
       <p>Both fonts are free to use under the SIL Open Font License.</p>
@@ -100,7 +101,7 @@ permalink: /brand/
   <div class="split">
     <h2>Icons</h2>
     <div>
-      <p>Each icon has dark shapes and one magenta piece that shows the action. Icons are drawn on a 24-unit grid with filled shapes and square ends. Select one to open its SVG file.</p>
+      <p>Icons have dark shapes, and a magenta piece where there’s an action or new part to show. Normal has none, so it stays dark. Icons are drawn on a 24-unit grid with filled shapes and square ends. Select one to open its SVG file.</p>
       <p>Use ink and magenta on light backgrounds, white and tint on grey ones, and plain white where only one color is allowed. Add a text label wherever there’s room.</p>
     </div>
   </div>
@@ -135,12 +136,41 @@ permalink: /brand/
     <h2>Writing</h2>
     <div>
             <ul class="rows">
+        <li style="padding:16px 0"><strong>Say who the guide is for.</strong>Put the builder in the copy: the person holding the parts, who needs to finish without you in the room.</li>
         <li style="padding:16px 0"><strong>Start with the action.</strong>Write “Select Capture View”, not “The view can be captured by…”</li>
         <li style="padding:16px 0"><strong>Use the names in the app.</strong>Project, Parts, Steps, Check Project, PDF.</li>
         <li style="padding:16px 0"><strong>Say what’s available.</strong>Call planned features planned, and label illustrations.</li>
-        <li style="padding:16px 0"><strong>Explain errors.</strong>Say what happened and how to fix it.</li>
+        <li style="padding:16px 0"><strong>Explain errors.</strong>Say what happened, why, and what to do next.</li>
       </ul>
-          </div>
+    </div>
+  </div>
+  <div class="quad">
+    <div><h3>Marketing voice</h3><p>For the home page, product introductions and brand material.</p>
+      <ul>
+        <li>Give the builder’s result in the first sentence, then the tool’s action.</li>
+        <li>Write short, declarative sentences with concrete nouns: part, step, key, build.</li>
+        <li>Use at most one metaphor per page, and make it mechanical, not emotional.</li>
+        <li>Leave out superlatives, and words such as effortless, stunning, powerful, unlock and journey.</li>
+        <li>Write “planned” or “in development” for anything that isn’t released. Don’t promise dates or features.</li>
+      </ul></div>
+    <div><h3>Documentation voice</h3><p>For help pages, “How it works” steps and error messages.</p>
+      <ul>
+        <li>Use imperative verbs and the exact names in the app.</li>
+        <li>Give one action per step, then the expected result.</li>
+        <li>Keep the tone neutral, with no personality and no metaphor.</li>
+        <li>State version and platform facts plainly: version 1.0.2, Windows only.</li>
+      </ul></div>
+    <div><h3>Tagline</h3><p>Use the tagline once per page, in the footer or closing section, never as the H1 on product pages. It’s the only place for the word “story”. Help pages don’t carry it.</p></div>
+    <div><h3>Status words</h3>
+      <dl class="facts">
+        <div><dt>Available</dt><dd>Released. People can get it today.</dd></div>
+        <div><dt>Planned</dt><dd>Intended, but not being built now. Use this for Blender and Stream Deck.</dd></div>
+        <div><dt>In development</dt><dd>Being built now. Not released.</dd></div>
+        <div><dt>Coming soon</dt><dd>Announced, not released, with no date given.</dd></div>
+        <div><dt>Illustration</dt><dd>Drawn to explain. Not a picture of the product.</dd></div>
+        <div><dt>Concept</dt><dd>A proposed design that may change.</dd></div>
+      </dl>
+      <p>On marketing pages, label real screenshots “Actual product capture”. Status badges are ink or outlined, never magenta.</p></div>
   </div>
 </section>
 
