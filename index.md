@@ -10,7 +10,7 @@ image: /assets/seo/saga-social-preview.png
   <div class="say">
     <h1>Every build has an order</h1>
     <p class="lead">Turn your Autodesk Fusion model into a guide the builder can follow. Capture each step, mark it up, and publish a PDF with a parts list.</p>
-    <div><a class="btn" href="{{ fusion.purchase_url }}">Start free trial</a><p class="terms"><a href="#price">30-day trial · no watermark · {{ fusion.price | escape }} one-time · Windows</a></p></div>
+    <div><a class="btn" href="{{ '/quick-start.html' | relative_url }}">Read the Quick Start</a><p class="terms"><a href="{{ '/fusion/assembly-instructions/' | relative_url }}">Assembly tutorial and sample PDF</a> · Version 1.0.2 · Windows</p></div>
     <div class="card" aria-live="polite">
       <h2 id="st-t">Seat the drive gear</h2>
       <p id="st-d">Shaft up. It should turn freely before you go on.</p>
@@ -52,24 +52,12 @@ image: /assets/seo/saga-social-preview.png
   </div>
 </section>
 
-<section class="band" id="price">
-  <div class="split">
-    <div><h2>One-time purchase, free 30-day trial</h2><div class="acts"><a class="btn" href="{{ fusion.purchase_url }}">Start free trial</a><a href="{{ '/fusion/' | relative_url }}">About SAGA for Fusion</a></div></div>
-    <dl class="facts">
-      <div><dt>Price</dt><dd>{{ fusion.price | escape }} for SAGA for Fusion on the {{ fusion.store_name | escape }}. Not a subscription.</dd></div>
-      <div><dt>Trial</dt><dd>30 days, fully functional, with no watermark on your PDFs.</dd></div>
-      <div><dt>Your files</dt><dd>Projects, captures and PDFs stay in the local folders you choose. SAGA contacts Autodesk only to verify access.</dd></div>
-      <div><dt>Commercial use</dt><dd>Allowed. You keep ownership of your models, projects and published guides. See <a href="{{ '/licensing.html' | relative_url }}">Licensing</a>.</dd></div>
-      <div><dt>Requirements</dt><dd>Autodesk Fusion on Windows. macOS is not supported.</dd></div>
-    </dl>
-  </div>
-</section>
 <section class="band dark">
   <h2>SAGA for Fusion, Blender and Stream Deck</h2>
   <table class="tbl" role="table">
     <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Product</th><th role="columnheader" scope="col">Works in</th><th role="columnheader" scope="col">Building a step</th><th role="columnheader" scope="col">Product options</th><th role="columnheader" scope="col">Output</th></tr></thead>
     <tbody role="rowgroup">
-      <tr role="row"><th role="rowheader" scope="row"><span class="badge on">Available</span><a href="{{ '/fusion/' | relative_url }}">SAGA for Fusion</a><small>{{ fusion.price | escape }}, one-time</small></th><td role="cell" data-l="Works in">Autodesk Fusion on Windows</td><td role="cell" data-l="Building a step">Capture the Fusion view, then add markup and part callouts</td><td role="cell" data-l="Product options">One split with up to five paths</td><td role="cell" data-l="Output">PDF assembly guide with an optional bill of materials</td></tr>
+      <tr role="row"><th role="rowheader" scope="row"><span class="badge on">Available</span><a href="{{ '/fusion/' | relative_url }}">SAGA for Fusion</a></th><td role="cell" data-l="Works in">Autodesk Fusion on Windows</td><td role="cell" data-l="Building a step">Capture the Fusion view, then add markup and part callouts</td><td role="cell" data-l="Product options">One split with up to five paths</td><td role="cell" data-l="Output">PDF assembly guide with an optional bill of materials</td></tr>
       <tr role="row"><th role="rowheader" scope="row"><span class="badge">Planned</span><a href="{{ '/blender/' | relative_url }}">SAGA for Blender</a></th><td role="cell" data-l="Works in">Blender, in a workspace alongside your scene</td><td role="cell" data-l="Building a step">Planned: save the part arrangement, choose a view mode, capture, and annotate if needed</td><td role="cell" data-l="Product options">Planned: option groups and branches, including nested branches that rejoin common steps</td><td role="cell" data-l="Output">Planned: assembly manual, bill of materials, publication data and an optional ZIP to share</td></tr>
       <tr role="row"><th role="rowheader" scope="row"><span class="badge">Planned</span><a href="{{ '/streamdeck/' | relative_url }}">SAGA for Stream Deck</a><small>Free companion</small></th><td role="cell" data-l="Works in">Stream Deck keys and dials, with the matching SAGA add-on</td><td role="cell" data-l="Building a step">Planned: keys for common actions, with status on keys and dials where supported</td><td role="cell" data-l="Product options">Handled in the add-on</td><td role="cell" data-l="Output">Handled in the add-on</td></tr>
     </tbody>
@@ -95,4 +83,16 @@ image: /assets/seo/saga-social-preview.png
   </div>
 </section>
 
+<section class="band" id="price">
+  <div class="split">
+    <div><h2>Availability and requirements</h2><p>Autodesk hosts SAGA's installer, trial and purchase. This site provides documentation and support.</p><div class="acts"><a href="{{ fusion.purchase_url }}">Autodesk Marketplace listing</a><a href="{{ '/fusion/' | relative_url }}">SAGA for Fusion documentation</a></div></div>
+    <dl class="facts">
+      <div><dt>Price</dt><dd>{{ fusion.price | escape }} for SAGA for Fusion on the {{ fusion.store_name | escape }}. Not a subscription.</dd></div>
+      <div><dt>Trial</dt><dd>30 days, fully functional, with no watermark on your PDFs.</dd></div>
+      <div><dt>Your files</dt><dd>Projects, captures and PDFs stay in the local folders you choose. SAGA contacts Autodesk only to verify access.</dd></div>
+      <div><dt>Licensing</dt><dd>You keep ownership of your models, projects and published guides. Fusion host licensing is separate. See <a href="{{ '/licensing.html' | relative_url }}">Licensing</a>.</dd></div>
+      <div><dt>Requirements</dt><dd>Autodesk Fusion on Windows. macOS is not supported.</dd></div>
+    </dl>
+  </div>
+</section>
 <script src="{{ '/assets/fold.js' | relative_url }}" defer></script>

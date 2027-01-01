@@ -1,8 +1,6 @@
 {%- assign in_guides = site.data.docs.guides | where: "url", page.url | first -%}
 {%- assign help_page = false -%}
 {%- if page.url == '/troubleshooting.html' or page.url == '/faq.html' or page.url == '/support.html' -%}{%- assign help_page = true -%}{%- endif -%}
-{%- assign guide_page = false -%}
-{%- if page.url == '/quick-start.html' or page.url == '/user-guide.html' -%}{%- assign guide_page = true -%}{%- endif -%}
 <header class="top">
   <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="SAGA home">{%- include wordmark.svg -%}</a>
   <nav class="lens" aria-label="Choose your application">
@@ -11,9 +9,9 @@
     <a href="{{ '/streamdeck/' | relative_url }}"{% if page.url == '/streamdeck/' %} aria-current="page"{% endif %}>Stream Deck</a>
   </nav>
   <nav class="main-nav" aria-label="Main">
-    <a href="{{ '/quick-start.html' | relative_url }}"{% if guide_page %} aria-current="true"{% endif %}>Guide</a>
+    <a href="{{ '/user-guide.html' | relative_url }}"{% if page.url == '/user-guide.html' %} aria-current="page"{% endif %}>Guide</a>
     <a href="{{ '/troubleshooting.html' | relative_url }}"{% if help_page %} aria-current="true"{% endif %}>Help</a>
-    <a href="{{ '/fusion/#price' | relative_url }}">Price</a>
-    <a class="cta" href="{{ site.data.platforms.fusion.purchase_url }}">Start free trial</a>
+    <a href="{{ '/fusion/assembly-instructions/' | relative_url }}"{% if page.url == '/fusion/assembly-instructions/' %} aria-current="page"{% endif %}>Examples</a>
+    <a class="cta" href="{{ '/quick-start.html' | relative_url }}"{% if page.url == '/quick-start.html' %} aria-current="page"{% endif %}>Quick Start</a>
   </nav>
 </header>
