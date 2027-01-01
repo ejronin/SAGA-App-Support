@@ -11,7 +11,7 @@ layout: default
   <nav class="rail" aria-label="Guide and help">
     {%- if page.url contains '/brand/' %}
     <ol>
-      <li><a href="{{ '/brand/' | relative_url }}">Brand book</a></li>
+      <li><a href="{{ '/brand/' | relative_url }}">Brand guidelines</a></li>
       <li><a href="{{ '/brand/streamdeck.html' | relative_url }}"{% if page.url == '/brand/streamdeck.html' %} aria-current="page"{% endif %}>Stream Deck standards</a></li>
       <li><a href="{{ '/brand/streamdeck-registered.html' | relative_url }}"{% if page.url == '/brand/streamdeck-registered.html' %} aria-current="page"{% endif %}>Registered artwork</a></li>
     </ol>
@@ -47,7 +47,7 @@ layout: default
     {%- if page.url == '/troubleshooting.html' -%}{%- include help-list.html -%}{%- endif -%}
     <div class="prose">
       {%- if page.url contains '/brand/' %}
-      <div class="notice-box"><strong>Edition 1 artwork.</strong> This chapter describes the Stream Deck art made under the earlier Werkform identity. Its state meanings, action mappings and platform rules still apply. The drawings will change when the plugin adopts <a href="{{ '/brand/' | relative_url }}">edition 2</a>.</div>
+      <div class="notice-box"><strong>Technical reference.</strong> This page is for developing the SAGA for Stream Deck plugin and describes an earlier artwork set. For product information, see <a href="{{ '/streamdeck/' | relative_url }}">SAGA for Stream Deck</a>.</div>
       {%- endif %}
 {{ content }}
     </div>

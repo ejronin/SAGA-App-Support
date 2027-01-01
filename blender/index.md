@@ -8,7 +8,7 @@ permalink: /blender/
   <div>
     <p class="status">Coming soon</p>
     <h1>SAGA for Blender</h1>
-    <p class="lead">SAGA for Blender brings structured assembly-guide authoring into Blender while leaving Blender's normal modeling and editing environment intact. It is being built for makers who need to turn complex 3D projects into clear, repeatable, publication-ready instructions.</p>
+    <p class="lead">Create step-by-step assembly guides inside Blender. SAGA for Blender is in development for model kits, props, figures, mechanisms and other 3D projects.</p>
     {%- if commerce.show_purchase and commerce.purchase_url != '' %}
     <div class="acts"><a class="btn" href="{{ commerce.purchase_url | escape }}">{{ commerce.purchase_label | escape }}</a><span>{{ commerce.price | escape }} from {{ commerce.store_name | escape }}</span></div>
     {%- endif %}
@@ -22,39 +22,36 @@ permalink: /blender/
       <button type="button" value="highlight" aria-pressed="true">Highlight New</button>
       <button type="button" value="showall" aria-pressed="false">Show All</button>
     </div>
-    <figcaption>An illustration of the five planned view modes, not a screenshot.</figcaption>
+    <figcaption>Planned view modes. Select one to see how it shows the current step. Illustration, not a screenshot.</figcaption>
   </figure>
 </section>
 
 <section class="band white">
-  <div class="split">
-    <h2>The same SAGA goal, adapted to Blender</h2>
-    <p>Fusion and Blender solve different kinds of 3D work, so SAGA does not force them into the same interface. Both versions focus on clear parts, ordered Steps, useful visuals, validation, and professional guide output; each version uses the workflow that fits its host application.</p>
-  </div>
+  <h2>Planned features</h2>
   <div class="quad">
-    <div><h3>Built around Blender scenes</h3><p>SAGA adds a Blender-native authoring workspace around the scene instead of replacing the modeling environment. Arrange the project in 3D, save the intended Step state, choose the instructional visualization, and capture it.</p></div>
-    <div><h3>Made for a broader maker mix</h3><p>Project profiles give useful starting context for terrain and model kits, cosplay and props, figures and statues, articulated or kinetic work, and general projects without splitting SAGA into separate products.</p></div>
-    <div><h3>Arrangement-aware Steps</h3><p>Each Step can track the parts being used, its saved arrangement, the current visualization, capture state, and optional annotations. If the arrangement changes after capture, SAGA can flag the Step for recapture.</p></div>
-    <div><h3>Options when a build really needs them</h3><p>Options and branches are available for alternate configurations, including nested paths and rejoining common Steps, but they stay out of the way for straightforward guides.</p></div>
+    <div><h3>Work in your scene</h3><p>Arrange the parts in 3D, save the arrangement for each step, choose a view mode and capture it. Blender’s modeling and editing tools stay as they are.</p></div>
+    <div><h3>Project profiles</h3><p>Start with a profile for terrain and model kits, cosplay and props, figures and statues, articulated or kinetic work, or a general project.</p></div>
+    <div><h3>Recapture reminders</h3><p>Each step keeps its parts, arrangement, view mode, capture and annotations. If the arrangement changes after a capture, SAGA can flag the step for recapture.</p></div>
+    <div><h3>Options and branches</h3><p>Add alternate configurations to a guide, including nested paths that rejoin common steps.</p></div>
   </div>
 </section>
 
 <section class="band dark">
-  <h2>What the workflow looks like</h2>
+  <h2>How it works</h2>
   <ol class="path">
     <li>Project</li><li>Parts &amp; Materials</li><li>Starting Arrangement</li><li>Steps</li><li>Parts Used</li><li>Arrangement</li><li>Visualization</li><li>Capture</li><li class="opt">Annotations, optional</li><li>Review / Validate</li><li>Publication</li>
   </ol>
-  <p style="margin:36px 0 0">Publication is designed to produce the assembly manual together with BOM and publication-package outputs, with an optional shareable ZIP after a successful build.</p>
+  <p style="margin:36px 0 0">Publication is planned to create the assembly manual, a bill of materials and publication data, with an optional ZIP to share.</p>
 </section>
 
 <section class="band">
   <div class="split">
-    <div><h2>Documentation being prepared</h2><p style="margin-top:18px">The documentation structure is already reserved here. As the Blender release is finalized, the completed pages will be connected to this overview without changing the platform path.</p></div>
+    <h2>Availability</h2>
     <dl class="facts">
-      <div><dt>Quick Start</dt><dd>A direct first-project path from opening the SAGA workspace through a built publication.</dd></div>
-      <div><dt>User Guide</dt><dd>The complete guided workflow, including project profiles, parts, arrangements, visualization, capture, annotations, options and publication.</dd></div>
-      <div><dt>Troubleshooting</dt><dd>Recovery guidance for incomplete Steps, Needs Recapture, project linking, publication validation and other actionable states.</dd></div>
-      <div><dt>FAQ</dt><dd>Platform, workflow, release and common-use questions once the public release details are locked.</dd></div>
+      <div><dt>Release</dt><dd>Coming soon. SAGA for Blender is not available to download yet.</dd></div>
+      <div><dt>Documentation</dt><dd>The Quick Start, User Guide, Troubleshooting and FAQ will be published here with the release.</dd></div>
+      <div><dt>Available now</dt><dd><a href="{{ '/fusion/' | relative_url }}">SAGA for Fusion</a>, with a free 30-day trial.</dd></div>
+      <div><dt>Questions</dt><dd>Email <a href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a>.</dd></div>
     </dl>
   </div>
 </section>

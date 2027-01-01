@@ -25,7 +25,7 @@ SAGA helps makers, independent product designers, and small hardware developers 
 
 ## Brand identity
 
-[**SAGA brand book, edition 2.0**](brand/index.md) · [Vector assets and usage](assets/README_GITHUB_ENGINEER.md)
+[**SAGA brand guidelines, edition 2.0**](brand/index.md) · [Vector assets and usage](assets/README_GITHUB_ENGINEER.md)
 
 ## Documentation
 

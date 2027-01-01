@@ -5,19 +5,19 @@ title: Frequently Asked Questions
 
 ## What is SAGA?
 
-SAGA — Shawn's Assembly Guide Authoring — is an Autodesk Fusion add-in for building illustrated assembly guides from the Fusion model and view already being used to design the product.
+SAGA — Shawn's Assembly Guide Authoring — is an Autodesk Fusion add-in for building illustrated assembly guides from the Fusion model you already have open.
 
 ## Who is SAGA for?
 
-SAGA is intended for makers, independent product designers, 3D-printable product creators, small hardware sellers, and similar users who need clear assembly documentation without an enterprise documentation system.
+SAGA is for makers, independent product designers, 3D-printable product creators, small hardware sellers, and similar users who need clear assembly documentation without an enterprise documentation system.
 
 ## Where should I start?
 
-Use the [Quick Start](quick-start.md) to go from first launch to a finished PDF. The [User Guide](user-guide.md) provides additional workflow detail, and [Troubleshooting](troubleshooting.md) covers common recovery and access questions.
+Use the [Quick Start](quick-start.md) to go from first launch to a finished PDF. The [User Guide](user-guide.md) covers each feature in detail, and [Troubleshooting](troubleshooting.md) covers common problems.
 
 ## Where can I get SAGA?
 
-SAGA for Fusion version **1.0.2 is live** on the [Autodesk Design and Make Marketplace](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a).
+SAGA for Fusion version **1.0.2** is available on the [Autodesk Design and Make Marketplace](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a).
 
 ## Does SAGA upload my Fusion model or project files?
 
@@ -29,7 +29,7 @@ No. SAGA is available through the [Autodesk Design and Make Marketplace](https:/
 
 ## Can I try SAGA before buying it?
 
-Yes. The [live Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a) has Autodesk's **Free 30-Day Trial** option enabled. The trial is fully functional and does not watermark PDFs or disable customer branding.
+Yes. The [Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a) offers a **Free 30-Day Trial**. The trial is fully functional and does not watermark PDFs or disable customer branding.
 
 Autodesk controls both trial and purchased Marketplace access. SAGA does not run a separate local trial clock. When Autodesk reports that access is no longer valid, authoring and PDF publication remain unavailable until valid access is reported again. Existing projects and previously generated PDFs are not deleted or altered.
 
@@ -45,9 +45,9 @@ No. SAGA 1.0 supports Windows only.
 
 No. Automatic startup is disabled by default. Start SAGA from **Utilities > Scripts and Add-Ins**. Fusion may allow users to enable automatic startup later.
 
-## Is the SAGA source code available in this repository?
+## Is SAGA open source?
 
-No. This repository contains public support and policy documents only. SAGA is proprietary software.
+No. SAGA is proprietary software.
 
 ## Does SAGA replace Fusion Drawings or Fusion Animation?
 
