@@ -43,6 +43,8 @@ img,svg{display:block;max-width:100%}img{height:auto}button{font:inherit;color:i
 .card{background:#fff;padding:20px 22px;max-width:440px}.card h2{font-size:26px;letter-spacing:-.01em}.card p{margin:6px 0 14px;min-height:3em}.card div{display:flex;justify-content:space-between;border-top:1px solid;padding-top:10px;font-size:16px}
 .scrub{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:18px var(--edge) 0}
 .scrub button{font-size:16px;text-align:left;border:0;background:none;padding:14px 0 18px;min-height:64px;border-top:10px solid #b4b9b5;line-height:1.2}.scrub .done{border-color:var(--ink)}.scrub [aria-current]{border-color:var(--new);font-weight:600}
+.fold-pin{padding:clamp(48px,7vw,108px) var(--edge);display:flex;flex-direction:column;gap:clamp(20px,4vh,44px)}.fold h2{max-width:15ch}.fold-art{display:none}.fold-still{display:flex;flex-wrap:wrap;align-items:center;gap:32px 8vw}.fold-still svg{width:min(486px,100%);height:auto}.fold-still img{width:200px}
+.fold.live{height:340vh}.live .fold-pin{position:sticky;top:0;height:100vh;height:100svh;padding-block:3vh 5vh}.live .fold-art{display:block;width:100%;flex:1 1 0;min-height:0;overflow:visible}.live .fold-still{display:none}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);margin-top:44px}.pair figure{margin:0}figcaption{margin-top:12px;font-size:16px;max-width:60ch}
 .crop{aspect-ratio:1.25;overflow:hidden;background:var(--ink)}.crop img{width:100%;margin-top:-10.5%}
 .sheet{aspect-ratio:1.25;background:var(--primer);display:grid;grid-template-columns:1fr 1.3fr;padding:5%;gap:5%}.sheet b{font-size:clamp(50px,7vw,104px);line-height:.85;font-weight:600;letter-spacing:-.05em}.sheet h3{margin-top:14px}.sheet p{font-size:15px;line-height:1.4;margin:8px 0}.sheet svg{height:100%;width:100%}
@@ -59,7 +61,7 @@ img,svg{display:block;max-width:100%}img{height:auto}button{font:inherit;color:i
 .quad{display:grid;grid-template-columns:1fr 1fr;gap:36px 5vw;margin-top:44px}.quad>div{border-top:1px solid;padding-top:16px}.quad h3{margin-bottom:8px;font-size:24px}.quad p{margin:0}
 .modes svg{width:100%;height:min(54vh,480px)}.modes div{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.modes button{border:0;background:#fff;min-height:48px;padding:8px 6px;font-size:16px;line-height:1.15}.modes [aria-pressed=true]{background:var(--ink);color:#fff}
 .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;background:#111213;padding:24px;border-radius:24px;list-style:none;margin:0}.keys li{aspect-ratio:1;border-radius:12px;background:#232628;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;font-size:clamp(12px,1.2vw,16px);font-weight:600;line-height:1.1;text-align:center}.keys .ic{width:46%;height:46%}.keys .ic .key{fill:#fff}.keys .ic path:first-child{fill:var(--primer)}.keys .on{background:var(--new)}.keys .on .key{fill:var(--ink)}
-.note{font-size:16px;margin-top:28px}
+.note{font-size:16px;margin-top:28px}.soon{border-top:1px solid;padding-top:14px;max-width:52ch}
 
 /* Guides, help and policies */
 .docs{display:grid;grid-template-columns:clamp(240px,23vw,310px) minmax(0,1fr)}
@@ -105,4 +107,4 @@ img,svg{display:block;max-width:100%}img{height:auto}button{font:inherit;color:i
 .docs{grid-template-columns:1fr}.rail{position:static;max-height:none;padding:6px var(--edge) 14px}.rail>ol{display:flex;gap:22px;overflow-x:auto}.rail li{flex:none}.rail .secs,.rail .pol{display:none}.rail .page-pol{display:flex;border:0;margin:0;padding:0}
 .tiles,.status-row{grid-template-columns:1fr 1fr}.tiles figure>div{height:130px;gap:12px}.frames{grid-template-columns:repeat(3,1fr);gap:22px}.swatches{grid-template-columns:1fr 1fr}.swatches div{min-height:140px}.seqdemo>div{grid-template-columns:1fr}}
 @media(max-width:560px){.top{padding-bottom:10px}.lens a{padding:8px 12px}.main-nav{gap:4px 20px}.facts>div,.grp{grid-template-columns:1fr;gap:2px}.modes div{grid-template-columns:repeat(2,1fr)}.keys{padding:14px;gap:8px;border-radius:16px}.sizes>div{padding:18px 20px}}
-@media print{.top,.rail,.foot,.jump,.ask,.onward,.scr{display:none}.docs{display:block}body,.band,.paper{background:#fff;color:#000;padding:0}.guide-shot{break-inside:avoid}}
+@media print{.fold.live{height:auto}.live .fold-pin{position:static;height:auto}.live .fold-art{display:none}.live .fold-still{display:flex}.top,.rail,.foot,.jump,.ask,.onward,.scr{display:none}.docs{display:block}body,.band,.paper{background:#fff;color:#000;padding:0}.guide-shot{break-inside:avoid}}

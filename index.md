@@ -25,6 +25,14 @@ title: SAGA
   <button type="button" data-step>6 Knob</button>
 </div>
 
+<section class="fold" data-fold>
+  <div class="fold-pin">
+    <svg class="fold-art" role="img" aria-label="The S in SAGA folds into a block with one open seat, and the magenta piece lowers in last"></svg>
+    <div class="fold-still">{% include wordmark.svg %}<img src="{{ '/assets/app-icon/saga-assembly-symbol.svg' | relative_url }}" width="120" height="120" alt="The SAGA assembly symbol: a block with its last piece lowering into place"></div>
+    <h2>The last piece goes in, and it’s built</h2>
+  </div>
+</section>
+
 <section class="band white">
   <h2>Your viewport becomes the page</h2>
   <div class="pair">
@@ -92,3 +100,4 @@ title: SAGA
     </dl>
   </div>
 </section>
+<script src="{{ '/assets/fold.js' | relative_url }}" defer></script>

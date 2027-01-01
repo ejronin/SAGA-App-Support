@@ -117,7 +117,7 @@ permalink: /brand/
   <div class="seqdemo" data-sample>
     <div><p>Where you are in a guide</p><div class="seq" role="img" aria-label="Step 3 of 6"><i class="p"></i><i class="p"></i><i class="n"></i><i></i><i></i><i></i></div></div>
     <div><p>One part travels at a time, in a straight line, and settles without a bounce. It takes 480 milliseconds and eases out.</p><svg viewBox="-116 -165 232 240" role="img" aria-label="Parts of a sample assembly seating one at a time">{% include sample-step.svg %}</svg></div>
-    <div><p>Nothing loops, and nothing moves just to attract attention. With reduced motion on, parts appear in place.</p><div><button type="button" class="btn plain">Place the next part</button></div></div>
+    <div><p>Nothing loops, and nothing moves just to attract attention. With reduced motion on, parts appear in place.</p><p style="margin-top:1em">On the home page only, the S folds into the app symbol as the visitor scrolls. Scrolling back unfolds it.</p><div><button type="button" class="btn plain">Place the next part</button></div></div>
   </div>
 </section>
 

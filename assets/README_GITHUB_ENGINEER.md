@@ -16,6 +16,7 @@ The [SAGA brand book](../brand/index.md), edition 2.0, governs these files. The 
 | `brand-palette-2.json` | Color values, edition 2.0 |
 | `brand-palette.json` | Edition 1 values. Keep unchanged: the registered Stream Deck artwork record lists this file's digest |
 | `site.css`, `saga.js` | Website styles and script |
+| `fold.js` | Home page scroll assembly, from the S to the app symbol |
 
 ## App icon
 

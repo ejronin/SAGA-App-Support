@@ -15,6 +15,7 @@ permalink: /fusion/
       <a href="#price">{{ commerce.price | escape }}, one-time purchase</a>
       {%- endif %}
     </div>
+    <p class="note soon"><strong>Coming soon in SAGA 1.5:</strong> upgrades to SAGA for Fusion, along with the new look you see on this site. Version 1.0.2 is the current release.</p>
   </div>
   <figure style="margin:0"><div class="shot crop"><img src="{{ '/assets/fusion_user_guide/publication_images/13_markup_combined_example.png' | relative_url }}" width="725" height="958" alt="The SAGA Markup tab with a captured Fusion view, a label, alignment guides, a part callout and a marker"></div><figcaption>The Markup tab in SAGA 1.0.2</figcaption></figure>
 </section>
