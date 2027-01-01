@@ -1,6 +1,6 @@
 # SAGA brand assets
 
-The [SAGA brand book](../brand/index.md), edition 2.0, governs these files. The SVG files are the masters. The earlier Werkform artwork is retired and stays in Git history.
+The [SAGA brand guidelines](../brand/index.md), edition 2.0, governs these files. The SVG files are the masters. The earlier Werkform artwork is retired and stays in Git history.
 
 | Asset | Use |
 | --- | --- |

@@ -3,7 +3,7 @@ layout: page
 title: User Guide
 ---
 
-SAGA — Shawn's Assembly Guide Authoring — is an Autodesk Fusion add-in for creating illustrated assembly guides from the model and view already open in Fusion. SAGA **1.0.2 is LIVE** on the [Autodesk Design and Make Marketplace](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a). Projects remain editable in normal local folders, and SAGA creates one complete PDF in the project folder when the guide is ready.
+SAGA — Shawn's Assembly Guide Authoring — is an Autodesk Fusion add-in for creating illustrated assembly guides from the model and view already open in Fusion. SAGA **1.0.2** is available on the [Autodesk Design and Make Marketplace](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a). Projects remain editable in normal local folders, and SAGA creates one complete PDF in the project folder when the guide is ready.
 
 For a shorter first-use walkthrough, start with the [Quick Start](quick-start.md). Use [Troubleshooting](troubleshooting.md) when something appears broken, access is not recognized, or publication fails.
 
@@ -105,7 +105,7 @@ The **Project** tab can include an optional company/project logo and one finishe
 
 ### Capture settings
 
-The demonstrated defaults are **2560 × 1440**, a **100 ms** delay, and **Anti-alias** enabled. Adjust them when a project needs a different capture size or delay.
+The defaults shown are **2560 × 1440**, a **100 ms** delay, and **Anti-alias** enabled. Adjust them when a project needs a different capture size or delay.
 
 **Transparent background is off the first time you use SAGA.** Turn it on before the first transparent capture you want to make. After you select it, SAGA remembers that choice for later runs. You can still turn it on or off for an individual capture.
 
@@ -394,13 +394,11 @@ When the PDF is complete, SAGA reports the created file and where it was saved.
 
 Open the project folder to review or share the finished guide. If Windows reports that the output PDF is already in use, close it in the PDF viewer and generate it again.
 
-**Congratulations — you have created your first assembly guide with SAGA.**
-
 ## Marketplace access
 
-SAGA uses the Autodesk account signed into Fusion to check whether Marketplace access is active. The [Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a) is live as a one-time purchase with Autodesk's **Free 30-Day Trial** option.
+SAGA uses the Autodesk account signed into Fusion to check whether Marketplace access is active. The [Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a) offers SAGA as a one-time purchase with a **Free 30-Day Trial**.
 
-The trial is the full SAGA experience: there is no trial watermark, and the project logo and cover image remain available. SAGA does not run a second, separate trial clock on your computer.
+The trial is fully functional. PDFs have no watermark, and you can use your own logo and cover image. SAGA does not run a second, separate trial clock on your computer.
 
 ### If SAGA says access is required
 

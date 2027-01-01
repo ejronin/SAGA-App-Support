@@ -5,7 +5,7 @@ title: Release Notes
 
 ## Version 1.0.2
 
-**Status:** LIVE — Autodesk Design and Make Marketplace  
+**Status:** Available on the Autodesk Design and Make Marketplace  
 **Platform:** Windows  
 **Host application:** Autodesk Fusion  
 **Marketplace:** [SAGA — Assembly Guide Authoring](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a)
@@ -50,4 +50,4 @@ SAGA does not start automatically by default. After installation, start it from 
 
 For installation, Marketplace-access, or reproducible defect reports, email **sagaappsupport@gmail.com** and include the SAGA, Fusion, and Windows versions involved. See the [Troubleshooting](troubleshooting.md) and [Support Policy](support.md) pages for recovery steps and support scope.
 
-For the current supported Fusion build, trial availability, and purchase information, use the [live Autodesk Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a).
+For the current supported Fusion build, trial availability, and purchase information, use the [Autodesk Marketplace listing](https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a).

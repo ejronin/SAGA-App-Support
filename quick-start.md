@@ -2,11 +2,11 @@
 layout: docs
 title: Quick Start
 section: Getting started
-description: Go from first launch to a finished SAGA PDF, with the full User Guide available when you need more detail.
+description: Install SAGA for Fusion and make your first PDF assembly guide.
 ---
 
 <div class="notice-box">
-<strong>Release status:</strong> SAGA 1.0.2 is <strong>LIVE</strong> on the Autodesk Design and Make Marketplace. <a href="https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a">Open the Marketplace listing</a> to install, start the trial, or purchase SAGA.
+<strong>Get SAGA:</strong> version 1.0.2 is available on the Autodesk Design and Make Marketplace. <a href="https://marketplace.autodesk.com/apps/ba97abb7-47a9-461d-a69e-a31130964c5a">Open the Marketplace listing</a> to install, start the trial, or purchase SAGA.
 </div>
 
 <div class="notice-box">
