@@ -79,7 +79,7 @@ if(lg){let b;lg.addEventListener('pointerenter',()=>{
 // Home: one part per step.
 const stage=$('[data-stage]');
 if(stage){const P=player($('svg',stage),{later:1}),B=$$('[data-step]');
- const show=s=>{const q=STEPS[s-1];$('#st-t').textContent=q[0];$('#st-d').textContent=q[1];$('#st-n').textContent=q[4]+' × '+q[2];$('#st-c').textContent=q[3];
+ const show=s=>{const q=STEPS[s-1];$('#st-t').textContent=q[0];$('#st-d').textContent=q[1];$('#st-n').textContent=q[4]+' × '+q[2];$('#st-c').textContent=q[3];$('#st-k').textContent=s;
   B.forEach((b,i)=>{b.className=i<s-1?'done':'';if(i==s-1)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')})};
  B.forEach((b,i)=>b.addEventListener('click',()=>{P.go(i+1);show(i+1)}));P.go(3,false);P.hold(.16)}
 // Blender: view modes on the sample assembly.

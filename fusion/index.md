@@ -1,33 +1,34 @@
 ---
 layout: default
 title: SAGA for Fusion
+description: Create assembly guides in Autodesk Fusion. List your parts, capture each step, add markup and publish a PDF. Windows, 30-day free trial.
 permalink: /fusion/
 ---
 {% assign commerce = site.data.platforms.fusion %}
 <section class="prod">
   <div>
-    <p class="status">Version 1.0.2, available on the Autodesk Design and Make Marketplace</p>
+    <p class="status"><span class="badge on">Available</span> Version 1.0.2, on the Autodesk Design and Make Marketplace</p>
     <h1>SAGA for Fusion</h1>
-    <p class="lead">Create illustrated assembly guides without leaving Autodesk Fusion. List your parts, capture each step, add markup and publish a PDF.</p>
+    <p class="lead">Give the builder a guide that runs from first part to finished build. List your parts, capture each step, add markup and publish a PDF without leaving Autodesk Fusion.</p>
     <div class="acts">
       {%- if commerce.show_purchase and commerce.purchase_url != '' %}
       <a class="btn" href="{{ commerce.purchase_url | escape }}">Start free trial</a>
-      <a href="#price">{{ commerce.price | escape }}, one-time purchase</a>
       {%- endif %}
     </div>
+    <p class="terms"><a href="#price">30-day trial · no watermark · {{ commerce.price | escape }} one-time · Windows</a></p>
     <p class="note soon"><strong>Coming soon in SAGA 1.5:</strong> upgrades and a new look. Version 1.0.2 is the current release.</p>
   </div>
-  <figure style="margin:0"><div class="shot crop"><img src="{{ '/assets/fusion_user_guide/publication_images/13_markup_combined_example.png' | relative_url }}" width="725" height="958" alt="The SAGA Markup tab with a captured Fusion view, a label, alignment guides, a part callout and a marker"></div><figcaption>The Markup tab in SAGA 1.0.2</figcaption></figure>
+  <figure style="margin:0"><div class="shot crop"><img src="{{ '/assets/fusion_user_guide/publication_images/13_markup_combined_example.png' | relative_url }}" width="725" height="958" alt="The SAGA Markup tab with a captured Fusion view, a label, alignment guides, a part callout and a marker"></div><figcaption><b>Actual product capture.</b> The Markup tab in SAGA 1.0.2.</figcaption></figure>
 </section>
 
 <section class="band white">
   <h2>How it works</h2>
   <ol class="flow">
-    <li>{% include icon.html name="project" %}<strong>Project</strong>Name the product and manual, add a logo and cover image, and choose a folder for the project.</li>
-    <li>{% include icon.html name="parts" %}<strong>Parts</strong>Add parts, hardware, tools and consumables, or import a CSV or XLSX bill of materials.</li>
-    <li>{% include icon.html name="steps" %}<strong>Steps</strong>Capture the Fusion view, write the instruction and add markup. Split the guide when a product has options.</li>
-    <li>{% include icon.html name="validate" %}<strong>Check Project</strong>Find missing images and information before you publish. Fix errors, then review warnings.</li>
-    <li>{% include icon.html name="publish" %}<strong>PDF</strong>Publish one PDF in US Letter or A4, portrait or landscape, with an optional cover, contents and bill of materials.</li>
+    <li>{% include icon.html name="project" %}<strong>Project</strong>Enter the product and manual details, then select New Project. SAGA creates the project folder.</li>
+    <li>{% include icon.html name="parts" %}<strong>Parts</strong>Add parts, hardware, tools and consumables, or import a CSV or XLSX list. Each item can then be assigned to steps.</li>
+    <li>{% include icon.html name="steps" %}<strong>Steps</strong>Select Capture View, add the instruction and markup, then select Apply Markup to Step. The step is saved for the guide.</li>
+    <li>{% include icon.html name="validate" %}<strong>Check Project</strong>Run the check. SAGA lists errors to fix and warnings to review.</li>
+    <li>{% include icon.html name="publish" %}<strong>PDF</strong>Choose the page size and sections, then select Generate PDF. SAGA saves one PDF in the project folder.</li>
   </ol>
 </section>
 

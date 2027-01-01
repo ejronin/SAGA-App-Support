@@ -1,6 +1,6 @@
 /* SAGA scroll assembly (home page): the S folds into the assembly symbol and the key seats last.
    Progress comes only from the scroll position, so it runs backwards too. Plain script, no dependencies.
-   Without this script, or with reduced motion, the section shows the two approved marks standing still. */
+   Without this script, or with reduced motion, the section shows the finished symbol standing still. */
 (()=>{
 const sec=document.querySelector('[data-fold]');if(!sec)return;
 const NS='http://www.w3.org/2000/svg',svg=sec.querySelector('.fold-art'),still=matchMedia('(prefers-reduced-motion: reduce)');
@@ -93,7 +93,8 @@ function paint(t){
  letters.forEach((e,i)=>e.setAttribute('transform',`translate(${80*(i+1)} ${102*go(t,.03+.025*(2-i),.11+.025*(2-i))})`));
  word.setAttribute('display',out<1?'inline':'none')}
 
-const read=()=>{const r=sec.getBoundingClientRect(),d=r.height-innerHeight;want=d>0?clamp(-r.top/d):0};
+// The section is at most one screen tall and isn't pinned. The fold runs while it rises into view and ends before it leaves.
+const read=()=>{const top=sec.getBoundingClientRect().top,from=Math.min(innerHeight*.48,top+scrollY);want=clamp((from-top)/(from+innerHeight*.14))};
 // A short glide evens out wheel steps. It always ends exactly where the scroll position says.
 const tick=now=>{const dt=Math.min(50,now-last);last=now;cur=Math.abs(want-cur)<4e-4?want:want+(cur-want)*Math.exp(-dt/70);paint(cur);raf=seen&&cur!==want?requestAnimationFrame(tick):0};
 const wake=()=>{read();if(!raf&&seen&&cur!==want){last=performance.now();raf=requestAnimationFrame(tick)}};

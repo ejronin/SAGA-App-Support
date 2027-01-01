@@ -1,6 +1,9 @@
 <footer class="foot">
   <div>
     {%- include wordmark.svg -%}
+    {%- if page.layout == "default" %}
+    <p class="tagline">Every build tells a story.</p>
+    {%- endif %}
     <nav aria-label="All pages">
       {%- for p in site.data.docs.guides %}
       <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
