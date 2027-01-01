@@ -1,5 +1,7 @@
 /* SAGA site script: the sample-assembly renderer, the mark's build sequence and page behaviour.
    Plain script, no dependencies. Pages stay readable and navigable without it. */
+// SVG element with attributes (null or undefined ones are skipped) and children.
+const E=(n,a={},c=[])=>{const e=document.createElementNS('http://www.w3.org/2000/svg',n);for(const k in a)if(a[k]!=null)e.setAttribute(k,a[k]);e.append(...c);return e};
 // Small isometric renderer for the sample assembly (a detent knob). Parts are extruded outlines.
 const ISO=(()=>{
 const C=Math.cos(Math.PI/6),S=.5;
@@ -21,25 +23,25 @@ const parts=[
 {n:'Screw',s:5,l:158,g:screw(k,k)}];
 const P=a=>'M'+a.map(q=>q.map(v=>+v.toFixed(1)).join()).join('L');
 // st: {t,l,m,r fills, line, lw, side:true -> one flat tone, op, blend}
-function prism(g,dz,st){const z=g.z+dz,top=g.p.map(([x,y])=>pr(x,y,z+g.h)),bot=g.p.map(([x,y])=>pr(x,y,z)),n=g.p.length;let o='',runs=[],cur=null;
+function prism(g,dz,st){const z=g.z+dz,top=g.p.map(([x,y])=>pr(x,y,z+g.h)),bot=g.p.map(([x,y])=>pr(x,y,z)),n=g.p.length;let o=[],runs=[],cur=null;
  const face=i=>{const a=g.p[i],b=g.p[(i+1)%n],nx=b[1]-a[1],ny=a[0]-b[0],L=Math.hypot(nx,ny);if(nx+ny<=1e-6)return-1;const u=(ny-nx)/L;return st.one?0:u>.35?0:u>-.45?1:2};
  const f=Array.from({length:n},(_,i)=>face(i));let s=f.findIndex((v,i)=>v!==f[(i+n-1)%n]);if(s<0)s=0;
  for(let j=0;j<n;j++){const i=(s+j)%n;if(!cur||cur.f!==f[i]){cur={f:f[i],a:[i]};runs.push(cur)}cur.a.push((i+1)%n)}
  const fl=[st.l,st.m,st.r];
- for(const r of runs)if(r.f>=0){const d=P([...r.a.map(i=>top[i]),...r.a.slice().reverse().map(i=>bot[i])])+'Z';if(st.l)o+=`<path d="${d}" fill="${fl[r.f]}" stroke="${fl[r.f]}" stroke-width=".3"/>`}
- if(st.t)o+=`<path d="${P(top)}Z" fill="${st.t}"/>`;
- if(g.bore&&st.h)o+=`<path d="${P(g.bore.map(([x,y])=>pr(x,y,z+g.h)))}Z" fill="${st.h}"/>`;
- if(g.holes&&st.h)for(const q of g.holes)o+=`<path d="${P(q.map(([x,y])=>pr(x,y,z+g.h)))}Z" fill="${st.h}"/>`;
+ for(const r of runs)if(r.f>=0){const d=P([...r.a.map(i=>top[i]),...r.a.slice().reverse().map(i=>bot[i])])+'Z';if(st.l)o.push(E('path',{d,fill:fl[r.f],stroke:fl[r.f],'stroke-width':'.3'}))}
+ if(st.t)o.push(E('path',{d:P(top)+'Z',fill:st.t}));
+ if(g.bore&&st.h)o.push(E('path',{d:P(g.bore.map(([x,y])=>pr(x,y,z+g.h)))+'Z',fill:st.h}));
+ if(g.holes&&st.h)for(const q of g.holes)o.push(E('path',{d:P(q.map(([x,y])=>pr(x,y,z+g.h)))+'Z',fill:st.h}));
  if(st.line){let d=P(top)+'Z';for(const r of runs)if(r.f>=0)d+=P(r.a.map(i=>bot[i]));
   for(let i=0;i<n;i++)if((f[i]<0)!==(f[(i+n-1)%n]<0))d+=P([top[i],bot[i]]);
   for(const q of[g.bore,...(g.holes||[])])if(q)d+=P(q.map(([x,y])=>pr(x,y,z+g.h)))+'Z';
-  o+=`<path d="${d}" fill="none" stroke="${st.line}" stroke-width="${st.lw||1}" stroke-linejoin="round"/>`}
+  o.push(E('path',{d,fill:'none',stroke:st.line,'stroke-width':st.lw||1,'stroke-linejoin':'round'}))}
  return o}
 // e: 0..1 or fn(part,i)->lift ; style: fn(part,i)->style|null ; x: x-ray, keep hidden geometry
 function draw(e,style,x){const lift=(p,i)=>typeof e=='function'?e(p,i):p.l*e;const cv=parts.find(p=>p.n=='Cover'),ci=parts.indexOf(cv),cl=style(cv,ci)?lift(cv,ci):null;
- return parts.map((p,i)=>{const st=style(p,i);if(!st)return'';const dz=lift(p,i);
+ return parts.flatMap((p,i)=>{const st=style(p,i);if(!st)return[];const dz=lift(p,i);
  const cut=g=>{if(x||cl==null)return g;if(!(p.shaft||p.n=='Screw'))return g;const lo=g.z+dz,hi=lo+g.h,ct=36+cl,cb=10+cl;if(hi<=cb||lo>=ct)return g;return hi<=ct?null:{...g,z:ct-dz,h:hi-ct}};
- return`<g ${st.op!=null?`opacity="${st.op}"`:''} ${st.blend?`style="mix-blend-mode:${st.blend}"`:''}>${p.g.map(cut).filter(Boolean).map(g=>prism(g,dz,st)).join('')}</g>`}).join('')}
+ return E('g',{opacity:st.op,style:st.blend&&'mix-blend-mode:'+st.blend},p.g.map(cut).filter(Boolean).flatMap(g=>prism(g,dz,st)))})}
 return{draw,parts,pr}})();
 const INK='#16181A',MAG='#E5007D',PRI='#D9DCD8';
 // Mark: three parts on a 64 x 100 grid, 20-unit strokes, 4-unit joints. The key slides in from the right.
@@ -51,7 +53,7 @@ const word=(i,k,{h}={})=>`<svg viewBox="0 0 304 100" ${h?`height="${h}"`:''} rol
 // Build sequence: everything starts as a ghost; each part arrives magenta and turns to ink when the next one lands.
 function build(el,{full=true,ink=INK,key=MAG,ghost='#9BA19D',pad=40}={}){
  const P=[{d:M.base,x:0,f:[0,26]},{d:M.cap,x:0,f:[0,-26]},...(full?[{d:LET.a,x:80,f:[0,26]},{d:LET.g,x:160,f:[0,-26]},{d:LET.a,x:240,f:[0,26]}]:[]),{d:M.key,x:0,f:[44,0]}],N=P.length,W=full?304:64;
- el.innerHTML=`<svg viewBox="-2 -28 ${W+(full?4:pad+4)} 156" role="img" aria-label="The SAGA ${full?'wordmark':'mark'} being built one part at a time"><g fill="none" stroke="${ghost}" stroke-width="1" fill-rule="evenodd">${P.map(p=>`<path transform="translate(${p.x})" d="${p.d}"/>`).join('')}</g>${P.map(p=>`<path fill-rule="evenodd" d="${p.d}"/>`).join('')}</svg>`;
+ el.replaceChildren(E('svg',{viewBox:`-2 -28 ${W+(full?4:pad+4)} 156`,role:'img','aria-label':`The SAGA ${full?'wordmark':'mark'} being built one part at a time`},[E('g',{fill:'none',stroke:ghost,'stroke-width':1,'fill-rule':'evenodd'},P.map(p=>E('path',{transform:`translate(${p.x})`,d:p.d}))),...P.map(p=>E('path',{'fill-rule':'evenodd',d:p.d}))]));
  const n=[...el.querySelectorAll('svg>path')],g=el.querySelector('g'),e=x=>1-Math.pow(1-x,4);
  // t runs 0..N. Part i travels during [i, i+1).
  const at=t=>{n.forEach((q,i)=>{const u=Math.max(0,Math.min(1,(t-i)*1.25)),k=e(u),p=P[i];q.setAttribute('transform',`translate(${p.x+p.f[0]*(1-k)} ${p.f[1]*(1-k)})`);q.style.opacity=u?Math.min(1,u*5):0;q.setAttribute('fill',i==N-1||t<i+1?key:ink)});g.style.opacity=t>=N?0:1};
@@ -64,7 +66,7 @@ function player(svg,{dark,later,lift=78}={}){
  let s=1,t=1,raf=0,mode='highlight';const ease=x=>1-Math.pow(1-x,4);
  const sty=p=>{if(mode=='showall')return pl;if(p.s>s)return null;if(p.s==s)return mode=='highlight'?nw:pl;return mode=='isolate'?null:mode=='ghost'?'g':pl};
  const paint=()=>{const up=p=>p.s==s&&mode!='showall'?(1-ease(t))*lift:0,g=ISO.draw(0,p=>sty(p)=='g'||(later&&mode=='highlight'&&p.s>s)?gh:null,1);
-  svg.innerHTML=g+ISO.draw(up,p=>{const q=sty(p);return q=='g'?null:q})};
+  svg.replaceChildren(...g,...ISO.draw(up,p=>{const q=sty(p);return q=='g'?null:q}))};
  const api={go(n,anim=true){s=Math.max(1,Math.min(6,n));cancelAnimationFrame(raf);if(!anim||matchMedia('(prefers-reduced-motion: reduce)').matches){t=1;paint()}else{let a=0;t=0;const f=m=>{a=a||m;t=Math.min(1,(m-a)/480);paint();if(t<1)raf=requestAnimationFrame(f)};paint();raf=requestAnimationFrame(f)}},mode(m){mode=m;t=1;cancelAnimationFrame(raf);paint()},hold(v){t=v;paint()},get step(){return s}};return api}
 // Page behaviour. Each block runs only where its markup exists.
 {
