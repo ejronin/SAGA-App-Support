@@ -1,8 +1,8 @@
 # Gate 3 — Master engineering specification
 
-Revision 0.3 | 2026-12-05 | OWNER-APPROVED development direction; not a shipping commitment
+Revision 0.4 | 2027-01-01 | OWNER-APPROVED development direction; not a shipping commitment
 
-Authority: BASELINE, D01–D13, A01–A12. Fusion only. Product release version provisional. Preserve local projects and current entitlement, independent of host license. No code or sensitive implementation assets belong in this public Git working set. Full contracts are in TECHNICAL_CONTRACTS; test IDs in ACCEPTANCE_MATRIX.
+Authority: BASELINE, D01–D16, A01–A12. Fusion 1.5 target first; Blender subsequent, Stream Deck D09. Preserve local projects and current entitlement, independent of host license. No code or sensitive implementation assets belong in this public Git working set. Full contracts are in TECHNICAL_CONTRACTS; test IDs in ACCEPTANCE_MATRIX.
 
 ## Product design
 The core workflow is **select or import → plan → prepare scene → capture/illustrate → review → publish**. The existing capture-only workflow remains available for CAD bodies with uncertain references, imported photos, or authors who prefer manual preparation. Do not force creation of a complete assembly plan or imported catalog before first capture. Preserve parts, instructions, notices, annotation styles, customer branding, product/manual revisions and configuration meaning.
@@ -21,7 +21,7 @@ P0 = foundational and parity target; P1 = proposed differentiating features, dep
 | A07 | P0/P1 | P0 selection-to-step, reuse/duplicate, simple grouping, preserve existing paths. P1 structured nested alternatives, rejoin, repeats and variant-aware allocations; author approves suggested sequence. |
 | A08 | P1 | Step/illustration-specific dependency review, reference repair, change report, selective recapture. Never infer equivalence from a revision token or volume alone. |
 | A09 | P0/P1 | P0 existing controls, clear readiness, progressive disclosure, bulk editing, keyboard access, guided sample, undo/discard. P1 reviewed contextual workflow and external controls after contract qualification. |
-| A10 | P0/P1/P2 | P0 preserve PDF and BOM exports; P1 PDF preview/presets, local offline HTML, visual inventory and local motion/video pipeline; P2 optional geometry-enabled viewer, advanced layouts and multilingual publication subject to dependency/consent qualification. |
+| A10 | P0/P1/P2 | P0 preserve PDF/BOM. P1 PDF presets/preview, local HTML, visual inventory, optional video and guided playback, independent PDF/video/both export and YouTube chapter metadata. P2 video-enhanced PDF, direct opt-in publication, geometry viewer, advanced layout and languages subject to qualification. See C09 and T13–T16. |
 | A11 | P2 | Optional author-controlled drafting/translation/review. No mandatory external provider, automatic data upload or unsupported assembly correctness claim. |
 | A12 | P0 | Reproducible builds, regression/migration, host restoration, Personal Use/commercial qualification, evidence and accurate release claims. |
 
@@ -32,13 +32,13 @@ P0 = foundational and parity target; P1 = proposed differentiating features, dep
 - Scene: explicit enter/restore/exit, visibility modes, camera and motion controls, previews; move graphics not CAD. Manual capture option available. Scene save and image capture are distinct operations; committed capture remains valid until replacement is committed.
 - Illustration: edit existing markup or create geometry-anchored markup; clearly distinguish draft changes from saved content. Multiple images are separately identifiable and ordered; each may have a scene/capture and annotations. Undo/redo and discard must not delete the last committed image. Preserve warnings, notices, markers including rubber bands and quantity semantics.
 - Review: continuous nonblocking readiness, grouped errors vs warnings vs review-required; select issue to navigate to relevant step/item. Author can acknowledge advisory issues with reason, but cannot silently publish unresolved required data. Recompute final path steps and totals from resolved path.
-- Publish: immutable validated snapshot, preview and format selection; independent PDF/HTML from existing assets; explicit recapture only when needed. No silent geometry distribution. Report success only after outputs are written and checked.
+- Publish: immutable validated snapshot, format selection PDF (static or optional video-enhanced), video, or both; offline HTML and chapter/guide scope. Author controls video length/holds, labels, step replay/pause, quality and destination. YouTube-ready metadata and optional channel publication follow C09. Explicit recapture only when needed. No silent geometry distribution. Report success only after outputs are verified.
 
 ## Design controls
 Keep Fusion's supported API and main-thread access separated from pure domain/publishing logic. Reuse actual schema-12 models and adapters until migration is designed; do not reserve a schema number until implementation review. No mandatory cloud, paid workspace or preview API for core. Use standard host APIs with permitted independent fallback, not bypasses. Maintain captured image assets for offline project editing even if host references break. 
 
 ## Release criteria
-All P0 and owner-approved release scope must satisfy ACCEPTANCE_MATRIX; P1/P2 must have qualified implementation or explicit reviewed deferral. Prioritize robust geometry-first authoring and maintenance over feature count. Benchmark with common fixtures. The author-facing UI design, encoder selection, interactive 3D assets, supported host-version range and final schema are open design decisions. No paid capability claims until actual runtime evidence. Maintain unchanged customer site and listing until review.
+All P0 and owner-approved release scope must satisfy ACCEPTANCE_MATRIX; P1/P2 must have qualified implementation or explicit reviewed deferral. Prioritize robust geometry-first authoring and maintenance over feature count. Benchmark with common fixtures. Final UI, encoder choice, rich-media compatibility, upload integration/support policy, host-version range and schema are open design decisions. Claims and Marketplace remain tied to qualified shipping behavior; website identity edition 2.0 is separate from app 1.5.
 
 ## Review disposition
 Owner approved proceeding on 2026-12-05 from Git revision 91bbd744. Foundation implementation authorized; individual technical designs, feasibility-dependent scope and release claims remain subject to qualification and change control. See GATE4A_FOUNDATION.md. No public version lock or Stream Deck resumption authorized.

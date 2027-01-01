@@ -1,8 +1,8 @@
 # Modernization requirements
 
-Revision 0.1 | 2026-12-05 | PROPOSED detailed scope
+Revision 0.2 | 2027-01-01 | PROPOSED detailed scope
 
-These are candidate capability groups for Gate 3 specification, not approved shipping commitments. Retain existing functionality and capture-only workflows. All groups inherit D01–D13. Feasibility, priority, architecture and acceptance tests must be reviewed before implementation.
+These are candidate capability groups for Gate 3 specification, not approved shipping commitments. Retain existing functionality and capture-only workflows. All groups inherit D01-D16. Feasibility, priority, architecture and acceptance tests must be reviewed before implementation.
 
 | ID | Capability group | Target outcomes |
 |---|---|---|
@@ -15,7 +15,7 @@ These are candidate capability groups for Gate 3 specification, not approved shi
 | A07 | Assembly planning | Create step from selection, group suggestions, reusable/repeated subassemblies, bulk edits, nested options and rejoining paths, variant-aware quantities, author-approved sequencing. |
 | A08 | Revision intelligence | Dependency-specific capture provenance, qualified geometry/appearance/transform signatures, missing reference handling and review states; revision IDs are hints, not proof. |
 | A09 | Authoring UX | Preserve guided and direct workflows, reduce redundant transitions, contextual controls, presets, continuous validation, targeted repair, first-run sample, shortcuts and eventual Stream Deck support. |
-| A10 | Publication | Preserve branded PDF; layout presets and preview, offline image-based HTML, visual BOM, distribution packages, local animation/video, opt-in interactive 3D and multilingual publication. |
+| A10 | Publication | Branded PDF, video or both, optional video-enhanced PDF with static fallback, layout presets/preview, offline HTML, visual BOM and distribution package, guided playback/chapters and explicit optional YouTube publication; conditional interactive 3D/multilingual. See C09. |
 | A11 | Optional assistance | Deterministic automation first; optional drafting, terminology, sequencing suggestions and translation with explicit permission/data controls. |
 | A12 | Quality and release | Migration, rollback, baseline regression, cross-license runtime qualification, performance, comparative usability, package and Marketplace accuracy. |
 

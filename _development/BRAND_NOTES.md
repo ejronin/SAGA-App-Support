@@ -29,6 +29,9 @@ A control may only show success after the host application confirms it. State me
 
 On the home page only, the S folds into the app symbol as the visitor scrolls, and unfolds on the way back (`assets/fold.js`). The section is at most one screen tall and is not pinned. With reduced motion, or without the script, it shows the finished symbol.
 
+## Future product copy and comparison
+'Why SAGA?' explains value of one-time purchase, local authoring, maintained compatibility and accountable support; substantial yearly subscription costs can exclude makers, and personal free utilities may lose maintenance. Do not name or disparage competitors here or presume abandonment. Separate version-pinned, named capability comparison may highlight both SAGA advantages and competitor wins, actual cost, dependencies and resource requirements. Use D15 and COMPETITIVE_ASSESSMENT; compare shipped features only, update as products change. No live copy update or future feature promise without qualification and owner review. Carry edition 2.0 to future host-native app designs after engineering parity; do not replace existing manual design before separate review.
+
 ## Files
 
 SVG files are the source. Export PNGs only where a target needs them, at the exact size.

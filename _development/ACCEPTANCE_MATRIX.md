@@ -1,6 +1,6 @@
 # Gate 3 — Acceptance and test traceability
 
-Revision 0.2 | 2026-12-05 | PROPOSED test plan
+Revision 0.3 | 2027-01-01 | PROPOSED test plan
 
 Each test family needs executable cases, fixtures, observed results, evidence and owner-reviewed gate disposition. Existing demonstrations do not count as passing these production cases. Offline tests run before a consolidated host session. Critical failures block release; no false pass on unsupported/unknown state. 
 
@@ -18,14 +18,14 @@ Each test family needs executable cases, fixtures, observed results, evidence an
 | T10 | A07 | Existing linear and single split/suffix behavior, nested groups, shared rejoin, invalid graphs, repeats, choice changes; per-path sequence/counts, tools/consumables/reference semantics | Offline |
 | T11 | A08 | One changed component, unrelated revision-ID churn, geometry same volume/different shape, appearance/transform, hidden ancestors, new/removed parts; no false current for unresolved dependencies, reasoned review states | Offline + host |
 | T12 | A09 | Guided and direct author paths, existing markup, notices and rubber-band marker, undo/discard, keyboard/focus, small palette and scaling; no forced navigation, actionable errors | Offline + visual + host |
-| T13 | A10 | PDF baseline parity, branding, notices, path numbering, BOM, multiple images, long text, layout presets/preview; render pages and inspect; no clipping/missing assets/invalid links | Offline + visual |
-| T14 | A10 | HTML fully offline, local-only resources, path navigation, keyboard/mobile readability, escaping and packaged relative assets; verify no hidden geometry or remote calls | Offline browser |
-| T15 | A10 | Motion interpolation, frame ordering, cancellation, missing encoder, local output validation, reproducible timing; no production preview API dependence; encoder license review | Offline + host |
-| T16 | A10/A11 D06 | Explicit opt-in geometry and external data scope, no hidden upload, no accidental model disclosure, safe local viewer, no silent generated instructions or translation | Offline + host if in scope |
+| T13 | A10 D14 | PDF parity, branding, path/BOM, multi-image, long text, layout/preview; PDF-only, video-only, both, optional RichMedia poster/link fallback, Acrobat and browser/mobile reader compatibility, file size, print readability; no extra paid viewer required | Offline + visual |
+| T14 | A10 D14 | Offline local player: valid chapter/step seek, auto-pause/continue/replay, continuous mode, branch navigation, keyboard/mobile, escaping and packaged assets without remote calls | Offline browser |
+| T15 | A10 D14 | Timeline/frame accuracy, per-guide/section/variant export and chapter timing, 00:00/3/10-second YouTube rules, missing/failed encoder, CPU/GPU capability and equivalent visual quality, disk cap, cancellation/crash cleanup, playable output, license | Offline + host |
+| T16 | A10/A11 D06/D14 | Explicit opt-in geometry/external scope, no hidden upload; browser handoff and qualified OAuth/resumable video publication: correct channel, metadata/audience/visibility, consent, revoke, failure/cancel/duplicate prevention, returned ID and processing; no model/source disclosure | Offline + host + authorized private test if in scope |
 | T17 | A02/A09 D09 | 139 frozen tests reproduced; modern adapter tests, native/manual-close-only, no launch/replay, authentication, stale states, hardware cases, approved art and no mandatory device | Offline + hardware after resume approval |
-| T18 | A12 D10 | B01–B08 benchmark, repeatable performance method, complex fixtures, usability, release regression; measured targets compared to baseline, no invented superiority | Offline + host |
+| T18 | A12 D10/D15 | B01–B08 same-version matched fixtures, grade output fidelity, dependencies/cost and resource footprint; no inferred failure or invented superiority | Offline + host |
 | T19 | A01/A12 D05 | Actual Personal Use and legitimate commercial sessions, trial/downgrade preservation and optional enhancements; test permitted environments without asking owner to upgrade by default | Host |
-| T20 | A12 D03/D04/D13 | Installer upgrade/restore, correct manifests/platform, entitlement/trial behavior, third-party notices, backup and release integrity; accurate Marketplace statements, no early customer page changes | Offline + host + review |
+| T20 | A12 D03/D04/D13/D16 | Installer upgrade/rollback, manifests/platform, entitlement/trial, third-party notices, backup, compact receipts, docs scope and accurate Marketplace/website claims; no premature release claims | Offline + host + review |
 
 ## Consolidated host test plan
 Use disposable fixtures and authorized copies only. Next integrated session should cover T06–T09 and T11 together where practical, plus representative performance; saved-document and linked tests require explicit consent before cloud creation. Reuse script location when appropriate. Do not repeat unchanged passing probes unless regression relevance. Later candidate session covers full workflow, Personal Use and separate legitimate commercial environment. Stream Deck installation only after resumption and physical qualification approval. Gate 1 timings/projection remain bounded.

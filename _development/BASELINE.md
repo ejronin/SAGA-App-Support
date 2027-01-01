@@ -1,11 +1,11 @@
 # SAGA for Fusion — modernization engineering baseline
 
-Record: SAGA-FUS-MOD-001 | Revision 0.27 | 2026-12-10
+Record: SAGA-FUS-MOD-001 | Revision 0.28 | 2027-01-01
 
 **Engineering working record; not customer documentation.** This directory is excluded from GitHub Pages, but is publicly readable in Git. The owner approved this arrangement. Keep confidential material and source archives in controlled storage outside this repository.
 
 ## Authority
-Fusion only. Modernize the existing product rather than rewrite it by default. Target one coherent public release; 2.0.0 is provisional, not an approved version or release promise. Owner-approved decisions take precedence over engineering proposals. No production changes or Marketplace submission are authorized by this record alone.
+Fusion first, with 1.5 as the modernization target; recover and qualify G4D9R2F before new features. Blender remains planned subsequent work, Stream Deck frozen under D09. Modernize rather than rewrite. Owner-approved decisions take precedence over engineering proposals. No production changes or Marketplace submission are authorized by this record alone.
 
 Statuses: **LOCKED** = owner-approved direction; **DEMONSTRATED** = bounded test evidence; **PROPOSED** = engineering recommendation, not a shipping commitment; **OPEN** = unresolved or unqualified. A feasibility pass is not production qualification.
 
@@ -13,7 +13,7 @@ Statuses: **LOCKED** = owner-approved direction; **DEMONSTRATED** = bounded test
 - Installed SAGA Fusion 1.0.1 is authoritative. Autodesk 1.0.2 is the distribution designation for the same core, owner-confirmed; MSI equivalence has not been independently compared.
 - Original Fusion source embedded in the frozen Stream Deck handoff was verified identical to the installed archive (123 files). Preserve originals and derive a working tree.
 - Intake reported 49 Python files passing static syntax parsing. Original complete development tests were not in the installed bundle; frozen handoff tests independently reproduced (139/139); two shipping-source smoke assertions passed. See REGRESSION_BASELINE.md.
-- Blender is reference only; no changes, shared-platform requirement or code incorporation authorized. The reference package is designated GPL-3.0-or-later.
+- Blender was reference-only at intake (reference package designated GPL-3.0-or-later). Recover any actual prior development separately; no code incorporation or proprietary distribution license assumptions.
 - Source and evidence identifiers (SHA-256 from intake; originals remain outside Git):
   - Fusion installed archive: 6f4747bdcf56064ffee638088b591455b890b1fc511594abb06f0ee680293d91
   - Stream Deck frozen handoff: bd833974ac9e5cec8ec4f3c0b14c61caa6e219b98cc5b902e0abf3c1169b4230
@@ -35,4 +35,6 @@ The earlier standalone baseline and Gate 1–2 engineering record remain preserv
 
 9. [Gate 4A foundation](GATE4A_FOUNDATION.md) — owner approval, isolated implementation, verification, defects and reproducible checkpoint provenance.
 
-10. [Checkpoint register](../checkpoints/README.md) — owner-directed milestone provenance and recovery instructions, excluded from GitHub Pages. Latest [G4D9R2F checkpoint](../checkpoints/2026-12-10_G4D9R2F.md).
+10. [Tool and coding references](TOOL_REFERENCES.md) - operation-specific source documentation and candidate tools; verify against current installed versions.
+
+11. [Checkpoint register](../checkpoints/README.md) — owner-directed milestone provenance and recovery instructions, excluded from GitHub Pages. Latest [G4D9R2F checkpoint](../checkpoints/2026-12-10_G4D9R2F.md).
