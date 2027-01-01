@@ -57,8 +57,8 @@ permalink: /brand/
         <div style="background:#f0f0f0"><img src="{{ '/assets/app-icon/toolbar/32x32.svg' | relative_url }}" alt="Toolbar icon at 32 pixels, light theme" width="32" height="32"><img src="{{ '/assets/app-icon/toolbar/16x16.svg' | relative_url }}" alt="Toolbar icon at 16 pixels, light theme" width="16" height="16"></div>
         <div style="background:#3b424d"><img src="{{ '/assets/app-icon/toolbar/32x32-dark.svg' | relative_url }}" alt="Toolbar icon at 32 pixels, dark theme" width="32" height="32"><img src="{{ '/assets/app-icon/toolbar/16x16-dark.svg' | relative_url }}" alt="Toolbar icon at 16 pixels, dark theme" width="16" height="16"></div>
       </div>
-      <p class="note">The listing icon has a frame and is drawn for 120 × 120 pixels. Toolbar icons have no frame. At 16 pixels the tongue and pocket are left out so the gap stays clear.</p>
-      <p class="note" style="margin-top:0">Status: designed from Autodesk’s published guidance, which asks for a pictorial, framed, legible icon without the app or company name. Autodesk has not reviewed or approved it.</p>
+      <p class="note">The listing icon has a frame, 3 px rounded corners and a transparent background outside them, drawn for 120 × 120 pixels. Toolbar icons have no frame. At 16 pixels the tongue and pocket are left out so the gap stays clear.</p>
+      <p class="note" style="margin-top:0">Status: checked by us against Autodesk’s publisher icon guidelines and desktop submission guide: pictorial, framed, legible from 120 down to 16 pixels, no app or company name. Autodesk has not reviewed or approved it.</p>
     </div>
   </div>
 </section>
