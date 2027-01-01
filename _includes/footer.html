@@ -1,74 +1,18 @@
-<style>
-.site-footer {
-  margin-top: 2.5rem;
-  padding: 1.35rem 0 1.5rem;
-  background: var(--saga-carbon);
-  border-top: 1px solid var(--saga-border);
-}
-
-.docs-footer-main {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-
-.docs-footer-brand { display: inline-flex; align-items: center; gap: 0.45rem; }
-
-.docs-footer-main strong {
-  color: var(--saga-paper);
-}
-
-.docs-footer-support {
-  white-space: nowrap;
-}
-
-.docs-footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1rem;
-  margin-top: 0.9rem;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--saga-border);
-  font-size: 0.92rem;
-}
-
-.docs-footer-note {
-  margin: 0.8rem 0 0;
-  color: var(--saga-muted);
-  font-size: 0.85rem;
-}
-
-@media screen and (max-width: 600px) {
-  .docs-footer-main {
-    display: block;
-  }
-
-  .docs-footer-support {
-    display: inline-block;
-    margin-top: 0.5rem;
-  }
-}
-</style>
-
-<footer class="site-footer h-card">
-  <data class="u-url" href="{{ '/' | relative_url }}"></data>
-
-  <div class="wrapper">
-    <div class="docs-footer-main">
-      <strong class="docs-footer-brand"><img src="{{ '/assets/saga-micro.svg' | relative_url }}" width="24" height="24" alt="" aria-hidden="true"> SAGA Documentation</strong>
-      <a class="docs-footer-support" href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a>
-    </div>
-
-    <nav class="docs-footer-links" aria-label="Support, policies, and release information">
-      <a href="{{ '/support.html' | relative_url }}">Support</a>
-      <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
-      <a href="{{ '/licensing.html' | relative_url }}">Licensing</a>
-      <a href="{{ '/refunds.html' | relative_url }}">Refunds</a>
-      <a href="{{ '/updates.html' | relative_url }}">Updates</a>
-      <a href="{{ '/release-notes.html' | relative_url }}">Release Notes</a>
+<footer class="foot">
+  <div>
+    {%- include wordmark.svg -%}
+    <nav aria-label="All pages">
+      {%- for p in site.data.docs.guides %}
+      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {%- endfor %}
+      {%- for p in site.data.docs.policies %}
+      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {%- endfor %}
+      <a href="{{ '/brand/' | relative_url }}">Brand book</a>
     </nav>
-
-    <p class="docs-footer-note">Copyright © 2026 Shawn Gordon. SAGA is not an Autodesk product.</p>
+  </div>
+  <div>
+    <p><a href="mailto:sagaappsupport@gmail.com">sagaappsupport@gmail.com</a></p>
+    <p>Copyright © 2026 Shawn Gordon. SAGA is independently developed. It is not an Autodesk product and is not affiliated with or endorsed by Autodesk, the Blender Foundation or Elgato.</p>
   </div>
 </footer>

@@ -1,25 +1,58 @@
 ---
 layout: default
 ---
-
-{%- include docs-shell-style.html -%}
-
-<div class="docs-shell">
-  {%- include docs-sidebar.html -%}
-
-  <article class="docs-article">
-    <header class="docs-page-header">
-      {%- if page.section -%}
-      <p class="docs-page-section">{{ page.section }}</p>
-      {%- endif -%}
-      <h1 class="post-title">{{ page.title | escape }}</h1>
-      {%- if page.description -%}
-      <p class="docs-page-description">{{ page.description }}</p>
-      {%- endif -%}
+{%- assign doc = site.data.docs.guides | where: "url", page.url | first -%}
+{%- assign policy = false -%}
+{%- unless doc -%}
+  {%- assign doc = site.data.docs.policies | where: "url", page.url | first -%}
+  {%- if doc -%}{%- assign policy = true -%}{%- endif -%}
+{%- endunless -%}
+<div class="docs">
+  <nav class="rail" aria-label="Guide and help">
+    {%- if page.url contains '/brand/' %}
+    <ol>
+      <li><a href="{{ '/brand/' | relative_url }}">Brand book</a></li>
+      <li><a href="{{ '/brand/streamdeck.html' | relative_url }}"{% if page.url == '/brand/streamdeck.html' %} aria-current="page"{% endif %}>Stream Deck standards</a></li>
+      <li><a href="{{ '/brand/streamdeck-registered.html' | relative_url }}"{% if page.url == '/brand/streamdeck-registered.html' %} aria-current="page"{% endif %}>Registered artwork</a></li>
+    </ol>
+    {%- else %}
+    <ol>
+      {%- for p in site.data.docs.guides %}
+      <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a>
+        {%- if p.url == page.url and p.sections %}
+        <ol class="secs{% if p.sequence %} sequence{% endif %}">
+          {%- for s in p.sections %}
+          <li><a href="#{{ s.id }}">{{ s.title }}</a></li>
+          {%- endfor %}
+        </ol>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+    <ol class="pol{% if policy %} page-pol{% endif %}">
+      {%- for p in site.data.docs.policies %}
+      <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
+      {%- endfor %}
+    </ol>
+    {%- endif %}
+  </nav>
+  <article class="paper">
+    <header>
+      <h1>{{ doc.heading | default: page.title | escape }}</h1>
+      {%- assign intro = page.description | default: doc.description -%}
+      {%- if intro %}
+      <p>{{ intro }}</p>
+      {%- endif %}
     </header>
-
-    <div class="post-content docs-content">
-      {{ content }}
+    {%- if page.url == '/troubleshooting.html' -%}{%- include help-list.html -%}{%- endif -%}
+    <div class="prose">
+      {%- if page.url contains '/brand/' %}
+      <div class="notice-box"><strong>Edition 1 artwork.</strong> This chapter describes the Stream Deck art made under the earlier Werkform identity. Its state meanings, action mappings and platform rules still apply. The drawings will change when the plugin adopts <a href="{{ '/brand/' | relative_url }}">edition 2</a>.</div>
+      {%- endif %}
+{{ content }}
     </div>
+    {%- if doc.next %}
+    <p class="onward"><a class="btn" href="{{ doc.next | relative_url }}">{{ doc.next_label }}</a></p>
+    {%- endif %}
   </article>
 </div>

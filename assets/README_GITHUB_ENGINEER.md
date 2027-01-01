@@ -1,24 +1,29 @@
 # SAGA brand assets
 
-The [SAGA Werkform brand book](../brand/index.md) is the governing document for identity and design standards.
-
-Werkform R2 is the approved SAGA visual identity. Use the editable SVG masters in this directory; the former raster logo family is retired and remains available in Git history. Do not use old gradient marks or third-party logo graphics in new brand collateral.
+The [SAGA brand book](../brand/index.md), edition 2.0, governs these files. The SVG files are the masters. The earlier Werkform artwork is retired and stays in Git history.
 
 | Asset | Use |
 | --- | --- |
-| `saga-logo.svg` | Primary lockup on dark surfaces |
-| `saga-logo-light.svg` | Primary lockup on light surfaces |
-| `saga-logo-mono-*.svg` | One-color reproduction |
-| `saga-symbol*.svg` | Book symbol, without lettering |
-| `saga-micro.svg`, `favicon.svg` | Small-size display |
-| `saga-wordmark.svg` | Custom vector lettering on light surfaces |
-| `saga-for-*.svg` | Compatibility lockups; not independent trademarks or release announcements |
-| `brand-palette.json` | Approved color values |
+| `saga-logo.svg` | Wordmark for dark surfaces |
+| `saga-logo-light.svg`, `saga-wordmark.svg` | Wordmark for light surfaces |
+| `saga-logo-mono-*.svg`, `saga-symbol-mono-*.svg` | One-color reproduction |
+| `saga-symbol*.svg` | The S mark without the other letters |
+| `saga-micro.svg`, `favicon.svg` | Website icon, with wider joints for small sizes |
+| `saga-for-*.svg`, `saga-for-*-light.svg` | Compatibility lockups for dark and light surfaces. Not separate trademarks or release announcements |
+| `app-icon/` | Assembly symbol for app listings and the Fusion toolbar |
+| `icons/` | The 25 two-part icons |
+| `fonts/` | Atkinson Hyperlegible Next and Mono, SIL Open Font License |
+| `brand-palette.json` | Color values |
+| `site.css`, `saga.js` | Website styles and script |
 
-SAGA originally stands for Shawn’s Assembly Guide Authoring. Public product descriptor: Assembly Guide Authoring. Every build tells a story.
+## App icon
 
-The logo uses mirrored 30° pages, an 8-unit spine, and complementary 60° A diagonals. Keep the vector geometry unchanged. Do not stretch, add gradients, or reconstruct the wordmark with a font. Use dark and light variants as intended. Use Carbon and Technical Paper for reading contrast; cyan for interaction, amber for attention, green for confirmation, red for failure. Never use state color alone. Instrument Blue is a graphic color, not normal-size dark-background text.
+`app-icon/saga-app-icon.svg` is the framed listing icon, with PNG exports at 120, 240 and 512 pixels. `app-icon/toolbar/` holds unframed 16 and 32 pixel versions for light and dark toolbars. Rename them to match the command's resource folder when they go into an application package.
 
-Third-party names identify compatibility only. Do not incorporate Autodesk, Blender, or Elgato logos without authorization. Preserve authentic host-interface screenshots. Store and application-package assets must be exported and qualified separately; this public support repository does not ship the application or plugin.
+The icon was designed from Autodesk's published guidance. Autodesk has not reviewed or approved it. No application package has been changed.
 
-Stream Deck control artwork remains subject to action inventory reconciliation and physical device qualification. Do not publish sample control states as supported product features.
+## Rules
+
+Keep the geometry and joints as drawn. Don't rebuild the wordmark with a font. Magenta marks only what is new or active. Status colors always come with a symbol or a word. Third-party names identify compatibility only, and their logos need permission. Keep host-interface screenshots authentic.
+
+The files in `streamdeck/` were drawn under edition 1. Their state meanings and action mappings still apply, and the drawings change only when the plugin adopts edition 2. Do not present sample control states as supported features.

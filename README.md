@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/saga-logo.svg">
-    <img src="assets/saga-logo-light.svg" alt="SAGA — Assembly Guide Authoring" width="510">
+    <img src="assets/saga-logo-light.svg" alt="SAGA — Assembly Guide Authoring" width="304">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@ SAGA helps makers, independent product designers, and small hardware developers 
 
 ## Brand identity
 
-[**SAGA Werkform brand book**](brand/index.md) · [Vector assets and usage](assets/README_GITHUB_ENGINEER.md)
+[**SAGA brand book, edition 2.0**](brand/index.md) · [Vector assets and usage](assets/README_GITHUB_ENGINEER.md)
 
 ## Documentation
 

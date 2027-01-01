@@ -1,0 +1,85 @@
+# Guide, help and policy pages: menu titles, page introductions and section menus.
+# `id` values are the heading anchors in each page.
+guides:
+  - url: /quick-start.html
+    title: Quick Start
+    sequence: true
+    next: /user-guide.html
+    next_label: "Next: User Guide"
+    sections:
+      - { id: 1-install-and-start-saga, title: Install and start }
+      - { id: 2-confirm-marketplace-access, title: Confirm access }
+      - { id: 3-create-or-open-a-project, title: Create or open }
+      - { id: 4-add-parts-hardware-tools-and-consumables, title: Add items }
+      - { id: 5-create-the-first-step-and-capture-the-view, title: Capture a step }
+      - { id: 6-add-the-instruction-and-markup, title: Add instruction }
+      - { id: 7-check-the-project, title: Check project }
+      - { id: 8-generate-the-pdf, title: Generate PDF }
+  - url: /user-guide.html
+    title: User Guide
+    description: The complete SAGA workflow reference, from startup and project setup through markup, configuration paths, validation, PDF publication, and support.
+    sequence: true
+    next: /troubleshooting.html
+    next_label: "Next: Troubleshooting"
+    sections:
+      - { id: access-installation-and-startup, title: Access and startup }
+      - { id: projects-and-local-storage, title: Projects and storage }
+      - { id: project-settings, title: Project settings }
+      - { id: parts-hardware-tools-and-consumables, title: Parts and BOM }
+      - { id: steps-captures-and-markup, title: Steps and markup }
+      - { id: configuration-paths, title: Configuration paths }
+      - { id: check-project, title: Check Project }
+      - { id: create-the-pdf, title: Create the PDF }
+      - { id: marketplace-access, title: Marketplace access }
+      - { id: logs-help-and-support, title: Help and support }
+  - url: /troubleshooting.html
+    title: Troubleshooting
+    heading: What went wrong?
+    description: Find the problem you are seeing, work through the recovery steps, and jump back to the full workflow when you need more context.
+  - url: /faq.html
+    title: FAQ
+    description: Straight answers to common questions about SAGA, supported platforms, Marketplace access, licensing, privacy, and support.
+  - url: /support.html
+    title: Support
+    description: Support hours, coverage, and the information that helps diagnose a SAGA problem quickly.
+  - url: /release-notes.html
+    title: Release Notes
+    description: Current SAGA release information and documented changes.
+
+policies:
+  - url: /privacy.html
+    title: Privacy
+    description: How SAGA handles local project data, Marketplace entitlement checks, support communications, and third-party services.
+  - url: /licensing.html
+    title: Licensing
+    description: A plain summary of the SAGA licensing model, trial and purchased access, commercial use, and ownership of user-created output.
+  - url: /refunds.html
+    title: Refunds
+    description: Refund information for SAGA purchases made through the Autodesk Design and Make Marketplace.
+  - url: /updates.html
+    title: Updates
+    description: How SAGA maintenance updates, Fusion compatibility changes, feature requests, and future major versions are handled.
+
+# The list at the top of Troubleshooting. `words` are extra terms the filter matches.
+problems:
+  - group: Starting and access
+    items:
+      - { id: saga-does-not-appear-in-fusion, title: SAGA does not appear in Fusion, words: install missing add-in }
+      - { id: saga-starts-but-its-command-is-missing, title: "SAGA starts, but its command is missing", words: menu toolbar palette }
+      - { id: a-trial-or-purchase-is-not-recognized, title: A trial or purchase is not recognized, words: license access account marketplace }
+      - { id: the-trial-or-marketplace-access-has-ended, title: The trial or Marketplace access has ended, words: license expired }
+      - { id: saga-stopped-unexpectedly, title: SAGA stopped unexpectedly, words: crash log recovery }
+      - { id: uninstalling-saga, title: Uninstalling SAGA, words: remove delete }
+  - group: Projects
+    items:
+      - { id: a-project-will-not-open, title: A project will not open, words: file folder }
+      - { id: a-project-will-not-save, title: A project will not save, words: folder permission }
+      - { id: the-project-check-reports-an-error, title: The project check reports an error, words: validate warning }
+  - group: Captures and markup
+    items:
+      - { id: a-captured-image-is-wrong-or-outdated, title: A captured image is wrong or outdated, words: picture recapture view }
+      - { id: markup-appears-in-the-editor-but-not-in-the-pdf, title: Markup appears in the editor but not in the PDF, words: arrow label callout }
+      - { id: after-discard-changes-the-step-image-appears-broken, title: "After Discard Changes, the step image appears broken", words: picture trash }
+  - group: Publishing
+    items:
+      - { id: pdf-generation-fails, title: PDF generation fails, words: print export manual }
